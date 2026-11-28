@@ -1,1 +1,1 @@
-{"ticker": "NFLX", "name": "NETFLIX INC", "price": "60.74", "as_of": "2026-09-30", "fair_value": "$104.77", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "94", "pe": "17.55", "roic": "25.61%", "f_score": "7", "z_score": "8.30", "p2fv": 0.5797}
+{"ticker": "NFLX", "name": "NETFLIX INC", "price": "60.93", "as_of": "2026-09-30", "fair_value": "$104.77", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "94", "pe": "17.61", "roic": "25.61%", "f_score": "7", "z_score": "8.32", "p2fv": 0.5816}

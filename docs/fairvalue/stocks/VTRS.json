@@ -1,1 +1,1 @@
-{"ticker": "VTRS", "name": "Viatris Inc", "price": "20.22", "as_of": "2026-09-30", "fair_value": "$11.99", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "57", "pe": "At loss", "roic": "-0.01%", "f_score": "5", "z_score": "1.18", "p2fv": 1.6869}
+{"ticker": "VTRS", "name": "Viatris Inc", "price": "20.20", "as_of": "2026-09-30", "fair_value": "$11.99", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "57", "pe": "At loss", "roic": "-0.01%", "f_score": "5", "z_score": "1.18", "p2fv": 1.6853}

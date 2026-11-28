@@ -1,1 +1,1 @@
-{"ticker": "V", "name": "VISA INC.", "price": "431.05", "as_of": "2026-09-30", "fair_value": "$393.66", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "88", "pe": "At loss", "roic": "26.26%", "f_score": "6", "z_score": "10.02", "p2fv": 1.095}
+{"ticker": "V", "name": "VISA INC.", "price": "429.56", "as_of": "2026-09-30", "fair_value": "$393.66", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "88", "pe": "At loss", "roic": "26.26%", "f_score": "6", "z_score": "9.99", "p2fv": 1.0912}

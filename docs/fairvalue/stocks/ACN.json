@@ -1,1 +1,1 @@
-{"ticker": "ACN", "name": "Accenture plc", "price": "242.56", "as_of": "2026-08-31", "fair_value": "$350.23", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "96", "pe": "17.89", "roic": "14.84%", "f_score": "6", "z_score": "4.43", "p2fv": 0.6926}
+{"ticker": "ACN", "name": "Accenture plc", "price": "241.84", "as_of": "2026-08-31", "fair_value": "$350.23", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "96", "pe": "17.83", "roic": "14.84%", "f_score": "6", "z_score": "4.42", "p2fv": 0.6905}
