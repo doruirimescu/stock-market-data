@@ -1,1 +1,1 @@
-{"ticker": "MRK", "name": "Merck & Co., Inc.", "price": "141.32", "as_of": "2026-09-30", "fair_value": "$122.97", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "81", "pe": "142.75", "roic": "3.07%", "f_score": "5", "z_score": "3.84", "p2fv": 1.1492}
+{"ticker": "MRK", "name": "Merck & Co., Inc.", "price": "142.68", "as_of": "2026-09-30", "fair_value": "$123.05", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "80", "pe": "144.12", "roic": "3.07%", "f_score": "5", "z_score": "3.87", "p2fv": 1.1595}

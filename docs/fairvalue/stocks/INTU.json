@@ -1,1 +1,1 @@
-{"ticker": "INTU", "name": "INTUIT INC.", "price": "271.94", "as_of": "2026-10-31", "fair_value": "$872.21", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "88", "pe": "15.58", "roic": "15.10%", "f_score": "7", "z_score": "4.53", "p2fv": 0.3118}
+{"ticker": "INTU", "name": "INTUIT INC.", "price": "269.87", "as_of": "2026-10-31", "fair_value": "$871.33", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "88", "pe": "15.46", "roic": "15.10%", "f_score": "7", "z_score": "4.51", "p2fv": 0.3097}

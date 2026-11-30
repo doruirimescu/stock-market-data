@@ -1,1 +1,1 @@
-{"ticker": "MRNA", "name": "Moderna, Inc.", "price": "228.64", "as_of": "2026-09-30", "fair_value": "$33.05", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "72", "pe": "At loss", "roic": "-45.68%", "f_score": "3", "z_score": "8.91", "p2fv": 6.919}
+{"ticker": "MRNA", "name": "Moderna, Inc.", "price": "241.08", "as_of": "2026-09-30", "fair_value": "$33.33", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "72", "pe": "At loss", "roic": "-45.68%", "f_score": "3", "z_score": "9.37", "p2fv": 7.2341}

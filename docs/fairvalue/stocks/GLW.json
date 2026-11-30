@@ -1,1 +1,1 @@
-{"ticker": "GLW", "name": "CORNING INC /NY", "price": "105.08", "as_of": "2026-09-30", "fair_value": "$70.21", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "77", "pe": "42.54", "roic": "9.83%", "f_score": "8", "z_score": "4.45", "p2fv": 1.4967}
+{"ticker": "GLW", "name": "CORNING INC /NY", "price": "108.34", "as_of": "2026-09-30", "fair_value": "$70.23", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "76", "pe": "43.86", "roic": "9.83%", "f_score": "8", "z_score": "4.53", "p2fv": 1.5426}
