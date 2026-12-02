@@ -1,1 +1,1 @@
-{"ticker": "PEP", "name": "PEPSICO INC", "price": "142.16", "as_of": "2026-09-05", "fair_value": "$163.08", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "82", "pe": "17.88", "roic": "14.28%", "f_score": "9", "z_score": "3.53", "p2fv": 0.8717}
+{"ticker": "PEP", "name": "PEPSICO INC", "price": "141.28", "as_of": "2026-09-05", "fair_value": "$163.01", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "82", "pe": "17.77", "roic": "14.28%", "f_score": "9", "z_score": "3.52", "p2fv": 0.8667}

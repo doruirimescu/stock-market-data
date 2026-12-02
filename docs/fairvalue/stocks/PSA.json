@@ -1,1 +1,1 @@
-{"ticker": "PSA", "name": "Public Storage", "price": "334.86", "as_of": "2026-09-30", "fair_value": "$300.67", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "80", "pe": "35.21", "roic": "9.14%", "f_score": "4", "z_score": "N/A (financial)", "p2fv": 1.1137}
+{"ticker": "PSA", "name": "Public Storage", "price": "328.57", "as_of": "2026-09-30", "fair_value": "$300.69", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "79", "pe": "34.55", "roic": "9.14%", "f_score": "4", "z_score": "N/A (financial)", "p2fv": 1.0927}

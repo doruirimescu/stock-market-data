@@ -1,1 +1,1 @@
-{"ticker": "BF.B", "name": "BROWN FORMAN CORP", "price": "28.39", "as_of": "2026-07-31", "fair_value": "$31.73", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "81", "pe": "18.32", "roic": "11.32%", "f_score": "7", "z_score": "4.32", "p2fv": 0.8948}
+{"ticker": "BF.B", "name": "BROWN FORMAN CORP", "price": "28.63", "as_of": "2026-07-31", "fair_value": "$31.71", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "81", "pe": "18.47", "roic": "11.32%", "f_score": "7", "z_score": "4.34", "p2fv": 0.9028}

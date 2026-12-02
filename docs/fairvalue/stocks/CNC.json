@@ -1,1 +1,1 @@
-{"ticker": "CNC", "name": "CENTENE CORP", "price": "66.04", "as_of": "2026-09-30", "fair_value": "$72.09", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "88", "pe": "22.69", "roic": "1.29%", "f_score": "7", "z_score": "N/A (financial)", "p2fv": 0.916}
+{"ticker": "CNC", "name": "CENTENE CORP", "price": "63.83", "as_of": "2026-09-30", "fair_value": "$72.05", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "88", "pe": "21.93", "roic": "1.29%", "f_score": "7", "z_score": "N/A (financial)", "p2fv": 0.8859}

@@ -1,1 +1,1 @@
-{"ticker": "MCD", "name": "MCDONALDS CORP", "price": "278.49", "as_of": "2026-09-30", "fair_value": "$326.22", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "85", "pe": "22.03", "roic": "\u2013", "f_score": "7", "z_score": "\u2013", "p2fv": 0.8537}
+{"ticker": "MCD", "name": "MCDONALDS CORP", "price": "271.82", "as_of": "2026-09-30", "fair_value": "$326.17", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "85", "pe": "21.50", "roic": "\u2013", "f_score": "7", "z_score": "\u2013", "p2fv": 0.8334}

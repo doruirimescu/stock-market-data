@@ -1,1 +1,1 @@
-{"ticker": "PWR", "name": "QUANTA SERVICES, INC.", "price": "593.11", "as_of": "2026-09-30", "fair_value": "$581.72", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "94", "pe": "53.68", "roic": "9.49%", "f_score": "6", "z_score": "4.24", "p2fv": 1.0196}
+{"ticker": "PWR", "name": "QUANTA SERVICES, INC.", "price": "652.43", "as_of": "2026-09-30", "fair_value": "$582.01", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "92", "pe": "59.04", "roic": "9.49%", "f_score": "6", "z_score": "4.48", "p2fv": 1.121}

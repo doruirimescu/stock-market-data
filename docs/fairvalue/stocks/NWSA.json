@@ -1,1 +1,1 @@
-{"ticker": "NWSA", "name": "NEWS CORP", "price": "25.93", "as_of": "2026-09-30", "fair_value": "$32.39", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "82", "pe": "23.16", "roic": "7.11%", "f_score": "5", "z_score": "2.41", "p2fv": 0.8007}
+{"ticker": "NWSA", "name": "NEWS CORP", "price": "25.75", "as_of": "2026-09-30", "fair_value": "$32.39", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "82", "pe": "22.99", "roic": "7.11%", "f_score": "5", "z_score": "2.40", "p2fv": 0.795}

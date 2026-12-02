@@ -1,1 +1,1 @@
-{"ticker": "HUBB", "name": "HUBBELL INC", "price": "435.75", "as_of": "2026-09-30", "fair_value": "$516.15", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "86", "pe": "25.56", "roic": "12.81%", "f_score": "6", "z_score": "3.25", "p2fv": 0.8442}
+{"ticker": "HUBB", "name": "HUBBELL INC", "price": "449.47", "as_of": "2026-09-30", "fair_value": "$516.15", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "87", "pe": "26.36", "roic": "12.81%", "f_score": "6", "z_score": "3.31", "p2fv": 0.8708}
