@@ -1,1 +1,1 @@
-{"ticker": "FIX", "name": "COMFORT SYSTEMS USA INC", "price": "1222.06", "as_of": "2026-09-30", "fair_value": "$342.65", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "71", "pe": "26.39", "roic": "8.55%", "f_score": "7", "z_score": "5.50", "p2fv": 3.5665}
+{"ticker": "FIX", "name": "COMFORT SYSTEMS USA INC", "price": "1243.49", "as_of": "2026-09-30", "fair_value": "$343.07", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "71", "pe": "26.86", "roic": "8.55%", "f_score": "7", "z_score": "5.56", "p2fv": 3.6246}

@@ -1,1 +1,1 @@
-{"ticker": "EMR", "name": "EMERSON ELECTRIC CO", "price": "170.20", "as_of": "2026-09-30", "fair_value": "$140.56", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "81", "pe": "35.53", "roic": "7.35%", "f_score": "9", "z_score": "4.77", "p2fv": 1.2109}
+{"ticker": "EMR", "name": "EMERSON ELECTRIC CO", "price": "167.80", "as_of": "2026-09-30", "fair_value": "$140.57", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "82", "pe": "35.03", "roic": "7.35%", "f_score": "9", "z_score": "4.73", "p2fv": 1.1937}

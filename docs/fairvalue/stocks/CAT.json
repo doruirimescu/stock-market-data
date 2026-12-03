@@ -1,1 +1,1 @@
-{"ticker": "CAT", "name": "CATERPILLAR INC", "price": "590.01", "as_of": "2026-09-30", "fair_value": "$525.11", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "84", "pe": "23.16", "roic": "14.26%", "f_score": "8", "z_score": "4.24", "p2fv": 1.1236}
+{"ticker": "CAT", "name": "CATERPILLAR INC", "price": "586.16", "as_of": "2026-09-30", "fair_value": "$525.38", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "84", "pe": "23.00", "roic": "14.26%", "f_score": "8", "z_score": "4.23", "p2fv": 1.1157}

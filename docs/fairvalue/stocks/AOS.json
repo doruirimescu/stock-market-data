@@ -1,1 +1,1 @@
-{"ticker": "AOS", "name": "SMITH A O CORP", "price": "65.13", "as_of": "2026-09-30", "fair_value": "$74.03", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "91", "pe": "18.19", "roic": "16.83%", "f_score": "6", "z_score": "6.65", "p2fv": 0.8798}
+{"ticker": "AOS", "name": "SMITH A O CORP", "price": "65.03", "as_of": "2026-09-30", "fair_value": "$74.03", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "92", "pe": "18.16", "roic": "16.83%", "f_score": "6", "z_score": "6.65", "p2fv": 0.8784}

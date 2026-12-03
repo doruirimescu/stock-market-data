@@ -1,1 +1,1 @@
-{"ticker": "MMM", "name": "3M CO", "price": "190.81", "as_of": "2026-09-30", "fair_value": "$159.02", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "68", "pe": "28.48", "roic": "12.37%", "f_score": "4", "z_score": "4.35", "p2fv": 1.1999}
+{"ticker": "MMM", "name": "3M CO", "price": "191.92", "as_of": "2026-09-30", "fair_value": "$159.05", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "67", "pe": "28.64", "roic": "12.37%", "f_score": "4", "z_score": "4.36", "p2fv": 1.2066}

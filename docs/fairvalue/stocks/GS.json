@@ -1,1 +1,1 @@
-{"ticker": "GS", "name": "GOLDMAN SACHS GROUP INC", "price": "849.02", "as_of": "2026-09-30", "fair_value": "$937.76", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "84", "pe": "12.21", "roic": "3.82%", "f_score": "3", "z_score": "N/A (financial)", "p2fv": 0.9054}
+{"ticker": "GS", "name": "GOLDMAN SACHS GROUP INC", "price": "846.95", "as_of": "2026-09-30", "fair_value": "$937.94", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "84", "pe": "12.18", "roic": "3.82%", "f_score": "3", "z_score": "N/A (financial)", "p2fv": 0.903}

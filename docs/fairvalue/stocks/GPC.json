@@ -1,1 +1,1 @@
-{"ticker": "GPC", "name": "GENUINE PARTS CO", "price": "123.98", "as_of": "2026-09-30", "fair_value": "$138.29", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "79", "pe": "476.85", "roic": "-0.00%", "f_score": "7", "z_score": "2.21", "p2fv": 0.8965}
+{"ticker": "GPC", "name": "GENUINE PARTS CO", "price": "122.00", "as_of": "2026-09-30", "fair_value": "$138.25", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "80", "pe": "469.23", "roic": "-0.00%", "f_score": "7", "z_score": "2.20", "p2fv": 0.8824}

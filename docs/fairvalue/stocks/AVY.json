@@ -1,1 +1,1 @@
-{"ticker": "AVY", "name": "Avery Dennison Corp", "price": "186.03", "as_of": "2026-09-30", "fair_value": "$206.61", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "87", "pe": "20.13", "roic": "11.25%", "f_score": "7", "z_score": "\u2013", "p2fv": 0.9004}
+{"ticker": "AVY", "name": "Avery Dennison Corp", "price": "185.15", "as_of": "2026-09-30", "fair_value": "$206.53", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "87", "pe": "20.04", "roic": "11.25%", "f_score": "7", "z_score": "\u2013", "p2fv": 0.8965}

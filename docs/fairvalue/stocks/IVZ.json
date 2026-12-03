@@ -1,1 +1,1 @@
-{"ticker": "IVZ", "name": "Invesco Ltd.", "price": "29.63", "as_of": "2026-09-30", "fair_value": "$22.93", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "65", "pe": "At loss", "roic": "-0.76%", "f_score": "5", "z_score": "N/A (financial)", "p2fv": 1.292}
+{"ticker": "IVZ", "name": "Invesco Ltd.", "price": "29.34", "as_of": "2026-09-30", "fair_value": "$22.95", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "65", "pe": "At loss", "roic": "-0.76%", "f_score": "5", "z_score": "N/A (financial)", "p2fv": 1.2787}

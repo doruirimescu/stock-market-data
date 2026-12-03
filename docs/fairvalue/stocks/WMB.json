@@ -1,1 +1,1 @@
-{"ticker": "WMB", "name": "WILLIAMS COMPANIES, INC.", "price": "70.44", "as_of": "2026-06-30", "fair_value": "$65.42", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "80", "pe": "28.06", "roic": "6.31%", "f_score": "5", "z_score": "1.31", "p2fv": 1.0768}
+{"ticker": "WMB", "name": "WILLIAMS COMPANIES, INC.", "price": "72.29", "as_of": "2026-06-30", "fair_value": "$65.44", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "80", "pe": "28.80", "roic": "6.31%", "f_score": "5", "z_score": "1.34", "p2fv": 1.1047}

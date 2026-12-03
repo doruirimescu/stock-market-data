@@ -1,1 +1,1 @@
-{"ticker": "BE", "name": "Bloom Energy Corp", "price": "227.22", "as_of": "2026-09-30", "fair_value": "$53.30", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "73", "pe": "137.71", "roic": "20.61%", "f_score": "6", "z_score": "9.57", "p2fv": 4.2629}
+{"ticker": "BE", "name": "Bloom Energy Corp", "price": "225.79", "as_of": "2026-09-30", "fair_value": "$53.76", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "72", "pe": "136.84", "roic": "20.61%", "f_score": "6", "z_score": "9.51", "p2fv": 4.2003}

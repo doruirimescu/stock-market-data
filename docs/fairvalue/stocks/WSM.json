@@ -1,1 +1,1 @@
-{"ticker": "WSM", "name": "WILLIAMS SONOMA INC", "price": "199.72", "as_of": "2026-11-01", "fair_value": "$198.18", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "93", "pe": "19.64", "roic": "32.41%", "f_score": "8", "z_score": "6.99", "p2fv": 1.0077}
+{"ticker": "WSM", "name": "WILLIAMS SONOMA INC", "price": "192.01", "as_of": "2026-11-01", "fair_value": "$198.18", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "95", "pe": "18.88", "roic": "32.41%", "f_score": "8", "z_score": "6.84", "p2fv": 0.9688}

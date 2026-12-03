@@ -1,1 +1,1 @@
-{"ticker": "CRM", "name": "Salesforce, Inc.", "price": "194.49", "as_of": "2026-07-31", "fair_value": "$374.91", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "89", "pe": "17.81", "roic": "6.65%", "f_score": "5", "z_score": "2.43", "p2fv": 0.5188}
+{"ticker": "CRM", "name": "Salesforce, Inc.", "price": "192.37", "as_of": "2026-07-31", "fair_value": "$374.67", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "89", "pe": "17.62", "roic": "6.65%", "f_score": "5", "z_score": "2.42", "p2fv": 0.5134}

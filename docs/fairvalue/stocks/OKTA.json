@@ -1,1 +1,1 @@
-{"ticker": "OKTA", "name": "Okta, Inc.", "price": "206.28", "as_of": "2026-07-31", "fair_value": "$110.74", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "83", "pe": "124.27", "roic": "2.54%", "f_score": "9", "z_score": "\u2013", "p2fv": 1.8628}
+{"ticker": "OKTA", "name": "Okta, Inc.", "price": "210.34", "as_of": "2026-10-31", "fair_value": "$113.07", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "84", "pe": "100.64", "roic": "3.58%", "f_score": "8", "z_score": "\u2013", "p2fv": 1.8603}

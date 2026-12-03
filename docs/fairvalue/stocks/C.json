@@ -1,1 +1,1 @@
-{"ticker": "C", "name": "CITIGROUP INC", "price": "119.09", "as_of": "2025-12-31", "fair_value": "$88.66", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "75", "pe": "17.04", "roic": "2.93%", "f_score": "3", "z_score": "N/A (financial)", "p2fv": 1.3433}
+{"ticker": "C", "name": "CITIGROUP INC", "price": "119.17", "as_of": "2025-12-31", "fair_value": "$88.71", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "75", "pe": "17.05", "roic": "2.93%", "f_score": "3", "z_score": "N/A (financial)", "p2fv": 1.3433}
