@@ -1,1 +1,1 @@
-{"ticker": "TXN", "name": "TEXAS INSTRUMENTS INC", "price": "284.85", "as_of": "2026-09-30", "fair_value": "$257.66", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "85", "pe": "36.95", "roic": "26.04%", "f_score": "8", "z_score": "12.70", "p2fv": 1.1055}
+{"ticker": "TXN", "name": "TEXAS INSTRUMENTS INC", "price": "284.11", "as_of": "2026-09-30", "fair_value": "$258.00", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "85", "pe": "36.85", "roic": "26.04%", "f_score": "8", "z_score": "12.68", "p2fv": 1.1012}

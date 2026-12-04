@@ -1,1 +1,1 @@
-{"ticker": "TMUS", "name": "T-Mobile US, Inc.", "price": "173.62", "as_of": "2026-09-30", "fair_value": "$244.64", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "82", "pe": "16.74", "roic": "7.16%", "f_score": "6", "z_score": "\u2013", "p2fv": 0.7097}
+{"ticker": "TMUS", "name": "T-Mobile US, Inc.", "price": "172.32", "as_of": "2026-09-30", "fair_value": "$244.45", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "82", "pe": "16.62", "roic": "7.16%", "f_score": "6", "z_score": "\u2013", "p2fv": 0.7049}

@@ -1,1 +1,1 @@
-{"ticker": "CSCO", "name": "CISCO SYSTEMS, INC.", "price": "101.44", "as_of": "2026-10-24", "fair_value": "$82.72", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "77", "pe": "27.05", "roic": "11.88%", "f_score": "8", "z_score": "4.11", "p2fv": 1.2264}
+{"ticker": "CSCO", "name": "CISCO SYSTEMS, INC.", "price": "108.36", "as_of": "2026-10-24", "fair_value": "$82.73", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "76", "pe": "28.89", "roic": "11.88%", "f_score": "8", "z_score": "4.32", "p2fv": 1.3097}

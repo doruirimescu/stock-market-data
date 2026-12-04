@@ -1,1 +1,1 @@
-{"ticker": "UBER", "name": "Uber Technologies, Inc", "price": "66.13", "as_of": "2026-09-30", "fair_value": "$104.77", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "90", "pe": "38.90", "roic": "8.33%", "f_score": "7", "z_score": "2.88", "p2fv": 0.6312}
+{"ticker": "UBER", "name": "Uber Technologies, Inc", "price": "65.96", "as_of": "2026-09-30", "fair_value": "$104.74", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "90", "pe": "38.80", "roic": "8.33%", "f_score": "7", "z_score": "2.88", "p2fv": 0.6298}

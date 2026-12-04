@@ -1,1 +1,1 @@
-{"ticker": "IRM", "name": "IRON MOUNTAIN INC", "price": "107.25", "as_of": "2026-09-30", "fair_value": "$123.57", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "80", "pe": "70.10", "roic": "6.34%", "f_score": "6", "z_score": "N/A (financial)", "p2fv": 0.8679}
+{"ticker": "IRM", "name": "IRON MOUNTAIN INC", "price": "104.87", "as_of": "2026-09-30", "fair_value": "$123.53", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "81", "pe": "68.54", "roic": "6.34%", "f_score": "6", "z_score": "N/A (financial)", "p2fv": 0.849}

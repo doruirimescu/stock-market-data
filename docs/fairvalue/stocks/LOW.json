@@ -1,1 +1,1 @@
-{"ticker": "LOW", "name": "LOWES COMPANIES INC", "price": "236.47", "as_of": "2026-10-30", "fair_value": "$263.00", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "83", "pe": "19.84", "roic": "18.38%", "f_score": "7", "z_score": "3.38", "p2fv": 0.8991}
+{"ticker": "LOW", "name": "LOWES COMPANIES INC", "price": "242.96", "as_of": "2026-10-30", "fair_value": "$262.89", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "84", "pe": "20.38", "roic": "18.38%", "f_score": "7", "z_score": "3.41", "p2fv": 0.9242}

@@ -1,1 +1,1 @@
-{"ticker": "FCX", "name": "FREEPORT-MCMORAN INC", "price": "53.09", "as_of": "2026-09-30", "fair_value": "$48.55", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "82", "pe": "At loss", "roic": "10.34%", "f_score": "5", "z_score": "2.68", "p2fv": 1.0934}
+{"ticker": "FCX", "name": "FREEPORT-MCMORAN INC", "price": "53.50", "as_of": "2026-09-30", "fair_value": "$48.57", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "82", "pe": "At loss", "roic": "10.34%", "f_score": "5", "z_score": "2.70", "p2fv": 1.1015}

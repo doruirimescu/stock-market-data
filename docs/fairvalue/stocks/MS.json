@@ -1,1 +1,1 @@
-{"ticker": "MS", "name": "MORGAN STANLEY", "price": "174.79", "as_of": "2026-09-30", "fair_value": "$183.98", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "82", "pe": "13.86", "roic": "4.02%", "f_score": "4", "z_score": "N/A (financial)", "p2fv": 0.9501}
+{"ticker": "MS", "name": "MORGAN STANLEY", "price": "170.69", "as_of": "2026-09-30", "fair_value": "$183.96", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "84", "pe": "13.54", "roic": "4.02%", "f_score": "4", "z_score": "N/A (financial)", "p2fv": 0.9278}

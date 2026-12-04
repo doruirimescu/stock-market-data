@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SN SharkNinja, Inc. · Investing Nexus</title>
+  <meta name="description" content="Fair Value summary for SharkNinja, Inc. (SN): Fair Value, Quality Score, financial strength, profitability, growth and valuation.">
+  <link rel="stylesheet" href="https://doruirimescu.github.io/nexus-design/nexus.css">
+  <script src="https://doruirimescu.github.io/nexus-design/nexus.js"></script>
+  <link rel="icon" href="https://doruirimescu.github.io/nexus-design/favicon.svg">
+  <style>
+    /* Layout only; colours and components come from nexus.css. */
+    .metric-table td:first-child { color: var(--muted); white-space: normal; }
+    .metric-table td.num { white-space: nowrap; }
+    .metric-table td.num .verdict { display: flex; justify-content: flex-end; margin-top: 2px; white-space: normal; font-size: 12px; }
+    .range { display: flex; align-items: center; gap: 8px; min-width: 120px; }
+    .range .dist-track { flex: 1; position: relative; }
+    .range .tick { position: absolute; top: -3px; bottom: -3px; width: 3px; border-radius: 2px; background: var(--text); }
+    .ranks .dist-label { width: 150px; }
+    .panel .table-wrap { margin: 0 -4px; }
+    .chart.short { height: 340px; }
+    @media (max-width: 640px) { .chart.short { height: 280px; } .ranks .dist-label { width: 110px; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../index.html"><span class="brand-mark">N</span>Investing Nexus</a>
+      <nav class="nav">
+        <a href="../../sp500_today.html?source=fairvalue">S&amp;P 500</a>
+        <a href="../../nasdaq_today.html?source=fairvalue">NASDAQ-100</a>
+        <a href="../../stoxx600_today.html?source=fairvalue">STOXX 600</a>
+        <a href="../index.html" class="active">Fair Value stocks</a>
+        <a href="../validation.html" >Validation</a>
+        <a href="../backtest.html" >Backtest</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <div class="eyebrow">Stock summary · fundamentals to 30 Sep 2026</div>
+    <h1>SharkNinja, Inc. <span class="gradient-text">SN</span></h1>
+    
+    <p class="lead">Price <span class="hl-accent">$262.51</span> on 04 Dec 2026.
+      The Fair Value is <span class="hl-accent">$144.97</span>, so the stock looks <mark>significantly overvalued</mark> at 1.81× its fair value.</p>
+
+    <div class="kpis">
+      <div class="panel kpi"><div class="label">Price</div><div class="value">$262.51</div>
+        <div class="sub">0.00% below 52-week high</div></div>
+      <div class="panel kpi"><div class="label">Fair Value</div><div class="value">$144.97</div>
+        <div class="sub"><span class="verdict over">Significantly Overvalued</span></div></div>
+      
+      <div class="panel kpi"><div class="label">Fair Value Score</div><div class="value">74</div>
+        <div class="sub"><span class="verdict ">Average outperformance potential</span></div></div>
+      <div class="panel kpi"><div class="label">Market cap</div><div class="value">$36.99B</div>
+        <div class="sub">EV $37.41B · yield 0.00%</div></div>
+      <div class="panel kpi"><div class="label">PE (TTM)</div><div class="value">44.04</div>
+        <div class="sub">Shiller PE –</div></div>
+    </div>
+
+    <div class="notice">Interest expense is not reported as a standard XBRL tag; interest coverage and cost of debt are unavailable.</div>
+
+    <h2 class="section">Quality Score breakdown</h2>
+    <div class="two-col">
+      <div class="panel ranks">
+        <h3 class="panel-title">Ranks (1–10)</h3>
+        
+        <div class="dist-row"><div class="dist-label">Financial Strength</div>
+          <div class="dist-track"><div class="dist-bar" style="width:80%;background:var(--under)"></div></div>
+          <div class="dist-count">8</div></div>
+        
+        <div class="dist-row"><div class="dist-label">Profitability Rank</div>
+          <div class="dist-track"><div class="dist-bar" style="width:70%;background:var(--under)"></div></div>
+          <div class="dist-count">7</div></div>
+        
+        <div class="dist-row"><div class="dist-label">Growth Rank</div>
+          <div class="dist-track"><div class="dist-bar" style="width:0%;background:var(--over)"></div></div>
+          <div class="dist-count">–</div></div>
+        
+        <div class="dist-row"><div class="dist-label">Fair Value Rank</div>
+          <div class="dist-track"><div class="dist-bar" style="width:10%;background:var(--over)"></div></div>
+          <div class="dist-count">1</div></div>
+        
+        <div class="dist-row"><div class="dist-label">Momentum Rank</div>
+          <div class="dist-track"><div class="dist-bar" style="width:70%;background:var(--under)"></div></div>
+          <div class="dist-count">7</div></div>
+        
+        <p class="muted small">Predictability – stars. Ranks use Fair Value's published inputs with our own fixed breakpoints.</p>
+      </div>
+      
+<div class="panel">
+  <h3 class="panel-title">Valuation verdicts</h3>
+  <div class="table-wrap"><table class="data metric-table"><tbody>
+  
+<tr><td>Price-to-Fair Value</td><td class="num">1.81 <span class="verdict over">Significantly Overvalued</span></td></tr>
+<tr><td>Altman Z-Score</td><td class="num">9.74 <span class="verdict under">Safe zone</span></td></tr>
+<tr><td>Beneish M-Score</td><td class="num">–</td></tr>
+<tr><td>ROIC</td><td class="num">27.65% <span class="verdict under">ROIC &gt; WACC</span></td></tr>
+<tr><td>Piotroski F-Score</td><td class="num">8</td></tr>
+  </tbody></table></div>
+</div>
+
+    </div>
+
+    <div class="panel chart-panel">
+      <div class="chart-head"><h3>Price vs Fair Value, 10 years</h3>
+        <div class="legend"><span><i style="background:var(--accent)"></i>Price</span><span><i style="background:var(--under)"></i>Fair Value</span></div></div>
+      <div id="chart-gfv" class="chart short"></div>
+    </div>
+
+    <h2 class="section">Fundamentals</h2>
+    <div class="two-col">
+      
+<div class="panel">
+  <h3 class="panel-title">Financial strength</h3>
+  <div class="table-wrap"><table class="data metric-table"><tbody>
+  
+<tr><td>Cash-to-Debt</td><td class="num">0.53</td></tr>
+<tr><td>Equity-to-Asset</td><td class="num">0.50</td></tr>
+<tr><td>Debt-to-Equity</td><td class="num">0.29</td></tr>
+<tr><td>Debt-to-EBITDA</td><td class="num">0.74</td></tr>
+<tr><td>Interest Coverage</td><td class="num">–</td></tr>
+<tr><td>Piotroski F-Score</td><td class="num">8</td></tr>
+<tr><td>Altman Z-Score</td><td class="num">9.74 <span class="verdict under">Safe zone</span></td></tr>
+<tr><td>Beneish M-Score</td><td class="num">–</td></tr>
+<tr><td>WACC</td><td class="num">12.91%</td></tr>
+<tr><td>ROIC</td><td class="num">27.65% <span class="verdict under">ROIC &gt; WACC</span></td></tr>
+  </tbody></table></div>
+</div>
+
+      
+<div class="panel">
+  <h3 class="panel-title">Profitability</h3>
+  <div class="table-wrap"><table class="data metric-table"><tbody>
+  
+<tr><td>Gross Margin</td><td class="num">51.45%</td></tr>
+<tr><td>Operating Margin</td><td class="num">15.58%</td></tr>
+<tr><td>Net Margin</td><td class="num">11.64%</td></tr>
+<tr><td>FCF Margin</td><td class="num">7.01%</td></tr>
+<tr><td>ROE</td><td class="num">30.34%</td></tr>
+<tr><td>ROA</td><td class="num">15.81%</td></tr>
+<tr><td>ROIC</td><td class="num">27.65% <span class="verdict under">ROIC &gt; WACC</span></td></tr>
+<tr><td>ROC (Joel Greenblatt)</td><td class="num">46.87%</td></tr>
+<tr><td>ROCE</td><td class="num">31.08%</td></tr>
+<tr><td>Years of Profitability (10Y)</td><td class="num">5</td></tr>
+  </tbody></table></div>
+</div>
+
+      
+<div class="panel">
+  <h3 class="panel-title">Growth (per share, fiscal years)</h3>
+  <div class="table-wrap"><table class="data metric-table"><tbody>
+  
+<tr><td>3-Year Revenue per share Growth</td><td class="num">18.97%</td></tr>
+<tr><td>5-Year Revenue per share Growth</td><td class="num">–</td></tr>
+<tr><td>10-Year Revenue per share Growth</td><td class="num">–</td></tr>
+<tr><td>3-Year EBITDA per share Growth</td><td class="num">38.09%</td></tr>
+<tr><td>5-Year EBITDA per share Growth</td><td class="num">–</td></tr>
+<tr><td>3-Year EPS Growth</td><td class="num">43.55%</td></tr>
+<tr><td>5-Year EPS Growth</td><td class="num">–</td></tr>
+<tr><td>3-Year FCF per share Growth</td><td class="num">56.43%</td></tr>
+<tr><td>5-Year FCF per share Growth</td><td class="num">–</td></tr>
+<tr><td>3-Year Book value per share Growth</td><td class="num">12.86%</td></tr>
+  </tbody></table></div>
+</div>
+
+      
+<div class="panel">
+  <h3 class="panel-title">Liquidity</h3>
+  <div class="table-wrap"><table class="data metric-table"><tbody>
+  
+<tr><td>Current Ratio</td><td class="num">2.04</td></tr>
+<tr><td>Quick Ratio</td><td class="num">1.39</td></tr>
+<tr><td>Cash Ratio</td><td class="num">0.22</td></tr>
+<tr><td>Days Sales Outstanding</td><td class="num">106.0</td></tr>
+<tr><td>Days Inventory</td><td class="num">148.0</td></tr>
+<tr><td>Days Payable</td><td class="num">96.8</td></tr>
+<tr><td>Cash Conversion Cycle</td><td class="num">157.1</td></tr>
+  </tbody></table></div>
+</div>
+
+      
+<div class="panel">
+  <h3 class="panel-title">Dividends &amp; buybacks</h3>
+  <div class="table-wrap"><table class="data metric-table"><tbody>
+  
+<tr><td>Dividend Yield</td><td class="num">0.00%</td></tr>
+<tr><td>Dividends per Share (TTM)</td><td class="num">$0.00</td></tr>
+<tr><td>Dividend Payout Ratio</td><td class="num">0.00</td></tr>
+<tr><td>3-Year Dividend per share Growth</td><td class="num">–</td></tr>
+<tr><td>5-Year Yield-on-Cost</td><td class="num">–</td></tr>
+<tr><td>Buyback Yield</td><td class="num">0.00%</td></tr>
+<tr><td>3-Year Share Buyback Ratio</td><td class="num">-0.74%</td></tr>
+<tr><td>Shareholder Yield</td><td class="num">0.11%</td></tr>
+  </tbody></table></div>
+</div>
+
+      
+<div class="panel">
+  <h3 class="panel-title">Momentum</h3>
+  <div class="table-wrap"><table class="data metric-table"><tbody>
+  
+<tr><td>5-Day RSI</td><td class="num">88.56</td></tr>
+<tr><td>9-Day RSI</td><td class="num">79.86</td></tr>
+<tr><td>14-Day RSI</td><td class="num">75.48</td></tr>
+<tr><td>6-1 Month Momentum</td><td class="num">77.57%</td></tr>
+<tr><td>12-1 Month Momentum</td><td class="num">106.14%</td></tr>
+<tr><td>52-Week High</td><td class="num">$262.51</td></tr>
+<tr><td>52-Week Low</td><td class="num">$97.62</td></tr>
+<tr><td>Beta</td><td class="num">1.37</td></tr>
+  </tbody></table></div>
+</div>
+
+    </div>
+
+    <h2 class="section">Valuation</h2>
+    <div class="panel">
+      <h3 class="panel-title">Ratios against their own 10-year range</h3>
+      <div class="table-wrap"><table class="data metric-table" data-list>
+        <thead><tr><th data-list="title">Ratio</th><th class="num" data-list="value">Current</th><th class="num">10y min</th><th class="num">Median</th><th class="num">10y max</th><th data-list="note">Position in 10-year range</th></tr></thead>
+        <tbody>
+        
+        <tr><td>PE Ratio (TTM)</td><td class="num">44.04</td>
+          <td class="num">16.11</td><td class="num">33.97</td><td class="num">92.61</td>
+          <td><div class="range"><div class="dist-track"><div class="tick" style="left:calc(74.0% - 1px)"></div></div>
+            <span class="verdict over">Pricier than 74%</span></div></td>
+          </tr>
+        
+        <tr><td>PS Ratio</td><td class="num">5.12</td>
+          <td class="num">1.01</td><td class="num">2.53</td><td class="num">5.12</td>
+          <td><div class="range"><div class="dist-track"><div class="tick" style="left:calc(100.0% - 1px)"></div></div>
+            <span class="verdict over">Pricier than 100%</span></div></td>
+          </tr>
+        
+        <tr><td>PB Ratio</td><td class="num">11.70</td>
+          <td class="num">2.04</td><td class="num">6.68</td><td class="num">11.75</td>
+          <td><div class="range"><div class="dist-track"><div class="tick" style="left:calc(100.0% - 1px)"></div></div>
+            <span class="verdict over">Pricier than 100%</span></div></td>
+          </tr>
+        
+        <tr><td>Price-to-Free-Cash-Flow</td><td class="num">73.03</td>
+          <td class="num">25.65</td><td class="num">48.57</td><td class="num">98.15</td>
+          <td><div class="range"><div class="dist-track"><div class="tick" style="left:calc(88.0% - 1px)"></div></div>
+            <span class="verdict over">Pricier than 88%</span></div></td>
+          </tr>
+        
+        <tr><td>Price-to-Tangible-Book</td><td class="num">19.67</td>
+          <td class="num muted">–</td><td class="num muted">–</td><td class="num muted">–</td><td class="muted small"></td></tr>
+        
+        <tr><td>Price-to-Operating-Cash-Flow</td><td class="num">53.27</td>
+          <td class="num muted">–</td><td class="num muted">–</td><td class="num muted">–</td><td class="muted small"></td></tr>
+        
+        <tr><td>EV-to-EBIT</td><td class="num">34.57</td>
+          <td class="num muted">–</td><td class="num muted">–</td><td class="num muted">–</td><td class="muted small"></td></tr>
+        
+        <tr><td>EV-to-EBITDA</td><td class="num">30.16</td>
+          <td class="num muted">–</td><td class="num muted">–</td><td class="num muted">–</td><td class="muted small"></td></tr>
+        
+        <tr><td>EV-to-Revenue</td><td class="num">5.16</td>
+          <td class="num muted">–</td><td class="num muted">–</td><td class="num muted">–</td><td class="muted small"></td></tr>
+        
+        <tr><td>EV-to-FCF</td><td class="num">73.55</td>
+          <td class="num muted">–</td><td class="num muted">–</td><td class="num muted">–</td><td class="muted small"></td></tr>
+        
+        <tr><td>PEG Ratio</td><td class="num">–</td>
+          <td class="num muted">–</td><td class="num muted">–</td><td class="num muted">–</td><td class="muted small">5-year EBITDA/share growth, as the reference provider</td></tr>
+        
+        <tr><td>Shiller PE</td><td class="num">–</td>
+          <td class="num muted">–</td><td class="num muted">–</td><td class="num muted">–</td><td class="muted small"></td></tr>
+        
+        <tr><td>Earnings Yield (Greenblatt)</td><td class="num">2.89%</td>
+          <td class="num muted">–</td><td class="num muted">–</td><td class="num muted">–</td><td class="muted small"></td></tr>
+        
+        <tr><td>FCF Yield</td><td class="num">1.38%</td>
+          <td class="num muted">–</td><td class="num muted">–</td><td class="num muted">–</td><td class="muted small"></td></tr>
+        
+        <tr><td>Forward Rate of Return (Yacktman)</td><td class="num">–</td>
+          <td class="num muted">–</td><td class="num muted">–</td><td class="num muted">–</td><td class="muted small"></td></tr>
+        
+        </tbody></table></div>
+    </div>
+
+    <div class="two-col" style="margin-top:14px">
+      <div class="panel">
+        <h3 class="panel-title">Intrinsic value estimates</h3>
+        <div class="table-wrap"><table class="data metric-table" data-list>
+          <thead><tr><th data-list="title">Model</th><th class="num" data-list="value">Value</th><th class="num" data-list="note">Price / value</th></tr></thead><tbody>
+          
+          
+          <tr><td>Fair Value (Fair Value)</td><td class="num">$144.97</td>
+            <td class="num"><span class="verdict over">1.81× over</span></td></tr>
+          
+          
+          <tr><td>IV15 (15% Hurdle Value)</td><td class="num">$79.88</td>
+            <td class="num"><span class="verdict over">3.29× over</span></td></tr>
+          
+          
+          <tr><td>DCF (Earnings Based)</td><td class="num">$63.78</td>
+            <td class="num"><span class="verdict over">4.12× over</span></td></tr>
+          
+          
+          <tr><td>Intrinsic Value: Projected FCF</td><td class="num">$32.74</td>
+            <td class="num"><span class="verdict over">8.02× over</span></td></tr>
+          
+          
+          <tr><td>Median PS Value</td><td class="num">$129.76</td>
+            <td class="num"><span class="verdict over">2.02× over</span></td></tr>
+          
+          
+          <tr><td>Peter Lynch Fair Value</td><td class="num">–</td>
+            <td class="num">–</td></tr>
+          
+          
+          <tr><td>Graham Number</td><td class="num">$42.31</td>
+            <td class="num"><span class="verdict over">6.20× over</span></td></tr>
+          
+          
+          <tr><td>Earnings Power Value</td><td class="num">–</td>
+            <td class="num">–</td></tr>
+          
+          
+          <tr><td>Net Current Asset Value</td><td class="num">$9.51</td>
+            <td class="num"><span class="verdict over">27.61× over</span></td></tr>
+          
+          <tr><td>Net-Net Working Capital</td><td class="num">-$2.47</td><td class="num">–</td></tr>
+          </tbody></table></div>
+        <p class="muted small">growth 5.0% for 10y, terminal 4% for 10y, discount 12%.</p>
+      </div>
+      <div class="panel chart-panel" style="margin-top:0">
+        <div class="chart-head"><h3>PE ratio, 10 years</h3>
+          <div class="legend"><span><i style="background:var(--accent)"></i>PE (TTM)</span><span><i style="background:var(--faint)"></i>10y median</span></div></div>
+        <div id="chart-pe" class="chart short"></div>
+      </div>
+    </div>
+
+    
+    <h2 class="section">Reverse DCF and IV15</h2>
+    <p class="muted">What growth does the price already assume? Both models start from owner free cash flow: FCF minus
+      stock-based compensation, per diluted share.
+      At $262.51 the market is pricing in <mark>36.7% a year</mark> for
+      10 years.
+      To earn 15% a year from here, owner FCF would have to grow <span class="hl-accent">26.6%</span> a year for 15 years.</p>
+    <div class="two-col">
+      <div class="panel">
+        <h3 class="panel-title">What the price implies</h3>
+        <div class="table-wrap"><table class="data metric-table"><tbody>
+          
+<tr><td>Owner FCF per Share (FCF − SBC)</td><td class="num">$2.66</td></tr>
+<tr><td>Reverse DCF: Implied Growth</td><td class="num">36.68%</td></tr>
+<tr><td>Reverse DCF: Discount Rate (Cost of Equity)</td><td class="num">13.23%</td></tr>
+<tr><td>Growth Needed for a 15% Return</td><td class="num">26.60%</td></tr>
+<tr><td>IV15 (15% Hurdle Value)</td><td class="num">$79.88</td></tr>
+          
+          <tr><td>Price-to-IV15</td><td class="num"><span class="verdict over">3.29× over</span></td></tr>
+        </tbody></table></div>
+        <h3 class="panel-title" style="margin-top:14px">Its record (per share, fiscal years)</h3>
+        <div class="table-wrap"><table class="data metric-table"><tbody>
+          
+<tr><td>5-Year FCF per share Growth</td><td class="num">–</td></tr>
+<tr><td>10-Year FCF per share Growth</td><td class="num">–</td></tr>
+<tr><td>5-Year Revenue per share Growth</td><td class="num">–</td></tr>
+<tr><td>10-Year Revenue per share Growth</td><td class="num">–</td></tr>
+<tr><td>10-Year EPS Growth</td><td class="num">–</td></tr>
+        </tbody></table></div>
+        <p class="muted small">Reverse DCF: owner FCF grows at the implied rate for 10 years, then 3% forever,
+          discounted at the cost of equity (10-year Treasury + beta × 6%, at least 6%).
+          IV15, as in the <a href="../../iv15_calculator.html">IV15 calculator</a>: owner FCF +15%/yr for 15y, 15x exit, 15% discount.</p>
+      </div>
+      <div class="panel chart-panel" style="margin-top:0">
+        <div class="chart-head"><h3>Value per share at each growth rate</h3>
+          <div class="legend"><span><i class="sw-accent ln"></i>Reverse DCF model</span><span><i class="sw-series-2 ln"></i>IV15 model</span><span><i class="sw-neutral ln"></i>Price</span></div></div>
+        <div id="chart-growth" class="chart short"></div>
+        <p class="muted small">Where a curve crosses the price is the growth the price implies under that model. Annual owner-FCF growth on the horizontal axis.</p>
+        
+      </div>
+    </div>
+
+    <h2 class="section">Financials by fiscal year</h2>
+    <div class="panel chart-panel">
+      <div class="chart-head"><h3>Revenue, net income and free cash flow</h3>
+        <div class="legend"><span><i style="background:var(--accent)"></i>Revenue</span><span><i style="background:var(--under)"></i>Net income</span><span><i style="background:var(--hl-text)"></i>Free cash flow</span></div></div>
+      <div id="chart-fin" class="chart short"></div>
+    </div>
+    <div class="table-wrap" style="margin-top:14px"><table class="data" data-list>
+      <thead><tr><th data-list="title">Fiscal year</th><th class="num" data-list="value">Revenue</th><th class="num">Gross margin</th><th class="num">Op. margin</th><th class="num" data-list="note" data-list-prefix="Net income">Net income</th><th class="num">EPS</th><th class="num">FCF</th><th class="num">DPS</th><th class="num">Shares</th><th class="num">Debt</th><th class="num">Equity</th><th class="num">ROE</th></tr></thead>
+      <tbody>
+        <tr><td class="sym">2025-12</td><td class="num">$6.40B</td><td class="num">49.0%</td><td class="num">14.4%</td>
+          <td class="num">$701.40M</td><td class="num">4.94</td><td class="num">$488.05M</td><td class="num">0.00</td>
+          <td class="num">142.09M</td><td class="num">$901.52M</td><td class="num">$2.68B</td><td class="num">30.4%</td></tr>
+      
+        <tr><td class="sym">2024-12</td><td class="num">$5.53B</td><td class="num">48.1%</td><td class="num">11.7%</td>
+          <td class="num">$438.70M</td><td class="num">3.11</td><td class="num">$308.93M</td><td class="num">0.00</td>
+          <td class="num">141.08M</td><td class="num">$938.99M</td><td class="num">$1.94B</td><td class="num">25.7%</td></tr>
+      
+        <tr><td class="sym">2023-12</td><td class="num">$4.25B</td><td class="num">44.9%</td><td class="num">8.8%</td>
+          <td class="num">$167.10M</td><td class="num">1.20</td><td class="num">$157.86M</td><td class="num">1.08</td>
+          <td class="num">139.42M</td><td class="num">$871.07M</td><td class="num">$1.48B</td><td class="num">10.1%</td></tr>
+      
+        <tr><td class="sym">2022-12</td><td class="num">$3.72B</td><td class="num">37.9%</td><td class="num">8.6%</td>
+          <td class="num">$232.35M</td><td class="num">1.67</td><td class="num">$124.71M</td><td class="num">0.00</td>
+          <td class="num">138.98M</td><td class="num">$510.96M</td><td class="num">$1.83B</td><td class="num">12.9%</td></tr>
+      
+        <tr><td class="sym">2021-12</td><td class="num">$3.73B</td><td class="num">38.6%</td><td class="num">11.8%</td>
+          <td class="num">$331.11M</td><td class="num">2.38</td><td class="num">$181.16M</td><td class="num">0.00</td>
+          <td class="num">138.98M</td><td class="num">–</td><td class="num">$1.76B</td><td class="num">18.8%</td></tr>
+      </tbody></table></div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">Fundamentals from SEC EDGAR XBRL filings; prices and dividends from Yahoo Finance; CPI from FRED.
+      Metrics follow Fair Value definitions where published. Fair Value and Quality Score are Fair Value reconstructions, not Fair Value's numbers.
+      Generated 04 Dec 2026. Nothing here is investment advice.</div>
+  </footer>
+
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<script>
+  const CUR = "$";   // currency label for chart axes and tooltips
+  const D = {"dates": ["2023-07-31", "2023-08-31", "2023-09-30", "2023-10-31", "2023-11-30", "2023-12-31", "2024-01-31", "2024-02-29", "2024-03-31", "2024-04-30", "2024-05-31", "2024-06-30", "2024-07-31", "2024-08-31", "2024-09-30", "2024-10-31", "2024-11-30", "2024-12-31", "2025-01-31", "2025-02-28", "2025-03-31", "2025-04-30", "2025-05-31", "2025-06-30", "2025-07-31", "2025-08-31", "2025-09-30", "2025-10-31", "2025-11-30", "2025-12-31", "2026-01-31", "2026-02-28", "2026-03-31", "2026-04-30", "2026-05-31", "2026-06-30", "2026-07-31", "2026-08-31", "2026-09-30", "2026-10-31", "2026-11-30", "2026-12-31"], "price": [42.31, 34.92, 46.36, 41.76, 47.0, 51.17, 46.72, 54.0, 62.29, 64.28, 76.62, 75.15, 76.85, 95.82, 108.71, 92.21, 100.55, 97.36, 111.81, 105.09, 83.41, 80.5, 91.93, 98.99, 116.1, 116.96, 103.15, 85.5, 97.57, 111.9, 118.2, 122.87, 105.9, 115.53, 121.89, 152.27, 161.77, 192.49, 180.12, 208.0, 235.7, 262.51], "fair_value": [75.63, 75.63, 75.63, 75.63, 75.63, 86.27, 86.27, 86.27, 86.27, 86.27, 86.27, 86.27, 86.27, 86.27, 86.27, 86.27, 86.27, 110.8, 110.8, 110.8, 110.8, 110.8, 110.8, 110.8, 110.8, 110.8, 110.8, 110.8, 110.8, 127.34, 127.34, 127.34, 130.88, 130.88, 130.88, 138.07, 138.07, 138.07, 144.97, 144.97, 144.97, 144.97], "pe_dates": ["2023-07-31", "2023-08-31", "2023-09-30", "2023-10-31", "2023-11-30", "2023-12-31", "2024-01-31", "2024-02-29", "2024-03-31", "2024-04-30", "2024-05-31", "2024-06-30", "2024-07-31", "2024-08-31", "2024-09-30", "2024-10-31", "2024-11-30", "2024-12-31", "2025-01-31", "2025-02-28", "2025-03-31", "2025-04-30", "2025-05-31", "2025-06-30", "2025-07-31", "2025-08-31", "2025-09-30", "2025-10-31", "2025-11-30", "2025-12-31", "2026-01-31", "2026-02-28", "2026-03-31", "2026-04-30", "2026-05-31", "2026-06-30", "2026-07-31", "2026-08-31", "2026-09-30", "2026-10-31", "2026-11-30", "2026-12-31"], "pe": [25.34, 20.91, 27.76, 25.01, 28.14, 30.64, 38.93, 45.0, 51.91, 53.57, 63.85, 62.63, 64.04, 79.85, 90.59, 76.84, 83.79, 31.31, 35.95, 33.79, 26.82, 25.88, 29.56, 31.83, 37.33, 37.61, 33.17, 27.49, 31.37, 22.65, 23.93, 24.87, 21.35, 23.29, 24.57, 31.08, 33.01, 39.28, 30.22, 34.9, 39.55, 44.04], "fy": ["2021", "2022", "2023", "2024", "2025"], "revenue": [3726994000.0, 3717366000.0, 4253710000.0, 5528639000.0, 6399188000.0], "net_income": [331113000.0, 232354000.0, 167100000.0, 438700000.0, 701400000.0], "fcf": [181155000.0, 124707000.0, 157860000.0, 308933000.0, 488050000.0], "growth_curve": {"growth": [-10.0, -9.0, -8.0, -7.0, -6.0, -5.0, -4.0, -3.0, -2.0, -1.0, 0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0], "reverse_dcf": [11.98, 12.69, 13.45, 14.28, 15.16, 16.11, 17.13, 18.23, 19.41, 20.69, 22.05, 23.52, 25.11, 26.81, 28.64, 30.6, 32.71, 34.98, 37.42, 40.04, 42.86, 45.88, 49.12, 52.6, 56.33, 60.33, 64.62, 69.22, 74.14, 79.42, 85.07, 91.11, 97.58, 104.5, 111.9, 119.8, 128.25, 137.27, 146.91, 157.19, 168.16, 179.86, 192.34, 205.64, 219.8, 234.89, 250.96, 268.05, 286.24, 305.58, 326.15], "iv15": [10.35, 10.99, 11.68, 12.44, 13.28, 14.2, 15.22, 16.34, 17.58, 18.96, 20.48, 22.17, 24.04, 26.13, 28.44, 31.02, 33.89, 37.08, 40.64, 44.6, 49.01, 53.93, 59.41, 65.51, 72.31, 79.88, 88.32, 97.71, 108.16, 119.79, 132.73, 147.11, 163.1, 180.86, 200.59, 222.49, 246.79, 273.73, 303.6, 336.7, 373.35, 413.91, 458.77, 508.38, 563.19, 623.73, 690.56, 764.28, 845.57, 935.15, 1033.81]}};
+  const C = Nexus.colors;
+  const GOLD = C.series2;
+  const line = (x, y, name, color, extra) => Object.assign({ type: "scatter", mode: "lines", x, y, name, line: { color, width: 2 },
+    hovertemplate: "%{x|%b %Y}<br>" + name + ": %{y:.2f}<extra></extra>" }, extra || {});
+  const traces = [line(D.dates, D.price, "Price", C.accent)];
+  if (D.fair_value) traces.push(line(D.dates, D.fair_value, "Fair Value", C.positive, { line: { color: C.positive, width: 2, dash: "dot" } }));
+  Plotly.newPlot("chart-gfv", traces, Nexus.plotlyLayout({ showlegend: false, yaxis: { tickprefix: CUR }, hovermode: "x unified" }), Nexus.plotlyConfig);
+
+  const pe = D.pe.filter(v => v !== null).sort((a, b) => a - b);
+  const med = pe.length ? pe[Math.floor(pe.length / 2)] : null;
+  const peTraces = [line(D.pe_dates, D.pe, "PE", C.accent)];
+  if (med !== null) peTraces.push(line([D.pe_dates[0], D.pe_dates[D.pe_dates.length - 1]], [med, med], "10y median", C.faint, { line: { color: C.faint, width: 1.5, dash: "dash" } }));
+  Plotly.newPlot("chart-pe", peTraces, Nexus.plotlyLayout({ showlegend: false, hovermode: "x unified" }), Nexus.plotlyConfig);
+
+  const bar = (y, name, color) => ({ type: "bar", x: D.fy, y: y.map(v => v === null ? null : v / 1e9), name,
+    marker: { color, cornerradius: 3 }, hovertemplate: "FY%{x}<br>" + name + ": " + CUR + "%{y:.1f}B<extra></extra>" });
+  Plotly.newPlot("chart-fin", [bar(D.revenue, "Revenue", C.accent), bar(D.net_income, "Net income", C.positive), bar(D.fcf, "Free cash flow", GOLD)],
+    Nexus.plotlyLayout({ barmode: "group", showlegend: false, yaxis: { tickprefix: CUR, ticksuffix: "B" } }), Nexus.plotlyConfig);
+  // Charts are drawn before the remote stylesheet settles the layout; fit them once it has.
+  if (D.growth_curve) {
+    const G = D.growth_curve, price = 262.51;
+    const curve = (y, name, color) => line(G.growth, y, name, color, {
+      hovertemplate: "%{x:.0f}% a year<br>" + name + ": " + CUR + "%{y:.2f}<extra></extra>" });
+    const top = Math.max(price * 2.5, ...G.reverse_dcf.slice(0, 11), ...G.iv15.slice(0, 11));
+    Plotly.newPlot("chart-growth", [
+      curve(G.reverse_dcf, "Reverse DCF model", C.accent), curve(G.iv15, "IV15 model", GOLD),
+      line([G.growth[0], G.growth[G.growth.length - 1]], [price, price], "Price", C.neutral,
+        { line: { color: C.neutral, width: 1.5, dash: "dash" }, hovertemplate: "Price: " + CUR + "%{y:.2f}<extra></extra>" }),
+      
+      { type: "scatter", mode: "markers", x: [36.68], y: [price], name: "Implied by the price",
+        marker: { color: C.accent, size: 10, line: { color: C.surface, width: 2 } },
+        hovertemplate: "Implied by the price: %{x:.1f}% a year<extra></extra>" },
+      { type: "scatter", mode: "markers", x: [26.60], y: [price], name: "Needed for 15% a year",
+        marker: { color: GOLD, size: 10, line: { color: C.surface, width: 2 } },
+        hovertemplate: "Needed for 15% a year: %{x:.1f}% a year<extra></extra>" },
+    ], Nexus.plotlyLayout({ showlegend: false, hovermode: "closest", xaxis: { ticksuffix: "%" },
+      yaxis: { tickprefix: CUR, range: [0, top] } }), Nexus.plotlyConfig);
+  }
+  window.addEventListener("load", () => document.querySelectorAll(".js-plotly-plot").forEach(el => Plotly.Plots.resize(el)));
+</script>
+
+</body>
+</html>

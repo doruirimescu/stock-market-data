@@ -1,1 +1,1 @@
-{"ticker": "XOM", "name": "ExxonMobil Holdings Corp", "price": "163.06", "as_of": "2026-09-30", "fair_value": "$146.53", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "86", "pe": "16.78", "roic": "11.24%", "f_score": "8", "z_score": "4.00", "p2fv": 1.1128}
+{"ticker": "XOM", "name": "ExxonMobil Holdings Corp", "price": "161.45", "as_of": "2026-09-30", "fair_value": "$146.54", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "86", "pe": "16.61", "roic": "11.24%", "f_score": "8", "z_score": "3.98", "p2fv": 1.1017}
