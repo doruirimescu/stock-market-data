@@ -1,1 +1,1 @@
-{"ticker": "MDLZ", "name": "Mondelez International, Inc.", "price": "67.36", "as_of": "2026-09-30", "fair_value": "$71.65", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "85", "pe": "21.18", "roic": "6.72%", "f_score": "9", "z_score": "2.56", "p2fv": 0.9401}
+{"ticker": "MDLZ", "name": "Mondelez International, Inc.", "price": "66.53", "as_of": "2026-09-30", "fair_value": "$71.65", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "87", "pe": "20.92", "roic": "6.72%", "f_score": "9", "z_score": "2.54", "p2fv": 0.9285}

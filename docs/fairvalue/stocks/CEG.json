@@ -1,1 +1,1 @@
-{"ticker": "CEG", "name": "Constellation Energy Corp", "price": "252.17", "as_of": "2026-06-30", "fair_value": "$283.22", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "76", "pe": "24.65", "roic": "4.43%", "f_score": "3", "z_score": "1.51", "p2fv": 0.8904}
+{"ticker": "CEG", "name": "Constellation Energy Corp", "price": "248.05", "as_of": "2026-06-30", "fair_value": "$283.22", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "76", "pe": "24.25", "roic": "4.43%", "f_score": "3", "z_score": "1.50", "p2fv": 0.8758}

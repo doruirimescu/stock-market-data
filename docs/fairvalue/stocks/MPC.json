@@ -1,1 +1,1 @@
-{"ticker": "MPC", "name": "Marathon Petroleum Corp", "price": "369.34", "as_of": "2026-09-30", "fair_value": "$293.37", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "84", "pe": "7.32", "roic": "25.25%", "f_score": "9", "z_score": "4.11", "p2fv": 1.259}
+{"ticker": "MPC", "name": "Marathon Petroleum Corp", "price": "376.21", "as_of": "2026-09-30", "fair_value": "$293.37", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "83", "pe": "7.45", "roic": "25.25%", "f_score": "9", "z_score": "4.13", "p2fv": 1.2824}

@@ -1,1 +1,1 @@
-{"ticker": "NEE", "name": "NEXTERA ENERGY INC", "price": "88.32", "as_of": "2026-03-31", "fair_value": "$80.29", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "80", "pe": "22.42", "roic": "3.96%", "f_score": "4", "z_score": "1.14", "p2fv": 1.1}
+{"ticker": "NEE", "name": "NEXTERA ENERGY INC", "price": "87.44", "as_of": "2026-03-31", "fair_value": "$80.29", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "80", "pe": "22.19", "roic": "3.96%", "f_score": "4", "z_score": "1.13", "p2fv": 1.089}

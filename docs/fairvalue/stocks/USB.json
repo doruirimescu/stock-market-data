@@ -1,1 +1,1 @@
-{"ticker": "USB", "name": "US BANCORP \\DE\\", "price": "56.94", "as_of": "2026-09-30", "fair_value": "$52.71", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "88", "pe": "11.06", "roic": "1.20%", "f_score": "6", "z_score": "N/A (financial)", "p2fv": 1.0802}
+{"ticker": "USB", "name": "US BANCORP DE", "price": "56.72", "as_of": "2026-09-30", "fair_value": "$52.71", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "87", "pe": "11.01", "roic": "1.20%", "f_score": "6", "z_score": "N/A (financial)", "p2fv": 1.076}
