@@ -1659,11 +1659,6 @@
     "company": "Huntington Bancshares Inc",
     "error": "HTTP Error 403: Forbidden"
   },
-  "ULTA": {
-    "symbol": "ULTA",
-    "company": "Ulta Beauty, Inc. Common Stock",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "DTE": {
     "symbol": "DTE",
     "company": "DTE Energy Company",
@@ -1687,6 +1682,11 @@
   "HPQ": {
     "symbol": "HPQ",
     "company": "HP Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "ULTA": {
+    "symbol": "ULTA",
+    "company": "Ulta Beauty, Inc. Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
   "DOV": {
@@ -1897,7 +1897,7 @@
   "FFIV": {
     "symbol": "FFIV",
     "company": "F5, Inc. Common Stock",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "No equity found for 'F5, Inc. Common Stock'."
   },
   "RF": {
     "symbol": "RF",
@@ -2477,7 +2477,7 @@
   "AOS": {
     "symbol": "AOS",
     "company": "A.O. Smith Corporation",
-    "error": "No equity found for 'A.O. Smith Corporation'."
+    "error": "HTTP Error 403: Forbidden"
   },
   "NCLH": {
     "symbol": "NCLH",
