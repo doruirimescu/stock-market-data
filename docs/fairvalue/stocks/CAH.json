@@ -1,1 +1,1 @@
-{"ticker": "CAH", "name": "CARDINAL HEALTH INC", "price": "270.11", "as_of": "2026-09-30", "fair_value": "$183.95", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "79", "pe": "34.94", "roic": "11.65%", "f_score": "8", "z_score": "5.02", "p2fv": 1.4684}
+{"ticker": "CAH", "name": "CARDINAL HEALTH INC", "price": "268.36", "as_of": "2026-09-30", "fair_value": "$184.36", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "79", "pe": "34.72", "roic": "11.65%", "f_score": "8", "z_score": "5.02", "p2fv": 1.4556}

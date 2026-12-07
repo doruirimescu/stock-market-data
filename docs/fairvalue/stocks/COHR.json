@@ -1,1 +1,1 @@
-{"ticker": "COHR", "name": "COHERENT CORP.", "price": "244.30", "as_of": "2026-09-30", "fair_value": "$119.86", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "70", "pe": "50.58", "roic": "7.71%", "f_score": "4", "z_score": "4.33", "p2fv": 2.0383}
+{"ticker": "COHR", "name": "COHERENT CORP.", "price": "238.58", "as_of": "2026-09-30", "fair_value": "$120.19", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "70", "pe": "49.40", "roic": "7.71%", "f_score": "4", "z_score": "4.25", "p2fv": 1.985}

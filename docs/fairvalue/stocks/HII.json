@@ -1,1 +1,1 @@
-{"ticker": "HII", "name": "HUNTINGTON INGALLS INDUSTRIES, INC.", "price": "315.12", "as_of": "2026-09-30", "fair_value": "$313.56", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "79", "pe": "16.97", "roic": "5.41%", "f_score": "7", "z_score": "3.00", "p2fv": 1.005}
+{"ticker": "HII", "name": "HUNTINGTON INGALLS INDUSTRIES, INC.", "price": "307.56", "as_of": "2026-09-30", "fair_value": "$313.66", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "80", "pe": "16.56", "roic": "5.41%", "f_score": "7", "z_score": "2.97", "p2fv": 0.9806}

@@ -1,1 +1,1 @@
-{"ticker": "CF", "name": "CF Industries Holdings, Inc.", "price": "120.31", "as_of": "2026-09-30", "fair_value": "$130.89", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "93", "pe": "8.48", "roic": "21.94%", "f_score": "9", "z_score": "3.33", "p2fv": 0.9192}
+{"ticker": "CF", "name": "CF Industries Holdings, Inc.", "price": "117.73", "as_of": "2026-09-30", "fair_value": "$130.91", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "91", "pe": "8.30", "roic": "21.94%", "f_score": "9", "z_score": "3.29", "p2fv": 0.8993}

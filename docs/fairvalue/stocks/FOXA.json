@@ -1,1 +1,1 @@
-{"ticker": "FOXA", "name": "Fox Corp", "price": "68.37", "as_of": "2026-09-30", "fair_value": "$62.65", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "84", "pe": "14.49", "roic": "14.89%", "f_score": "7", "z_score": "1.90", "p2fv": 1.0912}
+{"ticker": "FOXA", "name": "Fox Corp", "price": "70.20", "as_of": "2026-09-30", "fair_value": "$62.68", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "82", "pe": "14.87", "roic": "14.89%", "f_score": "7", "z_score": "1.90", "p2fv": 1.1199}

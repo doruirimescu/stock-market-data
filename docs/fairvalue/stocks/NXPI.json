@@ -1,1 +1,1 @@
-{"ticker": "NXPI", "name": "NXP Semiconductors N.V.", "price": "268.60", "as_of": "2026-09-27", "fair_value": "$260.37", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "85", "pe": "21.13", "roic": "16.37%", "f_score": "8", "z_score": "3.96", "p2fv": 1.0316}
+{"ticker": "NXPI", "name": "NXP Semiconductors N.V.", "price": "260.15", "as_of": "2026-09-27", "fair_value": "$260.80", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "86", "pe": "20.47", "roic": "16.37%", "f_score": "8", "z_score": "3.88", "p2fv": 0.9975}

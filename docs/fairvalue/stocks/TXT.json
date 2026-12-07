@@ -1,1 +1,1 @@
-{"ticker": "TXT", "name": "TEXTRON INC", "price": "83.29", "as_of": "2026-10-03", "fair_value": "$99.04", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "89", "pe": "15.01", "roic": "5.45%", "f_score": "7", "z_score": "2.38", "p2fv": 0.8409}
+{"ticker": "TXT", "name": "TEXTRON INC", "price": "80.85", "as_of": "2026-10-03", "fair_value": "$98.92", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "89", "pe": "14.57", "roic": "5.45%", "f_score": "7", "z_score": "2.35", "p2fv": 0.8173}

@@ -1,1 +1,1 @@
-{"ticker": "SNPS", "name": "SYNOPSYS INC", "price": "406.45", "as_of": "2026-07-31", "fair_value": "$622.56", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "87", "pe": "71.06", "roic": "1.49%", "f_score": "5", "z_score": "3.51", "p2fv": 0.6529}
+{"ticker": "SNPS", "name": "SYNOPSYS INC", "price": "398.27", "as_of": "2026-07-31", "fair_value": "$621.39", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "86", "pe": "69.63", "roic": "1.49%", "f_score": "5", "z_score": "3.46", "p2fv": 0.6409}

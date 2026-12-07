@@ -1,1 +1,1 @@
-{"ticker": "ORCL", "name": "ORACLE CORP", "price": "97.52", "as_of": "2026-08-31", "fair_value": "$188.76", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "84", "pe": "15.29", "roic": "\u2013", "f_score": "5", "z_score": "1.26", "p2fv": 0.5166}
+{"ticker": "ORCL", "name": "ORACLE CORP", "price": "93.29", "as_of": "2026-08-31", "fair_value": "$188.86", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "83", "pe": "14.62", "roic": "\u2013", "f_score": "5", "z_score": "1.23", "p2fv": 0.494}
