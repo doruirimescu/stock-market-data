@@ -1,1 +1,1 @@
-{"ticker": "ADBE", "name": "ADOBE INC.", "price": "216.31", "as_of": "2026-08-28", "fair_value": "$495.88", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "92", "pe": "12.08", "roic": "27.51%", "f_score": "8", "z_score": "6.94", "p2fv": 0.4362}
+{"ticker": "ADBE", "name": "ADOBE INC.", "price": "219.53", "as_of": "2026-08-28", "fair_value": "$494.41", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "92", "pe": "12.26", "roic": "27.51%", "f_score": "8", "z_score": "6.98", "p2fv": 0.444}

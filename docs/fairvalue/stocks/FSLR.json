@@ -1,1 +1,1 @@
-{"ticker": "FSLR", "name": "FIRST SOLAR, INC.", "price": "145.23", "as_of": "2026-09-30", "fair_value": "$226.41", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "89", "pe": "8.40", "roic": "16.43%", "f_score": "6", "z_score": "4.89", "p2fv": 0.6415}
+{"ticker": "FSLR", "name": "FIRST SOLAR, INC.", "price": "144.74", "as_of": "2026-09-30", "fair_value": "$226.26", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "89", "pe": "8.37", "roic": "16.43%", "f_score": "6", "z_score": "4.88", "p2fv": 0.6397}

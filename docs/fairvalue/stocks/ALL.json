@@ -1,1 +1,1 @@
-{"ticker": "ALL", "name": "ALLSTATE CORP", "price": "268.65", "as_of": "2026-09-30", "fair_value": "$230.20", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "84", "pe": "6.09", "roic": "\u2013", "f_score": "6", "z_score": "N/A (financial)", "p2fv": 1.167}
+{"ticker": "ALL", "name": "ALLSTATE CORP", "price": "264.69", "as_of": "2026-09-30", "fair_value": "$230.28", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "83", "pe": "6.00", "roic": "\u2013", "f_score": "6", "z_score": "N/A (financial)", "p2fv": 1.1494}

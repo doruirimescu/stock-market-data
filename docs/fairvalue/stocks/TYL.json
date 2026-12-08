@@ -1,1 +1,1 @@
-{"ticker": "TYL", "name": "TYLER TECHNOLOGIES INC", "price": "426.67", "as_of": "2026-09-30", "fair_value": "$611.69", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "100", "pe": "53.27", "roic": "6.03%", "f_score": "8", "z_score": "4.96", "p2fv": 0.6975}
+{"ticker": "TYL", "name": "TYLER TECHNOLOGIES INC", "price": "425.76", "as_of": "2026-09-30", "fair_value": "$611.69", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "100", "pe": "53.15", "roic": "6.03%", "f_score": "8", "z_score": "4.95", "p2fv": 0.696}

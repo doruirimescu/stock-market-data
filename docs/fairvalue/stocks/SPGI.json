@@ -1,1 +1,1 @@
-{"ticker": "SPGI", "name": "S&P Global Inc.", "price": "475.81", "as_of": "2026-09-30", "fair_value": "$628.90", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "92", "pe": "29.68", "roic": "10.95%", "f_score": "7", "z_score": "4.91", "p2fv": 0.7566}
+{"ticker": "SPGI", "name": "S&P Global Inc.", "price": "476.71", "as_of": "2026-09-30", "fair_value": "$628.61", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "93", "pe": "29.74", "roic": "10.95%", "f_score": "7", "z_score": "4.92", "p2fv": 0.7584}

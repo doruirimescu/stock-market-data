@@ -1,1 +1,1 @@
-{"ticker": "OTIS", "name": "Otis Worldwide Corp", "price": "77.80", "as_of": "2026-09-30", "fair_value": "$105.43", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "81", "pe": "19.35", "roic": "24.61%", "f_score": "7", "z_score": "3.00", "p2fv": 0.738}
+{"ticker": "OTIS", "name": "Otis Worldwide Corp", "price": "74.51", "as_of": "2026-09-30", "fair_value": "$105.43", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "81", "pe": "18.54", "roic": "24.61%", "f_score": "7", "z_score": "2.95", "p2fv": 0.7068}

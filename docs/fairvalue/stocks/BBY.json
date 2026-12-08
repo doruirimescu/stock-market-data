@@ -1,1 +1,1 @@
-{"ticker": "BBY", "name": "BEST BUY CO INC", "price": "103.79", "as_of": "2026-10-31", "fair_value": "$78.99", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "72", "pe": "14.81", "roic": "17.46%", "f_score": "7", "z_score": "3.79", "p2fv": 1.314}
+{"ticker": "BBY", "name": "BEST BUY CO INC", "price": "101.51", "as_of": "2026-10-31", "fair_value": "$79.02", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "72", "pe": "14.48", "roic": "17.46%", "f_score": "7", "z_score": "3.77", "p2fv": 1.2847}
