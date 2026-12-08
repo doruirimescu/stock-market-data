@@ -24,15 +24,15 @@
     "company": "Alphabet Inc. Class A Common Stock",
     "error": "No equity found for 'Alphabet Inc. Class A Common Stock'."
   },
-  "GOOG": {
-    "symbol": "GOOG",
-    "company": "Alphabet Inc. Class C Capital Stock",
-    "error": "No equity found for 'Alphabet Inc. Class C Capital Stock'."
-  },
   "META": {
     "symbol": "META",
     "company": "Meta Platforms, Inc. Class A Common Stock",
     "error": "HTTP Error 403: Forbidden"
+  },
+  "GOOG": {
+    "symbol": "GOOG",
+    "company": "Alphabet Inc. Class C Capital Stock",
+    "error": "No equity found for 'Alphabet Inc. Class C Capital Stock'."
   },
   "AVGO": {
     "symbol": "AVGO",
@@ -149,24 +149,14 @@
     "company": "GE Aerospace",
     "error": "HTTP Error 403: Forbidden"
   },
-  "BAC": {
-    "symbol": "BAC",
-    "company": "Bank of America Corporation",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "UNH": {
     "symbol": "UNH",
     "company": "UNITEDHEALTH GROUP INCORPORATED (Delaware)",
     "error": "No equity found for 'UNITEDHEALTH GROUP INCORPORATED (Delaware)'."
   },
-  "INTC": {
-    "symbol": "INTC",
-    "company": "Intel Corp",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "PM": {
-    "symbol": "PM",
-    "company": "Philip Morris International Inc.",
+  "BAC": {
+    "symbol": "BAC",
+    "company": "Bank of America Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "ORCL": {
@@ -174,9 +164,24 @@
     "company": "Oracle Corp",
     "error": "HTTP Error 403: Forbidden"
   },
+  "PM": {
+    "symbol": "PM",
+    "company": "Philip Morris International Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "INTC": {
+    "symbol": "INTC",
+    "company": "Intel Corp",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "RTX": {
     "symbol": "RTX",
     "company": "RTX Corporation",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "IBM": {
+    "symbol": "IBM",
+    "company": "International Business Machines Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "TMO": {
@@ -187,6 +192,11 @@
   "MS": {
     "symbol": "MS",
     "company": "Morgan Stanley",
+    "error": "No equity found for 'Morgan Stanley'."
+  },
+  "CRWD": {
+    "symbol": "CRWD",
+    "company": "CrowdStrike Holdings, Inc. Class A Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
   "AMGN": {
@@ -197,16 +207,6 @@
   "CAT": {
     "symbol": "CAT",
     "company": "Caterpillar Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "IBM": {
-    "symbol": "IBM",
-    "company": "International Business Machines Corporation",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "CRWD": {
-    "symbol": "CRWD",
-    "company": "CrowdStrike Holdings, Inc. Class A Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
   "TXN": {
@@ -254,14 +254,14 @@
     "company": "The Walt Disney Company",
     "error": "HTTP Error 403: Forbidden"
   },
-  "GILD": {
-    "symbol": "GILD",
-    "company": "Gilead Sciences Inc",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "DELL": {
     "symbol": "DELL",
     "company": "Dell Technologies Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "GILD": {
+    "symbol": "GILD",
+    "company": "Gilead Sciences Inc",
     "error": "HTTP Error 403: Forbidden"
   },
   "AXP": {
@@ -284,19 +284,14 @@
     "company": "GE Vernova Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
+  "ABT": {
+    "symbol": "ABT",
+    "company": "Abbott Laboratories",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "C": {
     "symbol": "C",
     "company": "Citigroup Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "PEP": {
-    "symbol": "PEP",
-    "company": "PepsiCo, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "WELL": {
-    "symbol": "WELL",
-    "company": "Welltower Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "APH": {
@@ -304,9 +299,14 @@
     "company": "Amphenol Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "ABT": {
-    "symbol": "ABT",
-    "company": "Abbott Laboratories",
+  "WELL": {
+    "symbol": "WELL",
+    "company": "Welltower Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "PEP": {
+    "symbol": "PEP",
+    "company": "PepsiCo, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "KLAC": {
@@ -374,19 +374,14 @@
     "company": "AT&T Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "TJX": {
-    "symbol": "TJX",
-    "company": "TJX Companies, Inc. (The)",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "ACN": {
     "symbol": "ACN",
     "company": "Accenture PLC",
     "error": "HTTP Error 403: Forbidden"
   },
-  "CB": {
-    "symbol": "CB",
-    "company": "Chubb Limited",
+  "TJX": {
+    "symbol": "TJX",
+    "company": "TJX Companies, Inc. (The)",
     "error": "HTTP Error 403: Forbidden"
   },
   "ISRG": {
@@ -399,14 +394,14 @@
     "company": "Salesforce, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
+  "CB": {
+    "symbol": "CB",
+    "company": "Chubb Limited",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "LMT": {
     "symbol": "LMT",
     "company": "Lockheed Martin Corp.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "VRTX": {
-    "symbol": "VRTX",
-    "company": "Vertex Pharmaceuticals Inc",
     "error": "HTTP Error 403: Forbidden"
   },
   "SPGI": {
@@ -414,19 +409,24 @@
     "company": "S&P Global Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
+  "VRTX": {
+    "symbol": "VRTX",
+    "company": "Vertex Pharmaceuticals Inc",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "APP": {
+    "symbol": "APP",
+    "company": "Applovin Corporation Class A Common Stock",
+    "error": "No equity found for 'Applovin Corporation Class A Common Stock'."
+  },
+  "FTNT": {
+    "symbol": "FTNT",
+    "company": "Fortinet, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "PGR": {
     "symbol": "PGR",
     "company": "Progressive Corporation",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "LOW": {
-    "symbol": "LOW",
-    "company": "Lowe's Companies Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "BMY": {
-    "symbol": "BMY",
-    "company": "Bristol-Myers Squibb Co.",
     "error": "HTTP Error 403: Forbidden"
   },
   "MRVL": {
@@ -439,9 +439,9 @@
     "company": "Altria Group, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "UBER": {
-    "symbol": "UBER",
-    "company": "Uber Technologies, Inc.",
+  "BMY": {
+    "symbol": "BMY",
+    "company": "Bristol-Myers Squibb Co.",
     "error": "HTTP Error 403: Forbidden"
   },
   "BA": {
@@ -449,14 +449,9 @@
     "company": "Boeing Company",
     "error": "HTTP Error 403: Forbidden"
   },
-  "APP": {
-    "symbol": "APP",
-    "company": "Applovin Corporation Class A Common Stock",
-    "error": "No equity found for 'Applovin Corporation Class A Common Stock'."
-  },
-  "ETN": {
-    "symbol": "ETN",
-    "company": "Eaton Corporation, plc Ordinary Shares",
+  "LOW": {
+    "symbol": "LOW",
+    "company": "Lowe's Companies Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "ADP": {
@@ -464,9 +459,14 @@
     "company": "Automatic Data Processing",
     "error": "HTTP Error 403: Forbidden"
   },
-  "SBUX": {
-    "symbol": "SBUX",
-    "company": "Starbucks Corp",
+  "UBER": {
+    "symbol": "UBER",
+    "company": "Uber Technologies, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "ETN": {
+    "symbol": "ETN",
+    "company": "Eaton Corporation, plc Ordinary Shares",
     "error": "HTTP Error 403: Forbidden"
   },
   "MCK": {
@@ -474,9 +474,9 @@
     "company": "McKesson Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "FTNT": {
-    "symbol": "FTNT",
-    "company": "Fortinet, Inc.",
+  "SBUX": {
+    "symbol": "SBUX",
+    "company": "Starbucks Corp",
     "error": "HTTP Error 403: Forbidden"
   },
   "PLD": {
@@ -484,25 +484,25 @@
     "company": "PROLOGIS, INC.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "SYK": {
-    "symbol": "SYK",
-    "company": "Stryker Corporation",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "PH": {
     "symbol": "PH",
     "company": "Parker-Hannifin Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "NEM": {
-    "symbol": "NEM",
-    "company": "Newmont Corporation",
+  "SYK": {
+    "symbol": "SYK",
+    "company": "Stryker Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "STX": {
     "symbol": "STX",
     "company": "Seagate Technology Holdings PLC Ordinary Shares (Ireland)",
     "error": "No equity found for 'Seagate Technology Holdings PLC Ordinary Shares (Ireland)'."
+  },
+  "NEM": {
+    "symbol": "NEM",
+    "company": "Newmont Corporation",
+    "error": "HTTP Error 403: Forbidden"
   },
   "MDT": {
     "symbol": "MDT",
@@ -514,6 +514,11 @@
     "company": "CME Group Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
+  "BKNG": {
+    "symbol": "BKNG",
+    "company": "Booking Holdings Inc. Common Stock",
+    "error": "No equity found for 'Booking Holdings Inc. Common Stock'."
+  },
   "SO": {
     "symbol": "SO",
     "company": "The Southern Company",
@@ -524,15 +529,15 @@
     "company": "Western Digital Corp.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "BKNG": {
-    "symbol": "BKNG",
-    "company": "Booking Holdings Inc. Common Stock",
-    "error": "No equity found for 'Booking Holdings Inc. Common Stock'."
-  },
   "MAR": {
     "symbol": "MAR",
     "company": "Marriott International Class A Common Stock",
     "error": "No equity found for 'Marriott International Class A Common Stock'."
+  },
+  "REGN": {
+    "symbol": "REGN",
+    "company": "Regeneron Pharmaceuticals Inc",
+    "error": "HTTP Error 403: Forbidden"
   },
   "ABNB": {
     "symbol": "ABNB",
@@ -544,14 +549,24 @@
     "company": "CVS HEALTH CORPORATION",
     "error": "HTTP Error 403: Forbidden"
   },
-  "REGN": {
-    "symbol": "REGN",
-    "company": "Regeneron Pharmaceuticals Inc",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "COF": {
     "symbol": "COF",
     "company": "Capital One Financial",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "MRSH": {
+    "symbol": "MRSH",
+    "company": "Marsh",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "GD": {
+    "symbol": "GD",
+    "company": "General Dynamics Corporation",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "DUK": {
+    "symbol": "DUK",
+    "company": "Duke Energy Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "MRNA": {
@@ -564,14 +579,9 @@
     "company": "Sandisk Corporation Common Stock",
     "error": "No equity found for 'Sandisk Corporation Common Stock'."
   },
-  "MRSH": {
-    "symbol": "MRSH",
-    "company": "Marsh",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "DUK": {
-    "symbol": "DUK",
-    "company": "Duke Energy Corporation",
+  "ICE": {
+    "symbol": "ICE",
+    "company": "Intercontinental Exchange  Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "MPC": {
@@ -579,14 +589,14 @@
     "company": "MARATHON PETROLEUM CORPORATION",
     "error": "HTTP Error 403: Forbidden"
   },
-  "GD": {
-    "symbol": "GD",
-    "company": "General Dynamics Corporation",
+  "MMM": {
+    "symbol": "MMM",
+    "company": "3M Company",
     "error": "HTTP Error 403: Forbidden"
   },
-  "ICE": {
-    "symbol": "ICE",
-    "company": "Intercontinental Exchange  Inc.",
+  "BNY": {
+    "symbol": "BNY",
+    "company": "Bank of New York Mellon Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "EQIX": {
@@ -599,19 +609,9 @@
     "company": "United Parcel Service, Inc. Class B",
     "error": "HTTP Error 403: Forbidden"
   },
-  "MMM": {
-    "symbol": "MMM",
-    "company": "3M Company",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "HCA": {
     "symbol": "HCA",
     "company": "HCA Healthcare, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "VLO": {
-    "symbol": "VLO",
-    "company": "Valero Energy Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "WM": {
@@ -624,19 +624,14 @@
     "company": "PHILLIPS 66",
     "error": "HTTP Error 403: Forbidden"
   },
-  "BNY": {
-    "symbol": "BNY",
-    "company": "Bank of New York Mellon Corporation",
+  "CMCSA": {
+    "symbol": "CMCSA",
+    "company": "Comcast Corp",
     "error": "HTTP Error 403: Forbidden"
   },
-  "CSX": {
-    "symbol": "CSX",
-    "company": "CSX Corporation",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "WAT": {
-    "symbol": "WAT",
-    "company": "Waters Corp",
+  "VLO": {
+    "symbol": "VLO",
+    "company": "Valero Energy Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "BX": {
@@ -644,9 +639,24 @@
     "company": "Blackstone Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
+  "WAT": {
+    "symbol": "WAT",
+    "company": "Waters Corp",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "CSX": {
+    "symbol": "CSX",
+    "company": "CSX Corporation",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "PWR": {
     "symbol": "PWR",
     "company": "Quanta Services, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "WMB": {
+    "symbol": "WMB",
+    "company": "Williams Companies Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "MSI": {
@@ -659,24 +669,9 @@
     "company": "Corning Incorporated",
     "error": "HTTP Error 403: Forbidden"
   },
-  "WMB": {
-    "symbol": "WMB",
-    "company": "Williams Companies Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "HWM": {
     "symbol": "HWM",
     "company": "Howmet Aerospace Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "EMR": {
-    "symbol": "EMR",
-    "company": "Emerson Electric Co.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "CMCSA": {
-    "symbol": "CMCSA",
-    "company": "Comcast Corp",
     "error": "HTTP Error 403: Forbidden"
   },
   "TT": {
@@ -684,29 +679,14 @@
     "company": "Trane Technologies plc",
     "error": "HTTP Error 403: Forbidden"
   },
-  "MNST": {
-    "symbol": "MNST",
-    "company": "Monster Beverage Corporation",
+  "NOW": {
+    "symbol": "NOW",
+    "company": "SERVICENOW, INC.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "AMT": {
-    "symbol": "AMT",
-    "company": "American Tower Corporation",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "USB": {
-    "symbol": "USB",
-    "company": "U.S. Bancorp",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "CTAS": {
-    "symbol": "CTAS",
-    "company": "Cintas Corp",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "SHW": {
-    "symbol": "SHW",
-    "company": "The Sherwin-Williams Company",
+  "EMR": {
+    "symbol": "EMR",
+    "company": "Emerson Electric Co.",
     "error": "HTTP Error 403: Forbidden"
   },
   "RCL": {
@@ -714,14 +694,29 @@
     "company": "Royal Caribbean Group",
     "error": "HTTP Error 403: Forbidden"
   },
+  "CTAS": {
+    "symbol": "CTAS",
+    "company": "Cintas Corp",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "USB": {
+    "symbol": "USB",
+    "company": "U.S. Bancorp",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "AMT": {
+    "symbol": "AMT",
+    "company": "American Tower Corporation",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "ECL": {
     "symbol": "ECL",
     "company": "Ecolab, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "NOW": {
-    "symbol": "NOW",
-    "company": "SERVICENOW, INC.",
+  "MNST": {
+    "symbol": "MNST",
+    "company": "Monster Beverage Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "MCO": {
@@ -729,10 +724,10 @@
     "company": "Moody's Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "CEG": {
-    "symbol": "CEG",
-    "company": "Constellation Energy Corporation Common Stock",
-    "error": "No equity found for 'Constellation Energy Corporation Common Stock'."
+  "SHW": {
+    "symbol": "SHW",
+    "company": "The Sherwin-Williams Company",
+    "error": "HTTP Error 403: Forbidden"
   },
   "ADBE": {
     "symbol": "ADBE",
@@ -744,6 +739,16 @@
     "company": "Mondelez International, Inc. Class A",
     "error": "HTTP Error 403: Forbidden"
   },
+  "CEG": {
+    "symbol": "CEG",
+    "company": "Constellation Energy Corporation Common Stock",
+    "error": "No equity found for 'Constellation Energy Corporation Common Stock'."
+  },
+  "HLT": {
+    "symbol": "HLT",
+    "company": "Hilton Worldwide Holdings Inc. Common Stock",
+    "error": "No equity found for 'Hilton Worldwide Holdings Inc. Common Stock'."
+  },
   "TRV": {
     "symbol": "TRV",
     "company": "The Travelers Companies, Inc.",
@@ -754,9 +759,9 @@
     "company": "PNC Financial Services Group",
     "error": "HTTP Error 403: Forbidden"
   },
-  "ELV": {
-    "symbol": "ELV",
-    "company": "Elevance Health, Inc.",
+  "CDNS": {
+    "symbol": "CDNS",
+    "company": "Cadence Design Systems",
     "error": "HTTP Error 403: Forbidden"
   },
   "KKR": {
@@ -764,10 +769,10 @@
     "company": "KKR & Co. Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "HLT": {
-    "symbol": "HLT",
-    "company": "Hilton Worldwide Holdings Inc. Common Stock",
-    "error": "No equity found for 'Hilton Worldwide Holdings Inc. Common Stock'."
+  "ELV": {
+    "symbol": "ELV",
+    "company": "Elevance Health, Inc.",
+    "error": "HTTP Error 403: Forbidden"
   },
   "JCI": {
     "symbol": "JCI",
@@ -789,19 +794,14 @@
     "company": "Target Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "CDNS": {
-    "symbol": "CDNS",
-    "company": "Cadence Design Systems",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "DASH": {
-    "symbol": "DASH",
-    "company": "DoorDash, Inc. Class A Common Stock",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "CL": {
     "symbol": "CL",
     "company": "Colgate-Palmolive Company",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "SNPS": {
+    "symbol": "SNPS",
+    "company": "Synopsys Inc",
     "error": "HTTP Error 403: Forbidden"
   },
   "EOG": {
@@ -814,14 +814,14 @@
     "company": "Republic Services Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "SNPS": {
-    "symbol": "SNPS",
-    "company": "Synopsys Inc",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "FCX": {
     "symbol": "FCX",
     "company": "Freeport-McMoran Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "DASH": {
+    "symbol": "DASH",
+    "company": "DoorDash, Inc. Class A Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
   "NSC": {
@@ -834,29 +834,9 @@
     "company": "Arthur J. Gallagher & Co.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "SPG": {
-    "symbol": "SPG",
-    "company": "Simon Property Group, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "ORLY": {
-    "symbol": "ORLY",
-    "company": "O'Reilly Automotive, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "KMI": {
     "symbol": "KMI",
     "company": "Kinder Morgan, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "HON": {
-    "symbol": "HON",
-    "company": "Honeywell International, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "FDX": {
-    "symbol": "FDX",
-    "company": "FedEx Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "INTU": {
@@ -864,9 +844,24 @@
     "company": "Intuit Inc",
     "error": "HTTP Error 403: Forbidden"
   },
-  "CI": {
-    "symbol": "CI",
-    "company": "The Cigna Group",
+  "SPG": {
+    "symbol": "SPG",
+    "company": "Simon Property Group, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "HON": {
+    "symbol": "HON",
+    "company": "Honeywell International, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "ORLY": {
+    "symbol": "ORLY",
+    "company": "O'Reilly Automotive, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "FDX": {
+    "symbol": "FDX",
+    "company": "FedEx Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "AON": {
@@ -874,29 +869,24 @@
     "company": "Aon plc Class A",
     "error": "No equity found for 'Aon plc Class A'."
   },
-  "GM": {
-    "symbol": "GM",
-    "company": "General Motors Company Common Stock",
-    "error": "No equity found for 'General Motors Company Common Stock'."
-  },
   "SLB": {
     "symbol": "SLB",
     "company": "SLB Limited",
     "error": "HTTP Error 403: Forbidden"
   },
+  "CI": {
+    "symbol": "CI",
+    "company": "The Cigna Group",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "GM": {
+    "symbol": "GM",
+    "company": "General Motors Company Common Stock",
+    "error": "No equity found for 'General Motors Company Common Stock'."
+  },
   "URI": {
     "symbol": "URI",
     "company": "United Rentals, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "APD": {
-    "symbol": "APD",
-    "company": "Air Products & Chemicals, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "AEP": {
-    "symbol": "AEP",
-    "company": "American Electric Power Company, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "APO": {
@@ -904,9 +894,9 @@
     "company": "Apollo Global Management, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "GWW": {
-    "symbol": "GWW",
-    "company": "W.W. Grainger, Inc.",
+  "APD": {
+    "symbol": "APD",
+    "company": "Air Products & Chemicals, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "COR": {
@@ -914,19 +904,34 @@
     "company": "Cencora, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
+  "AEP": {
+    "symbol": "AEP",
+    "company": "American Electric Power Company, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "GWW": {
+    "symbol": "GWW",
+    "company": "W.W. Grainger, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "DDOG": {
+    "symbol": "DDOG",
+    "company": "Datadog, Inc. Class A Common Stock",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "VRT": {
     "symbol": "VRT",
     "company": "Vertiv Holdings Co Class A Common Stock",
     "error": "No equity found for 'Vertiv Holdings Co Class A Common Stock'."
   },
-  "KMB": {
-    "symbol": "KMB",
-    "company": "Kimberly-Clark Corp.",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "TRGP": {
     "symbol": "TRGP",
     "company": "Targa Resources Corp.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "KMB": {
+    "symbol": "KMB",
+    "company": "Kimberly-Clark Corp.",
     "error": "HTTP Error 403: Forbidden"
   },
   "ALL": {
@@ -934,14 +939,19 @@
     "company": "The Allstate Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "NXPI": {
-    "symbol": "NXPI",
-    "company": "NXP Semiconductors N.V.",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "TDG": {
     "symbol": "TDG",
     "company": "TransDigm Group Incorporated",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "NDAQ": {
+    "symbol": "NDAQ",
+    "company": "Nasdaq, Inc. Common Stock",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "NXPI": {
+    "symbol": "NXPI",
+    "company": "NXP Semiconductors N.V.",
     "error": "HTTP Error 403: Forbidden"
   },
   "MPWR": {
@@ -954,19 +964,9 @@
     "company": "Boston Scientific Corp.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "DDOG": {
-    "symbol": "DDOG",
-    "company": "Datadog, Inc. Class A Common Stock",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "PSA": {
     "symbol": "PSA",
     "company": "Public Storage",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "ROST": {
-    "symbol": "ROST",
-    "company": "Ross Stores Inc",
     "error": "HTTP Error 403: Forbidden"
   },
   "DLR": {
@@ -974,14 +974,14 @@
     "company": "Digital Realty Trust, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "CRH": {
-    "symbol": "CRH",
-    "company": "CRH Public Limited Company",
-    "error": "No equity found for 'CRH Public Limited Company'."
+  "CAH": {
+    "symbol": "CAH",
+    "company": "Cardinal Health, Inc.",
+    "error": "HTTP Error 403: Forbidden"
   },
-  "NDAQ": {
-    "symbol": "NDAQ",
-    "company": "Nasdaq, Inc. Common Stock",
+  "HOOD": {
+    "symbol": "HOOD",
+    "company": "Robinhood Markets, Inc. Class A Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
   "MET": {
@@ -989,14 +989,14 @@
     "company": "MetLife, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
+  "HPE": {
+    "symbol": "HPE",
+    "company": "Hewlett Packard Enterprise Company",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "EW": {
     "symbol": "EW",
     "company": "Edwards Lifesciences Corp",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "CAH": {
-    "symbol": "CAH",
-    "company": "Cardinal Health, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "AFL": {
@@ -1004,10 +1004,15 @@
     "company": "Aflac Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "HOOD": {
-    "symbol": "HOOD",
-    "company": "Robinhood Markets, Inc. Class A Common Stock",
-    "error": "HTTP Error 403: Forbidden"
+  "ROST": {
+    "symbol": "ROST",
+    "company": "Ross Stores Inc",
+    "error": "No equity found for 'Ross Stores Inc'."
+  },
+  "CRH": {
+    "symbol": "CRH",
+    "company": "CRH Public Limited Company",
+    "error": "No equity found for 'CRH Public Limited Company'."
   },
   "FAST": {
     "symbol": "FAST",
@@ -1024,6 +1029,11 @@
     "company": "Dominion Energy, Inc Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
+  "CMI": {
+    "symbol": "CMI",
+    "company": "Cummins Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "NUE": {
     "symbol": "NUE",
     "company": "Nucor Corporation",
@@ -1034,34 +1044,14 @@
     "company": "Becton, Dickinson and Co.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "PCAR": {
-    "symbol": "PCAR",
-    "company": "Paccar Inc",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "CMI": {
-    "symbol": "CMI",
-    "company": "Cummins Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "OKE": {
     "symbol": "OKE",
     "company": "Oneok, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "HPE": {
-    "symbol": "HPE",
-    "company": "Hewlett Packard Enterprise Company",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "BE": {
-    "symbol": "BE",
-    "company": "Bloom Energy Corporation",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "O": {
-    "symbol": "O",
-    "company": "Realty Income Corporation",
+  "PCAR": {
+    "symbol": "PCAR",
+    "company": "Paccar Inc",
     "error": "HTTP Error 403: Forbidden"
   },
   "IDXX": {
@@ -1069,9 +1059,9 @@
     "company": "Idexx Laboratories Inc",
     "error": "HTTP Error 403: Forbidden"
   },
-  "TFC": {
-    "symbol": "TFC",
-    "company": "Truist Financial Corporation",
+  "O": {
+    "symbol": "O",
+    "company": "Realty Income Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "GRMN": {
@@ -1079,19 +1069,29 @@
     "company": "Garmin Ltd",
     "error": "HTTP Error 403: Forbidden"
   },
-  "OXY": {
-    "symbol": "OXY",
-    "company": "Occidental Petroleum Corporation",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "AME": {
-    "symbol": "AME",
-    "company": "Ametek, Inc.",
+  "BE": {
+    "symbol": "BE",
+    "company": "Bloom Energy Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "CVNA": {
     "symbol": "CVNA",
     "company": "Carvana Co.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "OXY": {
+    "symbol": "OXY",
+    "company": "Occidental Petroleum Corporation",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "TFC": {
+    "symbol": "TFC",
+    "company": "Truist Financial Corporation",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "AME": {
+    "symbol": "AME",
+    "company": "Ametek, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "SRE": {
@@ -1109,14 +1109,19 @@
     "company": "Agilent Technologies Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
+  "HONA": {
+    "symbol": "HONA",
+    "company": "Honeywell Aerospace Inc. Common Stock",
+    "error": "No equity found for 'Honeywell Aerospace Inc. Common Stock'."
+  },
   "XEL": {
     "symbol": "XEL",
     "company": "Xcel Energy, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "AZO": {
-    "symbol": "AZO",
-    "company": "AutoZone, Inc.",
+  "ETR": {
+    "symbol": "ETR",
+    "company": "Entergy Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "VMRK": {
@@ -1124,24 +1129,9 @@
     "company": "Vivmark Residential",
     "error": "HTTP Error 403: Forbidden"
   },
-  "HONA": {
-    "symbol": "HONA",
-    "company": "Honeywell Aerospace Inc. Common Stock",
-    "error": "No equity found for 'Honeywell Aerospace Inc. Common Stock'."
-  },
   "HUM": {
     "symbol": "HUM",
     "company": "Humana Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "NKE": {
-    "symbol": "NKE",
-    "company": "Nike, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "ETR": {
-    "symbol": "ETR",
-    "company": "Entergy Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "FANG": {
@@ -1154,14 +1144,24 @@
     "company": "Lumentum Holdings Inc. Common Stock",
     "error": "No equity found for 'Lumentum Holdings Inc. Common Stock'."
   },
-  "KDP": {
-    "symbol": "KDP",
-    "company": "Keurig Dr Pepper Inc.",
+  "NKE": {
+    "symbol": "NKE",
+    "company": "Nike, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "ADSK": {
     "symbol": "ADSK",
     "company": "Autodesk Inc",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "FERG": {
+    "symbol": "FERG",
+    "company": "Ferguson Enterprises Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "KEYS": {
+    "symbol": "KEYS",
+    "company": "Keysight Technologies, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "DVN": {
@@ -1174,14 +1174,14 @@
     "company": "Wabtec Inc.",
     "error": "No equity found for 'Wabtec Inc.'."
   },
-  "KEYS": {
-    "symbol": "KEYS",
-    "company": "Keysight Technologies, Inc.",
+  "KDP": {
+    "symbol": "KDP",
+    "company": "Keurig Dr Pepper Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "FERG": {
-    "symbol": "FERG",
-    "company": "Ferguson Enterprises Inc.",
+  "AZO": {
+    "symbol": "AZO",
+    "company": "AutoZone, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "LHX": {
@@ -1189,39 +1189,14 @@
     "company": "L3Harris Technologies, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "CMG": {
-    "symbol": "CMG",
-    "company": "Chipotle Mexican Grill, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "ROP": {
     "symbol": "ROP",
     "company": "Roper Technologies, Inc. Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
-  "F": {
-    "symbol": "F",
-    "company": "Ford Motor Company",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "PYPL": {
-    "symbol": "PYPL",
-    "company": "PayPal Holdings, Inc. Common Stock",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "EBAY": {
-    "symbol": "EBAY",
-    "company": "eBay Inc",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "VTR": {
-    "symbol": "VTR",
-    "company": "Ventas, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "VYLR": {
-    "symbol": "VYLR",
-    "company": "Vylor Inc.",
+  "CMG": {
+    "symbol": "CMG",
+    "company": "Chipotle Mexican Grill, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "BKR": {
@@ -1229,14 +1204,9 @@
     "company": "Baker Hughes Company",
     "error": "HTTP Error 403: Forbidden"
   },
-  "EXC": {
-    "symbol": "EXC",
-    "company": "Exelon Corporation",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "XYZ": {
-    "symbol": "XYZ",
-    "company": "Block, Inc.",
+  "PYPL": {
+    "symbol": "PYPL",
+    "company": "PayPal Holdings, Inc. Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
   "MSCI": {
@@ -1244,14 +1214,39 @@
     "company": "MSCI, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
+  "VTR": {
+    "symbol": "VTR",
+    "company": "Ventas, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "EBAY": {
+    "symbol": "EBAY",
+    "company": "eBay Inc",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "EXC": {
+    "symbol": "EXC",
+    "company": "Exelon Corporation",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "F": {
+    "symbol": "F",
+    "company": "Ford Motor Company",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "VYLR": {
+    "symbol": "VYLR",
+    "company": "Vylor Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "XYZ": {
+    "symbol": "XYZ",
+    "company": "Block, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "COHR": {
     "symbol": "COHR",
     "company": "Coherent Corp.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "VEEV": {
-    "symbol": "VEEV",
-    "company": "Veeva Systems Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "LYV": {
@@ -1259,9 +1254,24 @@
     "company": "Live Nation Entertainment Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
+  "VEEV": {
+    "symbol": "VEEV",
+    "company": "Veeva Systems Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "YUM": {
     "symbol": "YUM",
     "company": "Yum! Brands, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "BIIB": {
+    "symbol": "BIIB",
+    "company": "Biogen Inc. Common Stock",
+    "error": "No equity found for 'Biogen Inc. Common Stock'."
+  },
+  "STT": {
+    "symbol": "STT",
+    "company": "State Street Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "ED": {
@@ -1269,24 +1279,14 @@
     "company": "Consolidated Edison, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "FITB": {
-    "symbol": "FITB",
-    "company": "Fifth Third Bancorp",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "CARR": {
-    "symbol": "CARR",
-    "company": "Carrier Global Corporation",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "TTWO": {
     "symbol": "TTWO",
     "company": "Take-Two Interactive Software Inc",
     "error": "HTTP Error 403: Forbidden"
   },
-  "STT": {
-    "symbol": "STT",
-    "company": "State Street Corporation",
+  "FITB": {
+    "symbol": "FITB",
+    "company": "Fifth Third Bancorp",
     "error": "HTTP Error 403: Forbidden"
   },
   "IQV": {
@@ -1294,10 +1294,10 @@
     "company": "IQVIA Holdings Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "BIIB": {
-    "symbol": "BIIB",
-    "company": "Biogen Inc. Common Stock",
-    "error": "No equity found for 'Biogen Inc. Common Stock'."
+  "CARR": {
+    "symbol": "CARR",
+    "company": "Carrier Global Corporation",
+    "error": "HTTP Error 403: Forbidden"
   },
   "VST": {
     "symbol": "VST",
@@ -1309,15 +1309,25 @@
     "company": "Rocket Companies, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
+  "ROK": {
+    "symbol": "ROK",
+    "company": "Rockwell Automation, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "AMP": {
     "symbol": "AMP",
     "company": "Ameriprise Financial, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "ROK": {
-    "symbol": "ROK",
-    "company": "Rockwell Automation, Inc.",
+  "WDAY": {
+    "symbol": "WDAY",
+    "company": "Workday, Inc. Class A Common Stock",
     "error": "HTTP Error 403: Forbidden"
+  },
+  "EL": {
+    "symbol": "EL",
+    "company": "The Estee Lauder Companies Inc. Class A",
+    "error": "No equity found for 'The Estee Lauder Companies Inc. Class A'."
   },
   "PAYX": {
     "symbol": "PAYX",
@@ -1329,24 +1339,14 @@
     "company": "American International Group, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "EL": {
-    "symbol": "EL",
-    "company": "The Estee Lauder Companies Inc. Class A",
-    "error": "No equity found for 'The Estee Lauder Companies Inc. Class A'."
-  },
-  "KR": {
-    "symbol": "KR",
-    "company": "The Kroger Co.",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "SYY": {
     "symbol": "SYY",
     "company": "Sysco Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "WDAY": {
-    "symbol": "WDAY",
-    "company": "Workday, Inc. Class A Common Stock",
+  "KR": {
+    "symbol": "KR",
+    "company": "The Kroger Co.",
     "error": "HTTP Error 403: Forbidden"
   },
   "PRU": {
@@ -1354,15 +1354,10 @@
     "company": "Prudential Financial, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "DHI": {
-    "symbol": "DHI",
-    "company": "D.R. Horton Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "CBOE": {
     "symbol": "CBOE",
     "company": "Cboe Global Markets, Inc.",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "No equity found for 'Cboe Global Markets, Inc.'."
   },
   "FIX": {
     "symbol": "FIX",
@@ -1374,9 +1369,24 @@
     "company": "CBRE GROUP, INC.",
     "error": "HTTP Error 403: Forbidden"
   },
+  "OKTA": {
+    "symbol": "OKTA",
+    "company": "Okta, Inc. Class A Common Stock",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "WEC": {
     "symbol": "WEC",
     "company": "WEC Energy Group, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "DHI": {
+    "symbol": "DHI",
+    "company": "D.R. Horton Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "CCL": {
+    "symbol": "CCL",
+    "company": "Carnival Corporation Ltd.",
     "error": "HTTP Error 403: Forbidden"
   },
   "MLM": {
@@ -1384,24 +1394,29 @@
     "company": "Martin Marietta Materials",
     "error": "HTTP Error 403: Forbidden"
   },
-  "GEHC": {
-    "symbol": "GEHC",
-    "company": "GE HealthCare Technologies Inc. Common Stock",
-    "error": "No equity found for 'GE HealthCare Technologies Inc. Common Stock'."
-  },
-  "CCL": {
-    "symbol": "CCL",
-    "company": "Carnival Corporation Ltd.",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "PEG": {
     "symbol": "PEG",
     "company": "Public Service Enterprise Group Incorporated",
     "error": "HTTP Error 403: Forbidden"
   },
+  "GEHC": {
+    "symbol": "GEHC",
+    "company": "GE HealthCare Technologies Inc. Common Stock",
+    "error": "No equity found for 'GE HealthCare Technologies Inc. Common Stock'."
+  },
   "CIEN": {
     "symbol": "CIEN",
     "company": "Ciena Corporation",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "P": {
+    "symbol": "P",
+    "company": "Everpure, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "HSY": {
+    "symbol": "HSY",
+    "company": "The Hershey Company",
     "error": "HTTP Error 403: Forbidden"
   },
   "SN": {
@@ -1419,9 +1434,9 @@
     "company": "Old Dominion Freight Line",
     "error": "HTTP Error 403: Forbidden"
   },
-  "HSY": {
-    "symbol": "HSY",
-    "company": "The Hershey Company",
+  "HIG": {
+    "symbol": "HIG",
+    "company": "The Hartford Insurance Group, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "VMC": {
@@ -1429,19 +1444,9 @@
     "company": "Vulcan Materials Company(Holding Company)",
     "error": "No equity found for 'Vulcan Materials Company(Holding Company)'."
   },
-  "OKTA": {
-    "symbol": "OKTA",
-    "company": "Okta, Inc. Class A Common Stock",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "HIG": {
-    "symbol": "HIG",
-    "company": "The Hartford Insurance Group, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "P": {
-    "symbol": "P",
-    "company": "Everpure, Inc.",
+  "IBKR": {
+    "symbol": "IBKR",
+    "company": "Interactive Brokers Group, Inc. Class A Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
   "TER": {
@@ -1449,14 +1454,9 @@
     "company": "Teradyne, Inc. Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
-  "IBKR": {
-    "symbol": "IBKR",
-    "company": "Interactive Brokers Group, Inc. Class A Common Stock",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "ACGL": {
-    "symbol": "ACGL",
-    "company": "Arch Capital Group Ltd",
+  "NTAP": {
+    "symbol": "NTAP",
+    "company": "NetApp, Inc",
     "error": "HTTP Error 403: Forbidden"
   },
   "ZTS": {
@@ -1469,14 +1469,9 @@
     "company": "Mettler-Toledo International",
     "error": "HTTP Error 403: Forbidden"
   },
-  "IR": {
-    "symbol": "IR",
-    "company": "Ingersoll Rand Inc. Common Stock",
-    "error": "No equity found for 'Ingersoll Rand Inc. Common Stock'."
-  },
-  "EXR": {
-    "symbol": "EXR",
-    "company": "Extra Space Storage, Inc.",
+  "ACGL": {
+    "symbol": "ACGL",
+    "company": "Arch Capital Group Ltd",
     "error": "HTTP Error 403: Forbidden"
   },
   "RMD": {
@@ -1484,14 +1479,34 @@
     "company": "ResMed Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
+  "EXR": {
+    "symbol": "EXR",
+    "company": "Extra Space Storage, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "IR": {
+    "symbol": "IR",
+    "company": "Ingersoll Rand Inc. Common Stock",
+    "error": "No equity found for 'Ingersoll Rand Inc. Common Stock'."
+  },
+  "WTW": {
+    "symbol": "WTW",
+    "company": "Willis Towers Watson Public Limited Company Ordinary Shares",
+    "error": "No equity found for 'Willis Towers Watson Public Limited Company Ordinary Shares'."
+  },
+  "ILMN": {
+    "symbol": "ILMN",
+    "company": "Illumina Inc",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "SKYD": {
+    "symbol": "SKYD",
+    "company": "Skydance Corporation",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "UAL": {
     "symbol": "UAL",
     "company": "United Airlines Holdings, Inc. Common Stock",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "NTAP": {
-    "symbol": "NTAP",
-    "company": "NetApp, Inc",
     "error": "HTTP Error 403: Forbidden"
   },
   "MCHP": {
@@ -1499,24 +1514,9 @@
     "company": "Microchip Technology Inc",
     "error": "HTTP Error 403: Forbidden"
   },
-  "WTW": {
-    "symbol": "WTW",
-    "company": "Willis Towers Watson Public Limited Company Ordinary Shares",
-    "error": "No equity found for 'Willis Towers Watson Public Limited Company Ordinary Shares'."
-  },
-  "SKYD": {
-    "symbol": "SKYD",
-    "company": "Skydance Corporation",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "STLD": {
-    "symbol": "STLD",
-    "company": "Steel Dynamics Inc",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "ILMN": {
-    "symbol": "ILMN",
-    "company": "Illumina Inc",
+  "AXON": {
+    "symbol": "AXON",
+    "company": "Axon Enterprise, Inc. Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
   "PCG": {
@@ -1524,14 +1524,24 @@
     "company": "PG&E Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
+  "EQT": {
+    "symbol": "EQT",
+    "company": "EQT CORP",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "AWK": {
     "symbol": "AWK",
     "company": "American Water Works Company, Inc",
     "error": "HTTP Error 403: Forbidden"
   },
-  "EQT": {
-    "symbol": "EQT",
-    "company": "EQT CORP",
+  "STLD": {
+    "symbol": "STLD",
+    "company": "Steel Dynamics Inc",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "IRM": {
+    "symbol": "IRM",
+    "company": "Iron Mountain Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "LH": {
@@ -1544,14 +1554,9 @@
     "company": "Ameren Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "AXON": {
-    "symbol": "AXON",
-    "company": "Axon Enterprise, Inc. Common Stock",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "IRM": {
-    "symbol": "IRM",
-    "company": "Iron Mountain Inc.",
+  "NTRS": {
+    "symbol": "NTRS",
+    "company": "Northern Trust Corp",
     "error": "HTTP Error 403: Forbidden"
   },
   "ADM": {
@@ -1564,14 +1569,14 @@
     "company": "Centene Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "KHC": {
-    "symbol": "KHC",
-    "company": "The Kraft Heinz Company",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "RJF": {
     "symbol": "RJF",
     "company": "Raymond James Financial, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "TDY": {
+    "symbol": "TDY",
+    "company": "Teledyne Technologies Incorporated",
     "error": "HTTP Error 403: Forbidden"
   },
   "ARES": {
@@ -1579,19 +1584,9 @@
     "company": "Ares Management Corporation Class A Common Stock",
     "error": "No equity found for 'Ares Management Corporation Class A Common Stock'."
   },
-  "EXPE": {
-    "symbol": "EXPE",
-    "company": "Expedia Group, Inc. Common Stock",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "NTRS": {
-    "symbol": "NTRS",
-    "company": "Northern Trust Corp",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "TDY": {
-    "symbol": "TDY",
-    "company": "Teledyne Technologies Incorporated",
+  "KHC": {
+    "symbol": "KHC",
+    "company": "The Kraft Heinz Company",
     "error": "HTTP Error 403: Forbidden"
   },
   "DG": {
@@ -1609,9 +1604,9 @@
     "company": "Corpay, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "OTIS": {
-    "symbol": "OTIS",
-    "company": "Otis Worldwide Corporation",
+  "EXPE": {
+    "symbol": "EXPE",
+    "company": "Expedia Group, Inc. Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
   "VRSN": {
@@ -1629,14 +1624,9 @@
     "company": "Atmos Energy Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "FISV": {
-    "symbol": "FISV",
-    "company": "Fiserv, Inc. Common Stock",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "VLTO": {
-    "symbol": "VLTO",
-    "company": "Veralto Corporation",
+  "DXCM": {
+    "symbol": "DXCM",
+    "company": "DexCom, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "CTSH": {
@@ -1644,14 +1634,14 @@
     "company": "Cognizant Technology Solutions",
     "error": "HTTP Error 403: Forbidden"
   },
+  "VLTO": {
+    "symbol": "VLTO",
+    "company": "Veralto Corporation",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "CINF": {
     "symbol": "CINF",
     "company": "Cincinnati Financial Corp",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "WRB": {
-    "symbol": "WRB",
-    "company": "W.R. Berkley Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "DTE": {
@@ -1659,9 +1649,14 @@
     "company": "DTE Energy Company",
     "error": "HTTP Error 403: Forbidden"
   },
-  "DXCM": {
-    "symbol": "DXCM",
-    "company": "DexCom, Inc.",
+  "TWLO": {
+    "symbol": "TWLO",
+    "company": "Twilio Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "WRB": {
+    "symbol": "WRB",
+    "company": "W.R. Berkley Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "EME": {
@@ -1669,9 +1664,9 @@
     "company": "EMCOR Group, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "TWLO": {
-    "symbol": "TWLO",
-    "company": "Twilio Inc.",
+  "OTIS": {
+    "symbol": "OTIS",
+    "company": "Otis Worldwide Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "HBAN": {
@@ -1679,19 +1674,24 @@
     "company": "Huntington Bancshares Inc",
     "error": "HTTP Error 403: Forbidden"
   },
-  "HPQ": {
-    "symbol": "HPQ",
-    "company": "HP Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "DLTR": {
     "symbol": "DLTR",
     "company": "Dollar Tree Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "CNP": {
-    "symbol": "CNP",
-    "company": "CenterPoint Energy, Inc.",
+  "FISV": {
+    "symbol": "FISV",
+    "company": "Fiserv, Inc. Common Stock",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "HPQ": {
+    "symbol": "HPQ",
+    "company": "HP Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "ECHO": {
+    "symbol": "ECHO",
+    "company": "EchoStar Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "ULTA": {
@@ -1699,9 +1699,9 @@
     "company": "Ulta Beauty, Inc. Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
-  "FE": {
-    "symbol": "FE",
-    "company": "FirstEnergy Corp.",
+  "CNP": {
+    "symbol": "CNP",
+    "company": "CenterPoint Energy, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "DOV": {
@@ -1709,9 +1709,14 @@
     "company": "Dover Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "PPG": {
-    "symbol": "PPG",
-    "company": "PPG Industries, Inc.",
+  "CPRT": {
+    "symbol": "CPRT",
+    "company": "Copart Inc",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "FE": {
+    "symbol": "FE",
+    "company": "FirstEnergy Corp.",
     "error": "HTTP Error 403: Forbidden"
   },
   "DRI": {
@@ -1719,25 +1724,30 @@
     "company": "Darden Restaurants, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
+  "PPG": {
+    "symbol": "PPG",
+    "company": "PPG Industries, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "ES": {
     "symbol": "ES",
     "company": "Eversource Energy",
     "error": "HTTP Error 403: Forbidden"
   },
-  "VICI": {
-    "symbol": "VICI",
-    "company": "VICI Properties Inc. Common Stock",
-    "error": "No equity found for 'VICI Properties Inc. Common Stock'."
-  },
-  "ECHO": {
-    "symbol": "ECHO",
-    "company": "EchoStar Corporation",
+  "VRSK": {
+    "symbol": "VRSK",
+    "company": "Verisk Analytics, Inc. Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
   "EXPD": {
     "symbol": "EXPD",
     "company": "Expeditors International of Washington, Inc.",
     "error": "HTTP Error 403: Forbidden"
+  },
+  "VICI": {
+    "symbol": "VICI",
+    "company": "VICI Properties Inc. Common Stock",
+    "error": "No equity found for 'VICI Properties Inc. Common Stock'."
   },
   "CHD": {
     "symbol": "CHD",
@@ -1749,24 +1759,9 @@
     "company": "PPL Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "CPRT": {
-    "symbol": "CPRT",
-    "company": "Copart Inc",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "CASY": {
     "symbol": "CASY",
     "company": "Casey's General Stores Inc",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "WST": {
-    "symbol": "WST",
-    "company": "West Pharmaceutical Services, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "COIN": {
-    "symbol": "COIN",
-    "company": "Coinbase Global, Inc. Class A Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
   "HAL": {
@@ -1774,9 +1769,9 @@
     "company": "Halliburton Company",
     "error": "HTTP Error 403: Forbidden"
   },
-  "VRSK": {
-    "symbol": "VRSK",
-    "company": "Verisk Analytics, Inc. Common Stock",
+  "COIN": {
+    "symbol": "COIN",
+    "company": "Coinbase Global, Inc. Class A Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
   "OMC": {
@@ -1789,6 +1784,11 @@
     "company": "Flex Ltd. Ordinary Shares",
     "error": "No equity found for 'Flex Ltd. Ordinary Shares'."
   },
+  "WST": {
+    "symbol": "WST",
+    "company": "West Pharmaceutical Services, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "STE": {
     "symbol": "STE",
     "company": "STERIS plc",
@@ -1799,34 +1799,24 @@
     "company": "Brown & Brown, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "GPN": {
-    "symbol": "GPN",
-    "company": "Global Payments, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "ON": {
-    "symbol": "ON",
-    "company": "ON Semiconductor Corp",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "STZ": {
     "symbol": "STZ",
     "company": "Constellation Brands, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "TPR": {
-    "symbol": "TPR",
-    "company": "Tapestry, Inc. Common Stock",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "CFG": {
-    "symbol": "CFG",
-    "company": "Citizens Financial Group, Inc.",
+  "GPN": {
+    "symbol": "GPN",
+    "company": "Global Payments, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "EIX": {
     "symbol": "EIX",
     "company": "Edison International",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "CFG": {
+    "symbol": "CFG",
+    "company": "Citizens Financial Group, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "INCY": {
@@ -1839,9 +1829,14 @@
     "company": "Jabil Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "PHM": {
-    "symbol": "PHM",
-    "company": "Pultegroup, Inc.",
+  "ON": {
+    "symbol": "ON",
+    "company": "ON Semiconductor Corp",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "TPR": {
+    "symbol": "TPR",
+    "company": "Tapestry, Inc. Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
   "VTRS": {
@@ -1849,14 +1844,19 @@
     "company": "Viatris Inc. Common Stock",
     "error": "No equity found for 'Viatris Inc. Common Stock'."
   },
+  "LVS": {
+    "symbol": "LVS",
+    "company": "Las Vegas Sands Corp.",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "Q": {
     "symbol": "Q",
     "company": "Qnity Electronics, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "HUBB": {
-    "symbol": "HUBB",
-    "company": "Hubbell Incorporated",
+  "FFIV": {
+    "symbol": "FFIV",
+    "company": "F5, Inc. Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
   "CDW": {
@@ -1864,14 +1864,14 @@
     "company": "CDW Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "LVS": {
-    "symbol": "LVS",
-    "company": "Las Vegas Sands Corp.",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "PFG": {
     "symbol": "PFG",
     "company": "Principal Financial Group, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "HUBB": {
+    "symbol": "HUBB",
+    "company": "Hubbell Incorporated",
     "error": "HTTP Error 403: Forbidden"
   },
   "XYL": {
@@ -1884,9 +1884,9 @@
     "company": "Ralph Lauren Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "FFIV": {
-    "symbol": "FFIV",
-    "company": "F5, Inc. Common Stock",
+  "PHM": {
+    "symbol": "PHM",
+    "company": "Pultegroup, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "CMS": {
@@ -1894,14 +1894,19 @@
     "company": "CMS Energy Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "LUV": {
-    "symbol": "LUV",
-    "company": "Southwest Airlines Co.",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "RF": {
     "symbol": "RF",
     "company": "Regions Financial Corp.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "L": {
+    "symbol": "L",
+    "company": "Loews Corporation",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "BR": {
+    "symbol": "BR",
+    "company": "Broadridge Financial Solutions Inc",
     "error": "HTTP Error 403: Forbidden"
   },
   "TSN": {
@@ -1914,34 +1919,24 @@
     "company": "Williams-Sonoma, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "L": {
-    "symbol": "L",
-    "company": "Loews Corporation",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "PKG": {
     "symbol": "PKG",
     "company": "Packaging Corp of America",
     "error": "HTTP Error 403: Forbidden"
   },
-  "TROW": {
-    "symbol": "TROW",
-    "company": "T Rowe Price Group Inc",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "SW": {
-    "symbol": "SW",
-    "company": "Smurfit Westrock plc",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "BBY": {
-    "symbol": "BBY",
-    "company": "Best Buy Company, Inc.",
+  "LUV": {
+    "symbol": "LUV",
+    "company": "Southwest Airlines Co.",
     "error": "HTTP Error 403: Forbidden"
   },
   "JBHT": {
     "symbol": "JBHT",
     "company": "JB Hunt Transport Services Inc",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "TROW": {
+    "symbol": "TROW",
+    "company": "T Rowe Price Group Inc",
     "error": "HTTP Error 403: Forbidden"
   },
   "PTC": {
@@ -1954,9 +1949,9 @@
     "company": "NiSource Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "IFF": {
-    "symbol": "IFF",
-    "company": "International Flavors & Fragrances Inc.",
+  "SW": {
+    "symbol": "SW",
+    "company": "Smurfit Westrock plc",
     "error": "HTTP Error 403: Forbidden"
   },
   "EFX": {
@@ -1964,9 +1959,9 @@
     "company": "Equifax, Incorporated",
     "error": "HTTP Error 403: Forbidden"
   },
-  "BR": {
-    "symbol": "BR",
-    "company": "Broadridge Financial Solutions Inc",
+  "BBY": {
+    "symbol": "BBY",
+    "company": "Best Buy Company, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "DD": {
@@ -1974,24 +1969,24 @@
     "company": "DuPont de Nemours, Inc. Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
-  "AMCR": {
-    "symbol": "AMCR",
-    "company": "Amcor plc Ordinary Shares",
-    "error": "No equity found for 'Amcor plc Ordinary Shares'."
-  },
-  "ZBH": {
-    "symbol": "ZBH",
-    "company": "Zimmer Biomet Holdings, Inc.",
+  "IFF": {
+    "symbol": "IFF",
+    "company": "International Flavors & Fragrances Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "SYF": {
-    "symbol": "SYF",
-    "company": "SYNCHRONY FINANCIAL",
-    "error": "HTTP Error 403: Forbidden"
+  "CHTR": {
+    "symbol": "CHTR",
+    "company": "Charter Comm Inc Del CL A New",
+    "error": "No equity found for 'Charter Comm Inc Del CL A New'."
   },
   "DOW": {
     "symbol": "DOW",
     "company": "Dow Inc.",
+    "error": "No equity found for 'Dow Inc.'."
+  },
+  "SYF": {
+    "symbol": "SYF",
+    "company": "SYNCHRONY FINANCIAL",
     "error": "HTTP Error 403: Forbidden"
   },
   "NRG": {
@@ -1999,14 +1994,24 @@
     "company": "NRG Energy, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "EVRG": {
-    "symbol": "EVRG",
-    "company": "Evergy, Inc.",
+  "ZBH": {
+    "symbol": "ZBH",
+    "company": "Zimmer Biomet Holdings, Inc.",
     "error": "HTTP Error 403: Forbidden"
+  },
+  "AMCR": {
+    "symbol": "AMCR",
+    "company": "Amcor plc Ordinary Shares",
+    "error": "No equity found for 'Amcor plc Ordinary Shares'."
   },
   "KEY": {
     "symbol": "KEY",
     "company": "KeyCorp",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "EVRG": {
+    "symbol": "EVRG",
+    "company": "Evergy, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "FTV": {
@@ -2014,40 +2019,15 @@
     "company": "Fortive Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "EXE": {
-    "symbol": "EXE",
-    "company": "Expand Energy Corporation Common Stock",
-    "error": "No equity found for 'Expand Energy Corporation Common Stock'."
-  },
-  "SBAC": {
-    "symbol": "SBAC",
-    "company": "SBA Communications Corp",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "FOXA": {
     "symbol": "FOXA",
     "company": "Fox Corporation Class A Common Stock",
     "error": "No equity found for 'Fox Corporation Class A Common Stock'."
   },
-  "LNT": {
-    "symbol": "LNT",
-    "company": "Alliant Energy Corporation Common Stock",
-    "error": "No equity found for 'Alliant Energy Corporation Common Stock'."
-  },
-  "TPL": {
-    "symbol": "TPL",
-    "company": "Texas Pacific Land Corporation",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "RDDT": {
-    "symbol": "RDDT",
-    "company": "Reddit, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "LEN": {
-    "symbol": "LEN",
-    "company": "Lennar Corporation Class A",
-    "error": "HTTP Error 403: Forbidden"
+  "EXE": {
+    "symbol": "EXE",
+    "company": "Expand Energy Corporation Common Stock",
+    "error": "No equity found for 'Expand Energy Corporation Common Stock'."
   },
   "GEN": {
     "symbol": "GEN",
@@ -2059,19 +2039,24 @@
     "company": "Fox Corporation Class B Common Stock",
     "error": "No equity found for 'Fox Corporation Class B Common Stock'."
   },
+  "SBAC": {
+    "symbol": "SBAC",
+    "company": "SBA Communications Corp",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "LNT": {
+    "symbol": "LNT",
+    "company": "Alliant Energy Corporation Common Stock",
+    "error": "No equity found for 'Alliant Energy Corporation Common Stock'."
+  },
+  "RDDT": {
+    "symbol": "RDDT",
+    "company": "Reddit, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "FDXF": {
     "symbol": "FDXF",
     "company": "FedEx Freight Holding Company, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "SNA": {
-    "symbol": "SNA",
-    "company": "Snap-on Incorporated",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "SWKS": {
-    "symbol": "SWKS",
-    "company": "Skyworks Solutions Inc",
     "error": "HTTP Error 403: Forbidden"
   },
   "NDSN": {
@@ -2079,14 +2064,29 @@
     "company": "Nordson Corp",
     "error": "HTTP Error 403: Forbidden"
   },
-  "CHTR": {
-    "symbol": "CHTR",
-    "company": "Charter Comm Inc Del CL A New",
-    "error": "No equity found for 'Charter Comm Inc Del CL A New'."
+  "TPL": {
+    "symbol": "TPL",
+    "company": "Texas Pacific Land Corporation",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "SNA": {
+    "symbol": "SNA",
+    "company": "Snap-on Incorporated",
+    "error": "HTTP Error 403: Forbidden"
   },
   "TSCO": {
     "symbol": "TSCO",
     "company": "Tractor Supply Co",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "SWKS": {
+    "symbol": "SWKS",
+    "company": "Skyworks Solutions Inc",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "LEN": {
+    "symbol": "LEN",
+    "company": "Lennar Corporation Class A",
     "error": "HTTP Error 403: Forbidden"
   },
   "ROL": {
@@ -2094,14 +2094,9 @@
     "company": "Rollins, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "GIS": {
-    "symbol": "GIS",
-    "company": "General Mills, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "ESS": {
-    "symbol": "ESS",
-    "company": "Essex Property Trust, Inc",
+  "J": {
+    "symbol": "J",
+    "company": "Jacobs Solutions Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "HST": {
@@ -2109,10 +2104,25 @@
     "company": "Host Hotels & Resorts, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "J": {
-    "symbol": "J",
-    "company": "Jacobs Solutions Inc.",
+  "ESS": {
+    "symbol": "ESS",
+    "company": "Essex Property Trust, Inc",
     "error": "HTTP Error 403: Forbidden"
+  },
+  "GIS": {
+    "symbol": "GIS",
+    "company": "General Mills, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "LDOS": {
+    "symbol": "LDOS",
+    "company": "Leidos Holdings, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "LYB": {
+    "symbol": "LYB",
+    "company": "LyondellBasell Industries N.V. Class A",
+    "error": "No equity found for 'LyondellBasell Industries N.V. Class A'."
   },
   "RVTY": {
     "symbol": "RVTY",
@@ -2124,14 +2134,9 @@
     "company": "Ball Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "GPC": {
-    "symbol": "GPC",
-    "company": "Genuine Parts Company",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "BG": {
-    "symbol": "BG",
-    "company": "Bunge Global SA",
+  "IEX": {
+    "symbol": "IEX",
+    "company": "IDEX Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "BEN": {
@@ -2144,24 +2149,14 @@
     "company": "CF Industries Holding, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "LYB": {
-    "symbol": "LYB",
-    "company": "LyondellBasell Industries N.V. Class A",
-    "error": "No equity found for 'LyondellBasell Industries N.V. Class A'."
-  },
-  "IEX": {
-    "symbol": "IEX",
-    "company": "IDEX Corporation",
+  "GPC": {
+    "symbol": "GPC",
+    "company": "Genuine Parts Company",
     "error": "HTTP Error 403: Forbidden"
   },
-  "CHRW": {
-    "symbol": "CHRW",
-    "company": "C.H. Robinson Worldwide, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "IP": {
-    "symbol": "IP",
-    "company": "International Paper Co.",
+  "BG": {
+    "symbol": "BG",
+    "company": "Bunge Global SA",
     "error": "HTTP Error 403: Forbidden"
   },
   "TYL": {
@@ -2169,14 +2164,14 @@
     "company": "Tyler Technologies, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
+  "CHRW": {
+    "symbol": "CHRW",
+    "company": "C.H. Robinson Worldwide, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "KIM": {
     "symbol": "KIM",
     "company": "Kimco Realty Corp.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "LDOS": {
-    "symbol": "LDOS",
-    "company": "Leidos Holdings, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "CRL": {
@@ -2189,9 +2184,24 @@
     "company": "Masco Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
+  "IP": {
+    "symbol": "IP",
+    "company": "International Paper Co.",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "SWK": {
     "symbol": "SWK",
     "company": "Stanley Black & Decker, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "HAS": {
+    "symbol": "HAS",
+    "company": "Hasbro, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "AKAM": {
+    "symbol": "AKAM",
+    "company": "Akamai Technologies Inc",
     "error": "HTTP Error 403: Forbidden"
   },
   "ALLE": {
@@ -2204,34 +2214,9 @@
     "company": "Invitation Homes Inc. Common Stock",
     "error": "No equity found for 'Invitation Homes Inc. Common Stock'."
   },
-  "HAS": {
-    "symbol": "HAS",
-    "company": "Hasbro, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "FSLR": {
     "symbol": "FSLR",
     "company": "First Solar, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "AKAM": {
-    "symbol": "AKAM",
-    "company": "Akamai Technologies Inc",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "EG": {
-    "symbol": "EG",
-    "company": "Everest Group, Ltd.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "AIZ": {
-    "symbol": "AIZ",
-    "company": "Assurant, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "ZBRA": {
-    "symbol": "ZBRA",
-    "company": "Zebra Technologies Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "TKO": {
@@ -2239,9 +2224,24 @@
     "company": "TKO Group Holdings, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "SMCI": {
-    "symbol": "SMCI",
-    "company": "Super Micro Computer, Inc. Common Stock",
+  "ZBRA": {
+    "symbol": "ZBRA",
+    "company": "Zebra Technologies Corporation",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "AIZ": {
+    "symbol": "AIZ",
+    "company": "Assurant, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "EG": {
+    "symbol": "EG",
+    "company": "Everest Group, Ltd.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "SOLV": {
+    "symbol": "SOLV",
+    "company": "Solventum Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "APA": {
@@ -2249,24 +2249,14 @@
     "company": "APA Corporation Common Stock",
     "error": "No equity found for 'APA Corporation Common Stock'."
   },
-  "SOLV": {
-    "symbol": "SOLV",
-    "company": "Solventum Corporation",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "NVR": {
-    "symbol": "NVR",
-    "company": "NVR, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "WY": {
     "symbol": "WY",
     "company": "Weyerhaeuser Company",
     "error": "HTTP Error 403: Forbidden"
   },
-  "ERIE": {
-    "symbol": "ERIE",
-    "company": "Erie Indemnity Co",
+  "SMCI": {
+    "symbol": "SMCI",
+    "company": "Super Micro Computer, Inc. Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
   "SJM": {
@@ -2274,9 +2264,24 @@
     "company": "The J.M. Smucker Company",
     "error": "HTTP Error 403: Forbidden"
   },
+  "NVR": {
+    "symbol": "NVR",
+    "company": "NVR, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "ERIE": {
+    "symbol": "ERIE",
+    "company": "Erie Indemnity Co",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "DOC": {
     "symbol": "DOC",
     "company": "Healthpeak Properties, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "CSGP": {
+    "symbol": "CSGP",
+    "company": "CoStar Group Inc",
     "error": "HTTP Error 403: Forbidden"
   },
   "AVY": {
@@ -2284,14 +2289,19 @@
     "company": "Avery Dennison Corp.",
     "error": "HTTP Error 403: Forbidden"
   },
+  "TXT": {
+    "symbol": "TXT",
+    "company": "Textron, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "CLX": {
+    "symbol": "CLX",
+    "company": "Clorox Company",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "FICO": {
     "symbol": "FICO",
     "company": "Fair Isaac Corporation",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "BAX": {
-    "symbol": "BAX",
-    "company": "Baxter International Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "REG": {
@@ -2299,19 +2309,9 @@
     "company": "Regency Centers Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
-  "BF.B": {
-    "symbol": "BF.B",
-    "company": "Brown-Forman Corporation Class B",
-    "error": "No equity found for 'Brown-Forman Corporation Class B'."
-  },
-  "CLX": {
-    "symbol": "CLX",
-    "company": "Clorox Company",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "TXT": {
-    "symbol": "TXT",
-    "company": "Textron, Inc.",
+  "BAX": {
+    "symbol": "BAX",
+    "company": "Baxter International Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "MAA": {
@@ -2319,10 +2319,10 @@
     "company": "Mid-America Apartment Communities, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "CSGP": {
-    "symbol": "CSGP",
-    "company": "CoStar Group Inc",
-    "error": "HTTP Error 403: Forbidden"
+  "BF.B": {
+    "symbol": "BF.B",
+    "company": "Brown-Forman Corporation Class B",
+    "error": "No equity found for 'Brown-Forman Corporation Class B'."
   },
   "MKC": {
     "symbol": "MKC",
@@ -2334,15 +2334,15 @@
     "company": "Fidelity National Information Services, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "TRMB": {
-    "symbol": "TRMB",
-    "company": "Trimble Inc. Common Stock",
-    "error": "No equity found for 'Trimble Inc. Common Stock'."
-  },
   "GNRC": {
     "symbol": "GNRC",
     "company": "GENERAC HOLDINGS INC",
     "error": "HTTP Error 403: Forbidden"
+  },
+  "TRMB": {
+    "symbol": "TRMB",
+    "company": "Trimble Inc. Common Stock",
+    "error": "No equity found for 'Trimble Inc. Common Stock'."
   },
   "IVZ": {
     "symbol": "IVZ",
@@ -2369,19 +2369,24 @@
     "company": "Huntington Ingalls Industries, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "JKHY": {
-    "symbol": "JKHY",
-    "company": "Henry (Jack) & Associates",
-    "error": "No equity found for 'Henry (Jack) & Associates'."
+  "IT": {
+    "symbol": "IT",
+    "company": "Gartner, Inc.",
+    "error": "HTTP Error 403: Forbidden"
   },
   "DPZ": {
     "symbol": "DPZ",
     "company": "Domino's Pizza Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "IT": {
-    "symbol": "IT",
-    "company": "Gartner, Inc.",
+  "FDS": {
+    "symbol": "FDS",
+    "company": "Factset Research Systems",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "GL": {
+    "symbol": "GL",
+    "company": "Globe Life Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "UDR": {
@@ -2394,15 +2399,10 @@
     "company": "The Cooper Companies, Inc. Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
-  "GL": {
-    "symbol": "GL",
-    "company": "Globe Life Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "FDS": {
-    "symbol": "FDS",
-    "company": "Factset Research Systems",
-    "error": "HTTP Error 403: Forbidden"
+  "JKHY": {
+    "symbol": "JKHY",
+    "company": "Henry (Jack) & Associates",
+    "error": "No equity found for 'Henry (Jack) & Associates'."
   },
   "LULU": {
     "symbol": "LULU",
@@ -2444,25 +2444,20 @@
     "company": "BXP, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "ALB": {
-    "symbol": "ALB",
-    "company": "Albemarle Corporation",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "CPT": {
     "symbol": "CPT",
     "company": "Camden Property Trust",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "FRT": {
-    "symbol": "FRT",
-    "company": "Federal Realty Investment Trust",
     "error": "HTTP Error 403: Forbidden"
   },
   "NWSA": {
     "symbol": "NWSA",
     "company": "News Corporation Class A Common Stock",
     "error": "No equity found for 'News Corporation Class A Common Stock'."
+  },
+  "FRT": {
+    "symbol": "FRT",
+    "company": "Federal Realty Investment Trust",
+    "error": "HTTP Error 403: Forbidden"
   },
   "HSIC": {
     "symbol": "HSIC",
@@ -2472,6 +2467,11 @@
   "PODD": {
     "symbol": "PODD",
     "company": "Insulet Corporation",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "ALB": {
+    "symbol": "ALB",
+    "company": "Albemarle Corporation",
     "error": "HTTP Error 403: Forbidden"
   },
   "AOS": {
@@ -2484,15 +2484,15 @@
     "company": "Wynn Resorts Ltd",
     "error": "HTTP Error 403: Forbidden"
   },
-  "NCLH": {
-    "symbol": "NCLH",
-    "company": "Norwegian Cruise Line Holdings Ltd. Ordinary Shares",
-    "error": "No equity found for 'Norwegian Cruise Line Holdings Ltd. Ordinary Shares'."
-  },
   "MGM": {
     "symbol": "MGM",
     "company": "MGM RESORTS INTERNATIONAL",
     "error": "HTTP Error 403: Forbidden"
+  },
+  "NCLH": {
+    "symbol": "NCLH",
+    "company": "Norwegian Cruise Line Holdings Ltd. Ordinary Shares",
+    "error": "No equity found for 'Norwegian Cruise Line Holdings Ltd. Ordinary Shares'."
   },
   "APTV": {
     "symbol": "APTV",
