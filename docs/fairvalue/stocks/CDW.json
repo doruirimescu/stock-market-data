@@ -1,1 +1,1 @@
-{"ticker": "CDW", "name": "CDW Corp", "price": "185.80", "as_of": "2026-09-30", "fair_value": "$216.71", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "85", "pe": "21.68", "roic": "10.82%", "f_score": "4", "z_score": "\u2013", "p2fv": 0.8574}
+{"ticker": "CDW", "name": "CDW Corp", "price": "183.67", "as_of": "2026-09-30", "fair_value": "$216.50", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "86", "pe": "21.43", "roic": "10.82%", "f_score": "4", "z_score": "\u2013", "p2fv": 0.8484}

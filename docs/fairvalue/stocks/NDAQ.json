@@ -1,1 +1,1 @@
-{"ticker": "NDAQ", "name": "NASDAQ, INC.", "price": "116.47", "as_of": "2026-09-30", "fair_value": "$103.11", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "84", "pe": "31.82", "roic": "7.57%", "f_score": "8", "z_score": "N/A (financial)", "p2fv": 1.1295}
+{"ticker": "NDAQ", "name": "NASDAQ, INC.", "price": "115.96", "as_of": "2026-09-30", "fair_value": "$103.15", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "84", "pe": "31.68", "roic": "7.57%", "f_score": "8", "z_score": "N/A (financial)", "p2fv": 1.1242}

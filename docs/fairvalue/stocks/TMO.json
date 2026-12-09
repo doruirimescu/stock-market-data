@@ -1,1 +1,1 @@
-{"ticker": "TMO", "name": "THERMO FISHER SCIENTIFIC INC.", "price": "713.96", "as_of": "2026-09-26", "fair_value": "$636.45", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "83", "pe": "37.66", "roic": "7.62%", "f_score": "5", "z_score": "4.26", "p2fv": 1.1218}
+{"ticker": "TMO", "name": "THERMO FISHER SCIENTIFIC INC.", "price": "696.40", "as_of": "2026-09-26", "fair_value": "$636.73", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "82", "pe": "36.73", "roic": "7.62%", "f_score": "5", "z_score": "4.19", "p2fv": 1.0937}

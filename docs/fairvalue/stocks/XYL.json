@@ -1,1 +1,1 @@
-{"ticker": "XYL", "name": "Xylem Inc.", "price": "99.30", "as_of": "2026-09-30", "fair_value": "$144.44", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "85", "pe": "22.02", "roic": "\u2013", "f_score": "7", "z_score": "3.20", "p2fv": 0.6874}
+{"ticker": "XYL", "name": "Xylem Inc.", "price": "99.17", "as_of": "2026-09-30", "fair_value": "$144.41", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "85", "pe": "21.99", "roic": "\u2013", "f_score": "7", "z_score": "3.20", "p2fv": 0.6867}

@@ -1,1 +1,1 @@
-{"ticker": "CMI", "name": "CUMMINS INC", "price": "433.89", "as_of": "2026-09-30", "fair_value": "$683.06", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "83", "pe": "18.10", "roic": "13.81%", "f_score": "6", "z_score": "3.21", "p2fv": 0.6352}
+{"ticker": "CMI", "name": "CUMMINS INC", "price": "441.97", "as_of": "2026-09-30", "fair_value": "$683.06", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "83", "pe": "18.44", "roic": "13.81%", "f_score": "6", "z_score": "3.24", "p2fv": 0.647}

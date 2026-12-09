@@ -1,1 +1,1 @@
-{"ticker": "SNA", "name": "Snap-on Inc", "price": "356.09", "as_of": "2026-10-03", "fair_value": "$355.94", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "88", "pe": "18.50", "roic": "15.46%", "f_score": "5", "z_score": "7.30", "p2fv": 1.0004}
+{"ticker": "SNA", "name": "Snap-on Inc", "price": "354.74", "as_of": "2026-10-03", "fair_value": "$356.15", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "90", "pe": "18.43", "roic": "15.46%", "f_score": "5", "z_score": "7.28", "p2fv": 0.996}

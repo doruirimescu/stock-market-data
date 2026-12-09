@@ -1,1 +1,1 @@
-{"ticker": "GEV", "name": "GE Vernova Inc.", "price": "729.86", "as_of": "2026-09-30", "fair_value": "$1,328.74", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "81", "pe": "19.16", "roic": "4.47%", "f_score": "6", "z_score": "2.48", "p2fv": 0.5493}
+{"ticker": "GEV", "name": "GE Vernova Inc.", "price": "741.49", "as_of": "2026-09-30", "fair_value": "$1,328.62", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "84", "pe": "19.47", "roic": "4.47%", "f_score": "6", "z_score": "2.50", "p2fv": 0.5581}

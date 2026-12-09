@@ -1,1 +1,1 @@
-{"ticker": "INTC", "name": "INTEL CORP", "price": "54.94", "as_of": "2026-09-26", "fair_value": "$33.02", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "54", "pe": "At loss", "roic": "1.01%", "f_score": "6", "z_score": "2.40", "p2fv": 1.6637}
+{"ticker": "INTC", "name": "INTEL CORP", "price": "57.55", "as_of": "2026-09-26", "fair_value": "$33.02", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "55", "pe": "At loss", "roic": "1.01%", "f_score": "6", "z_score": "2.48", "p2fv": 1.7426}

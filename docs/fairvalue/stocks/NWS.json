@@ -1,1 +1,1 @@
-{"ticker": "NWS", "name": "NEWS CORP", "price": "30.52", "as_of": "2026-09-30", "fair_value": "$35.24", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "78", "pe": "27.25", "roic": "7.11%", "f_score": "5", "z_score": "2.67", "p2fv": 0.8661}
+{"ticker": "NWS", "name": "NEWS CORP", "price": "30.41", "as_of": "2026-09-30", "fair_value": "$35.24", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "79", "pe": "27.15", "roic": "7.11%", "f_score": "5", "z_score": "2.66", "p2fv": 0.8629}
