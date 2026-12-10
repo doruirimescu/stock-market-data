@@ -1,1 +1,1 @@
-{"ticker": "NSC", "name": "NORFOLK SOUTHERN CORP", "price": "329.77", "as_of": "2026-09-30", "fair_value": "$284.02", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "80", "pe": "27.64", "roic": "7.38%", "f_score": "6", "z_score": "2.53", "p2fv": 1.1611}
+{"ticker": "NSC", "name": "NORFOLK SOUTHERN CORP", "price": "321.31", "as_of": "2026-09-30", "fair_value": "$284.13", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "81", "pe": "26.93", "roic": "7.38%", "f_score": "6", "z_score": "2.49", "p2fv": 1.1308}

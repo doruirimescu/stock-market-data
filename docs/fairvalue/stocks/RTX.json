@@ -1,1 +1,1 @@
-{"ticker": "RTX", "name": "RTX Corp", "price": "205.62", "as_of": "2026-09-30", "fair_value": "$168.15", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "84", "pe": "33.43", "roic": "6.00%", "f_score": "6", "z_score": "2.82", "p2fv": 1.2228}
+{"ticker": "RTX", "name": "RTX Corp", "price": "204.72", "as_of": "2026-09-30", "fair_value": "$168.29", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "84", "pe": "33.29", "roic": "6.00%", "f_score": "6", "z_score": "2.82", "p2fv": 1.2165}

@@ -1,1 +1,1 @@
-{"ticker": "SYF", "name": "Synchrony Financial", "price": "65.72", "as_of": "2026-09-30", "fair_value": "$73.83", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "85", "pe": "6.86", "roic": "2.78%", "f_score": "4", "z_score": "N/A (financial)", "p2fv": 0.8902}
+{"ticker": "SYF", "name": "Synchrony Financial", "price": "63.32", "as_of": "2026-09-30", "fair_value": "$73.81", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "84", "pe": "6.61", "roic": "2.78%", "f_score": "4", "z_score": "N/A (financial)", "p2fv": 0.8579}

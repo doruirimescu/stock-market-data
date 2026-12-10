@@ -1,1 +1,1 @@
-{"ticker": "CRH", "name": "CRH PUBLIC LTD CO", "price": "95.81", "as_of": "2026-09-30", "fair_value": "$106.21", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "83", "pe": "18.04", "roic": "7.81%", "f_score": "8", "z_score": "2.76", "p2fv": 0.9021}
+{"ticker": "CRH", "name": "CRH PUBLIC LTD CO", "price": "89.52", "as_of": "2026-09-30", "fair_value": "$106.18", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "83", "pe": "16.86", "roic": "7.81%", "f_score": "8", "z_score": "2.69", "p2fv": 0.8431}

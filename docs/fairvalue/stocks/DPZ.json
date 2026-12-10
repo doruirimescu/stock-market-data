@@ -1,1 +1,1 @@
-{"ticker": "DPZ", "name": "DOMINOS PIZZA INC", "price": "369.92", "as_of": "2026-09-06", "fair_value": "$497.02", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "86", "pe": "20.38", "roic": "51.27%", "f_score": "6", "z_score": "2.21", "p2fv": 0.7443}
+{"ticker": "DPZ", "name": "DOMINOS PIZZA INC", "price": "366.04", "as_of": "2026-09-06", "fair_value": "$496.99", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "85", "pe": "20.17", "roic": "51.27%", "f_score": "6", "z_score": "2.20", "p2fv": 0.7365}

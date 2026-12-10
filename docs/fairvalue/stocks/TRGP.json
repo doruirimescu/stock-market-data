@@ -1,1 +1,1 @@
-{"ticker": "TRGP", "name": "Targa Resources Corp.", "price": "312.59", "as_of": "2026-09-30", "fair_value": "$192.67", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "78", "pe": "27.66", "roic": "13.21%", "f_score": "7", "z_score": "2.75", "p2fv": 1.6224}
+{"ticker": "TRGP", "name": "Targa Resources Corp.", "price": "307.60", "as_of": "2026-09-30", "fair_value": "$192.70", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "78", "pe": "27.22", "roic": "13.21%", "f_score": "7", "z_score": "2.73", "p2fv": 1.5962}

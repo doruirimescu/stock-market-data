@@ -1,1 +1,1 @@
-{"ticker": "ZTS", "name": "Zoetis Inc.", "price": "83.38", "as_of": "2026-09-30", "fair_value": "$176.18", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "85", "pe": "14.06", "roic": "20.93%", "f_score": "6", "z_score": "4.80", "p2fv": 0.4733}
+{"ticker": "ZTS", "name": "Zoetis Inc.", "price": "81.82", "as_of": "2026-09-30", "fair_value": "$175.82", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "85", "pe": "13.80", "roic": "20.93%", "f_score": "6", "z_score": "4.76", "p2fv": 0.4654}

@@ -1,1 +1,1 @@
-{"ticker": "APP", "name": "AppLovin Corp", "price": "437.00", "as_of": "2026-09-30", "fair_value": "$672.56", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "94", "pe": "29.43", "roic": "132.30%", "f_score": "8", "z_score": "20.72", "p2fv": 0.6498}
+{"ticker": "APP", "name": "AppLovin Corp", "price": "438.37", "as_of": "2026-09-30", "fair_value": "$672.44", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "95", "pe": "29.52", "roic": "132.30%", "f_score": "8", "z_score": "20.77", "p2fv": 0.6519}

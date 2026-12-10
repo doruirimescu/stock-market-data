@@ -1,1 +1,1 @@
-{"ticker": "PDD", "name": "PDD Holdings Inc.", "price": "89.12", "as_of": "2025-12-31", "fair_value": "$139.09", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "92", "pe": "37.76", "roic": "34.39%", "f_score": "5", "z_score": "12.35", "p2fv": 0.6407}
+{"ticker": "PDD", "name": "PDD Holdings Inc.", "price": "87.46", "as_of": "2025-12-31", "fair_value": "$139.09", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "92", "pe": "37.06", "roic": "34.39%", "f_score": "5", "z_score": "12.17", "p2fv": 0.6288}

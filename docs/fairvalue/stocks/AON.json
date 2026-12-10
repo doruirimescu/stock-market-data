@@ -1,1 +1,1 @@
-{"ticker": "AON", "name": "Aon plc", "price": "332.96", "as_of": "2026-09-30", "fair_value": "$383.75", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "86", "pe": "18.22", "roic": "7.60%", "f_score": "5", "z_score": "N/A (financial)", "p2fv": 0.8677}
+{"ticker": "AON", "name": "Aon plc", "price": "321.50", "as_of": "2026-09-30", "fair_value": "$383.62", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "86", "pe": "17.60", "roic": "7.60%", "f_score": "5", "z_score": "N/A (financial)", "p2fv": 0.8381}

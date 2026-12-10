@@ -1,1 +1,1 @@
-{"ticker": "RKLB", "name": "Rocket Lab Corp", "price": "58.06", "as_of": "2026-09-30", "fair_value": "$50.80", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "80", "pe": "At loss", "roic": "-15.74%", "f_score": "5", "z_score": "29.37", "p2fv": 1.143}
+{"ticker": "RKLB", "name": "Rocket Lab Corp", "price": "56.67", "as_of": "2026-09-30", "fair_value": "$50.84", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "82", "pe": "At loss", "roic": "-15.74%", "f_score": "5", "z_score": "28.68", "p2fv": 1.1147}

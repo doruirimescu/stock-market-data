@@ -1,1 +1,1 @@
-{"ticker": "UPS", "name": "UNITED PARCEL SERVICE INC", "price": "113.80", "as_of": "2026-09-30", "fair_value": "$112.75", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "77", "pe": "21.93", "roic": "7.97%", "f_score": "4", "z_score": "2.84", "p2fv": 1.0093}
+{"ticker": "UPS", "name": "UNITED PARCEL SERVICE INC", "price": "109.23", "as_of": "2026-09-30", "fair_value": "$112.75", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "79", "pe": "21.05", "roic": "7.97%", "f_score": "4", "z_score": "2.80", "p2fv": 0.9688}

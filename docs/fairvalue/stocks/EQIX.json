@@ -1,1 +1,1 @@
-{"ticker": "EQIX", "name": "EQUINIX INC", "price": "1015.58", "as_of": "2026-09-30", "fair_value": "$1,005.56", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "83", "pe": "61.00", "roic": "5.28%", "f_score": "5", "z_score": "N/A (financial)", "p2fv": 1.01}
+{"ticker": "EQIX", "name": "EQUINIX INC", "price": "978.38", "as_of": "2026-09-30", "fair_value": "$1,005.43", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "85", "pe": "58.76", "roic": "5.28%", "f_score": "5", "z_score": "N/A (financial)", "p2fv": 0.9731}

@@ -1,1 +1,1 @@
-{"ticker": "APH", "name": "AMPHENOL CORP /DE/", "price": "77.32", "as_of": "2026-09-30", "fair_value": "$93.82", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "95", "pe": "33.62", "roic": "22.36%", "f_score": "4", "z_score": "5.83", "p2fv": 0.8241}
+{"ticker": "APH", "name": "AMPHENOL CORP /DE/", "price": "73.26", "as_of": "2026-09-30", "fair_value": "$93.80", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "95", "pe": "31.85", "roic": "22.36%", "f_score": "4", "z_score": "5.63", "p2fv": 0.781}
