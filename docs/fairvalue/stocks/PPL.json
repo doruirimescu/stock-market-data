@@ -1,1 +1,1 @@
-{"ticker": "PPL", "name": "PPL Corp", "price": "33.72", "as_of": "2026-03-31", "fair_value": "$35.83", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "77", "pe": "21.21", "roic": "4.13%", "f_score": "5", "z_score": "0.96", "p2fv": 0.941}
+{"ticker": "PPL", "name": "PPL Corp", "price": "32.78", "as_of": "2026-03-31", "fair_value": "$35.83", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "77", "pe": "20.62", "roic": "4.13%", "f_score": "5", "z_score": "0.95", "p2fv": 0.9149}

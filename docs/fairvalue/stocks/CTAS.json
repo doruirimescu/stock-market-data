@@ -1,1 +1,1 @@
-{"ticker": "CTAS", "name": "CINTAS CORP", "price": "220.30", "as_of": "2026-08-31", "fair_value": "$220.07", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "93", "pe": "43.45", "roic": "24.44%", "f_score": "8", "z_score": "\u2013", "p2fv": 1.001}
+{"ticker": "CTAS", "name": "CINTAS CORP", "price": "223.09", "as_of": "2026-08-31", "fair_value": "$220.30", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "93", "pe": "44.00", "roic": "24.44%", "f_score": "8", "z_score": "\u2013", "p2fv": 1.0127}

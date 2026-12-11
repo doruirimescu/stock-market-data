@@ -1,1 +1,1 @@
-{"ticker": "LUV", "name": "SOUTHWEST AIRLINES CO", "price": "40.94", "as_of": "2026-09-30", "fair_value": "$46.48", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "85", "pe": "19.97", "roic": "4.24%", "f_score": "7", "z_score": "\u2013", "p2fv": 0.8808}
+{"ticker": "LUV", "name": "SOUTHWEST AIRLINES CO", "price": "43.74", "as_of": "2026-09-30", "fair_value": "$46.47", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "82", "pe": "21.34", "roic": "4.24%", "f_score": "7", "z_score": "\u2013", "p2fv": 0.9412}

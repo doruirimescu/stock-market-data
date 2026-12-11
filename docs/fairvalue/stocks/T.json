@@ -1,1 +1,1 @@
-{"ticker": "T", "name": "AT&T INC.", "price": "22.47", "as_of": "2026-09-30", "fair_value": "$26.05", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "71", "pe": "12.08", "roic": "4.81%", "f_score": "2", "z_score": "0.80", "p2fv": 0.8625}
+{"ticker": "T", "name": "AT&T INC.", "price": "22.53", "as_of": "2026-09-30", "fair_value": "$26.00", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "71", "pe": "12.11", "roic": "4.81%", "f_score": "2", "z_score": "0.80", "p2fv": 0.8665}

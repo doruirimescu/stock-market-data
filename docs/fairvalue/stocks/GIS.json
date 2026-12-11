@@ -1,1 +1,1 @@
-{"ticker": "GIS", "name": "GENERAL MILLS INC", "price": "31.91", "as_of": "2026-08-30", "fair_value": "$51.59", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "64", "pe": "At loss", "roic": "-0.74%", "f_score": "5", "z_score": "1.91", "p2fv": 0.6185}
+{"ticker": "GIS", "name": "GENERAL MILLS INC", "price": "31.54", "as_of": "2026-08-30", "fair_value": "$51.50", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "64", "pe": "At loss", "roic": "-0.74%", "f_score": "5", "z_score": "1.90", "p2fv": 0.6124}

@@ -1,1 +1,1 @@
-{"ticker": "MSI", "name": "Motorola Solutions, Inc.", "price": "544.66", "as_of": "2026-10-03", "fair_value": "$496.85", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "87", "pe": "43.82", "roic": "13.95%", "f_score": "7", "z_score": "4.31", "p2fv": 1.0962}
+{"ticker": "MSI", "name": "Motorola Solutions, Inc.", "price": "549.02", "as_of": "2026-10-03", "fair_value": "$496.92", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "86", "pe": "44.17", "roic": "13.95%", "f_score": "7", "z_score": "4.33", "p2fv": 1.1048}

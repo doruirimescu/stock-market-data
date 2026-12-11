@@ -1,1 +1,1 @@
-{"ticker": "ECHO", "name": "EchoStar CORP", "price": "94.19", "as_of": "2026-09-30", "fair_value": "$15.92", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "70", "pe": "3.42", "roic": "0.69%", "f_score": "5", "z_score": "2.30", "p2fv": 5.9177}
+{"ticker": "ECHO", "name": "EchoStar CORP", "price": "94.14", "as_of": "2026-09-30", "fair_value": "$15.93", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "69", "pe": "3.41", "roic": "0.69%", "f_score": "5", "z_score": "2.30", "p2fv": 5.9105}

@@ -1,1 +1,1 @@
-{"ticker": "NUE", "name": "NUCOR CORP", "price": "252.93", "as_of": "2026-10-03", "fair_value": "$211.99", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "90", "pe": "16.11", "roic": "13.91%", "f_score": "8", "z_score": "5.37", "p2fv": 1.1931}
+{"ticker": "NUE", "name": "NUCOR CORP", "price": "251.41", "as_of": "2026-10-03", "fair_value": "$212.11", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "90", "pe": "16.01", "roic": "13.91%", "f_score": "8", "z_score": "5.36", "p2fv": 1.1853}

@@ -1,1 +1,1 @@
-{"ticker": "GILD", "name": "GILEAD SCIENCES, INC.", "price": "169.39", "as_of": "2026-09-30", "fair_value": "$122.08", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "64", "pe": "At loss", "roic": "-4.82%", "f_score": "5", "z_score": "3.97", "p2fv": 1.3876}
+{"ticker": "GILD", "name": "GILEAD SCIENCES, INC.", "price": "166.23", "as_of": "2026-09-30", "fair_value": "$122.11", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "65", "pe": "At loss", "roic": "-4.82%", "f_score": "5", "z_score": "3.91", "p2fv": 1.3613}

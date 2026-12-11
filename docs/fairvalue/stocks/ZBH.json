@@ -1,1 +1,1 @@
-{"ticker": "ZBH", "name": "ZIMMER BIOMET HOLDINGS, INC.", "price": "104.57", "as_of": "2026-09-30", "fair_value": "$117.26", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "84", "pe": "26.41", "roic": "4.52%", "f_score": "6", "z_score": "2.39", "p2fv": 0.8918}
+{"ticker": "ZBH", "name": "ZIMMER BIOMET HOLDINGS, INC.", "price": "106.69", "as_of": "2026-09-30", "fair_value": "$117.08", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "83", "pe": "26.94", "roic": "4.52%", "f_score": "6", "z_score": "2.41", "p2fv": 0.9113}

@@ -1,1 +1,1 @@
-{"ticker": "FTNT", "name": "Fortinet, Inc.", "price": "171.39", "as_of": "2026-09-30", "fair_value": "$118.40", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "92", "pe": "56.01", "roic": "23.95%", "f_score": "6", "z_score": "9.46", "p2fv": 1.4475}
+{"ticker": "FTNT", "name": "Fortinet, Inc.", "price": "173.11", "as_of": "2026-09-30", "fair_value": "$118.51", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "92", "pe": "56.57", "roic": "23.95%", "f_score": "6", "z_score": "9.54", "p2fv": 1.4607}

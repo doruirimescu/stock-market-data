@@ -1,1 +1,1 @@
-{"ticker": "GOOG", "name": "Alphabet Inc.", "price": "268.34", "as_of": "2026-09-30", "fair_value": "$279.49", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "87", "pe": "14.01", "roic": "24.29%", "f_score": "5", "z_score": "8.51", "p2fv": 0.9601}
+{"ticker": "GOOG", "name": "Alphabet Inc.", "price": "264.80", "as_of": "2026-09-30", "fair_value": "$279.42", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "87", "pe": "13.83", "roic": "24.29%", "f_score": "5", "z_score": "8.43", "p2fv": 0.9477}

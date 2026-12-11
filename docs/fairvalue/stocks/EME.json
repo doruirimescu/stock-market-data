@@ -1,1 +1,1 @@
-{"ticker": "EME", "name": "EMCOR Group, Inc.", "price": "631.23", "as_of": "2026-09-30", "fair_value": "$726.96", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "95", "pe": "18.25", "roic": "19.13%", "f_score": "7", "z_score": "5.75", "p2fv": 0.8683}
+{"ticker": "EME", "name": "EMCOR Group, Inc.", "price": "639.48", "as_of": "2026-09-30", "fair_value": "$726.68", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "95", "pe": "18.49", "roic": "19.13%", "f_score": "7", "z_score": "5.78", "p2fv": 0.88}

@@ -1,1 +1,1 @@
-{"ticker": "DG", "name": "DOLLAR GENERAL CORP", "price": "134.83", "as_of": "2026-10-30", "fair_value": "$124.22", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "79", "pe": "17.05", "roic": "7.60%", "f_score": "9", "z_score": "2.65", "p2fv": 1.0854}
+{"ticker": "DG", "name": "DOLLAR GENERAL CORP", "price": "138.26", "as_of": "2026-10-30", "fair_value": "$124.23", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "80", "pe": "17.48", "roic": "7.60%", "f_score": "9", "z_score": "2.66", "p2fv": 1.1129}
