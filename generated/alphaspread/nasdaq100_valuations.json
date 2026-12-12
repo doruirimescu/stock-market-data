@@ -69,14 +69,14 @@
     "company": "ASML Holding NV",
     "error": "HTTP Error 403: Forbidden"
   },
-  "CSCO": {
-    "symbol": "CSCO",
-    "company": "Cisco Systems, Inc. Common Stock (DE)",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "COST": {
     "symbol": "COST",
     "company": "Costco Wholesale Corp",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "CSCO": {
+    "symbol": "CSCO",
+    "company": "Cisco Systems, Inc. Common Stock (DE)",
     "error": "HTTP Error 403: Forbidden"
   },
   "PLTR": {
@@ -287,7 +287,7 @@
   "ADBE": {
     "symbol": "ADBE",
     "company": "Adobe Inc.",
-    "error": "No equity found for 'Adobe Inc.'."
+    "error": "HTTP Error 403: Forbidden"
   },
   "CEG": {
     "symbol": "CEG",
@@ -319,14 +319,14 @@
     "company": "Honeywell International, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
-  "AEP": {
-    "symbol": "AEP",
-    "company": "American Electric Power Company, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "MPWR": {
     "symbol": "MPWR",
     "company": "Monolithic Power Systems, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "AEP": {
+    "symbol": "AEP",
+    "company": "American Electric Power Company, Inc.",
     "error": "HTTP Error 403: Forbidden"
   },
   "NXPI": {
@@ -339,14 +339,14 @@
     "company": "Ross Stores Inc",
     "error": "HTTP Error 403: Forbidden"
   },
-  "DDOG": {
-    "symbol": "DDOG",
-    "company": "Datadog, Inc. Class A Common Stock",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "FAST": {
     "symbol": "FAST",
     "company": "Fastenal Co",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "DDOG": {
+    "symbol": "DDOG",
+    "company": "Datadog, Inc. Class A Common Stock",
     "error": "HTTP Error 403: Forbidden"
   },
   "PCAR": {
@@ -374,11 +374,6 @@
     "company": "Honeywell Aerospace Inc. Common Stock",
     "error": "No equity found for 'Honeywell Aerospace Inc. Common Stock'."
   },
-  "FANG": {
-    "symbol": "FANG",
-    "company": "Diamondback Energy, Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
   "XEL": {
     "symbol": "XEL",
     "company": "Xcel Energy, Inc.",
@@ -389,14 +384,14 @@
     "company": "Autodesk Inc",
     "error": "HTTP Error 403: Forbidden"
   },
+  "FANG": {
+    "symbol": "FANG",
+    "company": "Diamondback Energy, Inc.",
+    "error": "HTTP Error 403: Forbidden"
+  },
   "KDP": {
     "symbol": "KDP",
     "company": "Keurig Dr Pepper Inc.",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  "BKR": {
-    "symbol": "BKR",
-    "company": "Baker Hughes Company",
     "error": "HTTP Error 403: Forbidden"
   },
   "ROP": {
@@ -407,6 +402,11 @@
   "PYPL": {
     "symbol": "PYPL",
     "company": "PayPal Holdings, Inc. Common Stock",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "BKR": {
+    "symbol": "BKR",
+    "company": "Baker Hughes Company",
     "error": "HTTP Error 403: Forbidden"
   },
   "TRI": {
