@@ -3,7 +3,7 @@
 Publish a valuations JSON as a dated snapshot for the GitHub Pages site.
 
 GitHub Pages serves only docs/, so the valuation pages read their data from
-docs/data/, one folder per valuation source (alphaspread, fairvalue):
+docs/data/, one folder per valuation source (fairvalue, investingpro):
 
     docs/data/{source}/{slug}/YYYY-MM-DD.js   one snapshot per index per day
     docs/data/{source}/manifest.js            {"nasdaq": [dates newest first], "sp500": [...], "stoxx600": [...]}
@@ -11,8 +11,8 @@ docs/data/, one folder per valuation source (alphaspread, fairvalue):
     docs/data/sp500_sectors.js                GICS sector of each S&P 500 stock (sector pages)
     docs/data/stoxx600_sectors.js             same for the STOXX Europe 600
 
-Each source has its own manifest, so the AlphaSpread and Fair Value jobs never
-write the same file and can publish independently.
+Each source has its own manifest, so the Fair Value job and the InvestingPro
+import never write the same file and can publish independently.
 
 Each file is the JSON payload behind a one-line registration,
     window.nexusData = window.nexusData || {}; window.nexusData["<key>"] = {...};
@@ -20,13 +20,11 @@ so the pages can load it with a <script> tag. Unlike fetch(), that also works
 when the HTML is opened straight from disk (file://).
 
 The pages open the newest date in the manifest by default and offer a date
-picker over the rest. A run where most lookups failed (e.g. AlphaSpread
+picker over the rest. A run where most lookups failed (e.g. a source
 answering 403) is not published, so "latest" always points at real data.
 
 Usage:
     # Snapshot today's run and rebuild that source's manifest
-    python scripts/publish_site_data.py --source alphaspread --index nasdaq --date 2026-10-08 \
-        --src generated/alphaspread/nasdaq100_valuations.json
     python scripts/publish_site_data.py --source fairvalue --index sp500 --date 2026-10-10 \
         --src generated/fairvalue/sp500_valuations.json
 
@@ -50,7 +48,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "docs", "data")
 SLUGS = ("nasdaq", "sp500", "stoxx600")
-SOURCES = ("alphaspread", "fairvalue")
+SOURCES = ("fairvalue", "investingpro")
 DATE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})\.js$")
 MIN_VALID_SHARE = 0.5   # publish only if at least this share of stocks was valued
 
@@ -106,7 +104,7 @@ def build_manifest(source):
 
 def main():
     ap = argparse.ArgumentParser(description="Publish a dated valuations snapshot to docs/data/.")
-    ap.add_argument("--source", choices=SOURCES, default="alphaspread", help="Valuation source.")
+    ap.add_argument("--source", choices=SOURCES, default="fairvalue", help="Valuation source.")
     ap.add_argument("--index", choices=SLUGS, help="Site slug of the index.")
     ap.add_argument("--date", help="Snapshot date, YYYY-MM-DD.")
     ap.add_argument("--src", help="Valuations JSON to snapshot.")

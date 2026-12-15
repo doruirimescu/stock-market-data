@@ -54,6 +54,11 @@ flag "--date <date>" help="Run date, YYYY-MM-DD (default: today)"
 dir = "fairvalue"
 run = 'mise run install && mise exec -- python -m fvmodel index --index "$usage_index" ${usage_date:+--date "$usage_date"}'
 
+[tasks.investingpro]
+description = "Import the newest InvestingPro screener exports (generated/investing-pro/) as a dated site snapshot"
+depends = ["install"]
+run = "python scripts/investingpro_import.py"
+
 [tasks.publish]
 description = "Publish a run as a dated snapshot for the site"
 usage = '''

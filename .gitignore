@@ -7,3 +7,7 @@ __pycache__/
 .claude/
 .agent-tools/
 generated/allweather/cache/
+
+# InvestingPro raw screener exports and their imported JSON stay local; only the
+# snapshots the importer publishes to docs/data/investingpro/ are committed.
+generated/investing-pro/

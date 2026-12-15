@@ -59,12 +59,12 @@
       <a class="card" href="nasdaq_today.html">
         <em class="tag" data-latest="nasdaq" hidden></em>
         <strong>NASDAQ-100 Valuation</strong>
-        <span>Daily snapshot of NASDAQ-100 valuations, solvency and extremes, with history. Fair Value, with the AlphaSpread archive.</span>
+        <span>Daily snapshot of NASDAQ-100 valuations, solvency and extremes, with history. Fair Value, InvestingPro, or both combined.</span>
       </a>
       <a class="card" href="sp500_today.html">
         <em class="tag" data-latest="sp500" hidden></em>
         <strong>S&amp;P 500 Valuation</strong>
-        <span>Daily snapshot of S&amp;P 500 valuations, solvency and extremes, with history. Fair Value, with the AlphaSpread archive.</span>
+        <span>Daily snapshot of S&amp;P 500 valuations, solvency and extremes, with history. Fair Value, InvestingPro, or both combined.</span>
       </a>
       <a class="card" href="sp500_valuation.html">
         <em class="tag" data-latest="sp500" hidden></em>
@@ -205,7 +205,7 @@
           tag.hidden = false;
         });
       };
-      for (const src of ["alphaspread", "fairvalue"]) {
+      for (const src of ["fairvalue", "investingpro"]) {
         const el = document.createElement("script");
         el.src = `data/${src}/manifest.js?v=` + Date.now();
         el.onload = el.onerror = onManifest;

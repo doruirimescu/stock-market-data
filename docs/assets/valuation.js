@@ -8,17 +8,17 @@
  *                                       section shows one GICS sector's stocks
  *                                       (?sector=<slug>, from docs/data/sp500_sectors.js)
  *   data-sectors-key                    the sector map's data key (default "sp500_sectors")
- *   data-sources = "alphaspread"        the sources this index has (default: all three);
+ *   data-sources = "fairvalue"          the sources this index has (default: all of them);
  *                                       with one, the source switch is hidden
  *
  * Records may carry their own index weight (`weight`, used for the cap-weighted
  * average) and price `currency` (shown before prices), as the STOXX 600 ones do.
  *
  * Valuation source (switch on the page, ?source=, remembered per browser):
- *   alphaspread   AlphaSpread intrinsic value and solvency score
  *   fairvalue     Fair Value and solvency score from our own Fair Value clone
- *   combined      per stock, the average of both sources' valuation gap and
- *                 solvency where both exist, otherwise whichever source has it
+ *   investingpro  InvestingPro Fair Value and Financial Health (imported exports)
+ *   combined      per stock, the average valuation gap and solvency over the
+ *                 sources that value it (Fair Value and InvestingPro)
  *
  * The newest date in docs/data/{source}/manifest.js is shown by default;
  * ?date=YYYY-MM-DD (kept in sync with the date picker) selects another snapshot.
@@ -51,16 +51,17 @@
 
   const SOURCES = {
     fairvalue: { label: "Fair Value", value: "Fair Value", note: 'Valuations from our <a href="fairvalue/index.html">Fair Value model</a> (SEC filings + market prices), refreshed daily' },
-    // Archive: AlphaSpread blocked the scraper from 2026-11-25; the last snapshot is 2026-11-24.
-    alphaspread: { label: "AlphaSpread", value: "AlphaSpread intrinsic value", note: 'Archived valuations from <a href="https://www.alphaspread.com" target="_blank" rel="noopener">AlphaSpread</a> (no snapshots after 24 Nov 2026)' },
-    combined: { label: "Combined", value: "combined AlphaSpread + Fair Value value", note: 'Average of <a href="https://www.alphaspread.com" target="_blank" rel="noopener">AlphaSpread</a> (archive, to 24 Nov 2026) and our <a href="fairvalue/index.html">Fair Value model</a>' },
+    // Imported by hand from InvestingPro screener exports (scripts/investingpro_import.py).
+    investingpro: { label: "InvestingPro", value: "InvestingPro Fair Value", note: 'Valuations from <a href="https://www.investing.com/pro/" target="_blank" rel="noopener">InvestingPro</a> Fair Value; solvency from its Financial Health score. Updated when a new screener export is imported' },
+    combined: { label: "Combined", value: "combined value", note: 'Average of our <a href="fairvalue/index.html">Fair Value model</a> and <a href="https://www.investing.com/pro/" target="_blank" rel="noopener">InvestingPro</a> Fair Value' },
   };
   const ALLOWED = (body.dataset.sources || Object.keys(SOURCES).join(",")).split(",").filter((k) => SOURCES[k]);
   for (const k of Object.keys(SOURCES)) if (!ALLOWED.includes(k)) delete SOURCES[k];
   const SECTORS_KEY = body.dataset.sectorsKey || "sp500_sectors";
   const COMBINE_MAX_LAG_DAYS = 7;
-  let source = "alphaspread";
-  let manifests = { alphaspread: {}, fairvalue: {} };
+  const COMBINE_SOURCES = ["fairvalue", "investingpro"];
+  let source = "fairvalue";
+  let manifests = { fairvalue: {}, investingpro: {} };
   let combineInfo = null;
 
   let manifestDates = [];
@@ -116,7 +117,7 @@
   // ---------- sources ----------
   function datesFor(src) {
     if (src !== "combined") return manifests[src][INDEX] || [];
-    const all = new Set([...(manifests.alphaspread[INDEX] || []), ...(manifests.fairvalue[INDEX] || [])]);
+    const all = new Set(COMBINE_SOURCES.flatMap((s) => (manifests[s] || {})[INDEX] || []));
     return [...all].sort().reverse();
   }
 
@@ -131,44 +132,45 @@
       combineInfo = null;
       return clean(await loadData(`${source}/${INDEX}/${date}`));
     }
-    const dA = snapshotOnOrBefore("alphaspread", date), dG = snapshotOnOrBefore("fairvalue", date);
-    const [a, g] = await Promise.all([
-      dA ? loadData(`alphaspread/${INDEX}/${dA}`).then(clean) : [],
-      dG ? loadData(`fairvalue/${INDEX}/${dG}`).then(clean) : [],
-    ]);
+    // Each source contributes its newest snapshot within the lag.
+    const dates = {};
+    for (const src of COMBINE_SOURCES) dates[src] = snapshotOnOrBefore(src, date);
+    const used = COMBINE_SOURCES.filter((src) => dates[src]);
+    const loaded = await Promise.all(used.map((src) => loadData(`${src}/${INDEX}/${dates[src]}`).then(clean)));
     const bySym = new Map();
-    for (const r of a) bySym.set(r.symbol, { a: r });
-    for (const r of g) bySym.set(r.symbol, { ...(bySym.get(r.symbol) || {}), g: r });
+    used.forEach((src, i) => {
+      for (const r of loaded[i]) bySym.set(r.symbol, { ...(bySym.get(r.symbol) || {}), [src]: r });
+    });
     const mean = (xs) => { const v = xs.filter((x) => typeof x === "number" && isFinite(x)); return v.length ? v.reduce((p, q) => p + q, 0) / v.length : null; };
-    let both = 0;
+    let all = 0;
     const out = [];
-    for (const [sym, { a: ra, g: rg }] of bySym) {
-      if (ra && rg) both++;
-      const score = mean([ra?.valuation_score, rg?.valuation_score]);
-      out.push({
+    for (const [sym, by] of bySym) {
+      const rs = used.map((src) => by[src]).filter(Boolean);
+      if (rs.length === used.length) all++;
+      const fv = by.fairvalue, first = (k) => rs.map((r) => r[k]).find((v) => v != null);
+      const score = mean(rs.map((r) => r.valuation_score));
+      // Average the values only when every source quotes the same currency
+      const oneCurrency = new Set(rs.map((r) => r.currency || "")).size === 1;
+      const rec = {
         symbol: sym,
-        company: ra?.company || rg?.company,
-        url: ra?.url || rg?.url,
-        fv_url: rg?.url || null,
+        company: first("company"),
+        url: fv?.url || first("url"),
         valuation_score: score,
         valuation_type: score >= 0 ? "Undervalued" : "Overvalued",
-        // Average the two values only when both are quoted in the same currency
-        // (AlphaSpread values a few European stocks through their US listing).
-        intrinsic_value: ra && rg && (ra.currency || "") !== (rg.currency || "") ? rg.intrinsic_value
-          : mean([ra?.intrinsic_value, rg?.intrinsic_value]),
-        current_price_approx: rg?.current_price_approx ?? ra?.current_price_approx,
-        currency: rg?.currency ?? ra?.currency,
-        weight: ra?.weight ?? rg?.weight,
-        sector: ra?.sector ?? rg?.sector,
-        country: ra?.country ?? rg?.country,
-        solvency_score: (() => { const v = mean([ra?.solvency_score, rg?.solvency_score]); return v === null ? null : Math.round(v); })(),
-        market_cap: rg?.market_cap,
-        quality_score: rg?.quality_score ?? null,
-        as_score: ra?.valuation_score ?? null,
-        fair_val: rg?.valuation_score ?? null,
-      });
+        intrinsic_value: oneCurrency ? mean(rs.map((r) => r.intrinsic_value)) : (fv || rs[0]).intrinsic_value,
+        current_price_approx: fv?.current_price_approx ?? first("current_price_approx"),
+        currency: fv?.currency ?? first("currency"),
+        weight: first("weight"),
+        sector: first("sector"),
+        country: first("country"),
+        solvency_score: (() => { const v = mean(rs.map((r) => r.solvency_score)); return v === null ? null : Math.round(v); })(),
+        market_cap: first("market_cap"),
+        quality_score: fv?.quality_score ?? null,
+      };
+      for (const src of used) rec[`score_${src}`] = by[src]?.valuation_score ?? null;
+      out.push(rec);
     }
-    combineInfo = { dA, dG, both, total: out.length };
+    combineInfo = { dates, used, all, total: out.length };
     return out;
   }
 
@@ -186,7 +188,8 @@
       ["source-switch", "source-dock"].forEach((id) => $(id) && $(id).remove());
       return;
     }
-    const buttons = Object.entries(SOURCES)
+    const hasData = (k) => k === "combined" || Object.values(manifests[k] || {}).some((d) => d.length);
+    const buttons = Object.entries(SOURCES).filter(([k]) => hasData(k))
       .map(([k, v]) => `<button class="btn" data-source="${k}" aria-pressed="false">${v.label}</button>`).join("");
     ["source-switch", "source-dock"].forEach((id) => {
       const el = $(id);
@@ -335,9 +338,10 @@
     const latest = date === manifestDates[0];
     let combined = "";
     if (combineInfo) {
-      const part = (label, d) => (d ? `${label} ${esc(shortDate(d))}` : `no ${label} snapshot`);
-      combined = `<span class="muted small">${part("AlphaSpread", combineInfo.dA)} + ${part("Fair Value", combineInfo.dG)} · ` +
-        `${combineInfo.both} of ${combineInfo.total} stocks valued by both</span>`;
+      const { used, dates } = combineInfo;
+      const parts = used.map((src) => `${SOURCES[src]?.label || src} ${esc(shortDate(dates[src]))}`).join(" + ") || "no snapshots";
+      combined = `<span class="muted small">${parts}` +
+        (used.length > 1 ? ` · ${combineInfo.all} of ${combineInfo.total} stocks valued by ${used.length === 2 ? "both" : "all"}` : "") + "</span>";
     }
     $("as-of").innerHTML =
       `<span>Showing <span class="hl-accent">${esc(SOURCES[source].label)}</span> data for <mark>${esc(longDate(date))}</mark></span>` +
@@ -423,9 +427,9 @@
   }
 
   // ---------- chart ----------
-  // The Fair Value score only exists in Fair Value data (and Combined, which takes it
-  // from there), so that sort is grayed out in AlphaSpread mode.
-  const hasQuality = () => source !== "alphaspread";
+  // The Quality Score only exists in Fair Value data (and Combined, which takes it
+  // from there), so that sort is grayed out in InvestingPro mode.
+  const hasQuality = () => source !== "investingpro";
 
   function syncChartSort() {
     if (chartSort === "quality" && !hasQuality()) chartSort = "solvency";
@@ -508,15 +512,12 @@
   ];
   function columns() {
     if (source === "fairvalue") return [...BASE_COLUMNS, { key: "quality_score", label: "Quality Score", num: true }];
-    if (source === "combined") return [...BASE_COLUMNS, { key: "as_score", label: "AlphaSpread", num: true, verdict: true }, { key: "fair_val", label: "Fair Value", num: true, verdict: true }];
+    if (source === "combined") return [...BASE_COLUMNS, ...(combineInfo?.used || []).map((src) => ({ key: `score_${src}`, label: SOURCES[src]?.label || src, num: true, verdict: true }))];
     return BASE_COLUMNS;
   }
   function extraCells(r) {
     if (source === "fairvalue") return `<td class="num">${r.quality_score ?? "—"}</td>`;
-    if (source === "combined") {
-      const gf = r.fv_url ? `<a href="${esc(r.fv_url)}">${verdictHTML(r.fair_val, 0)}</a>` : verdictHTML(r.fair_val, 0);
-      return `<td class="num">${verdictHTML(r.as_score, 0)}</td><td class="num">${gf}</td>`;
-    }
+    if (source === "combined") return (combineInfo?.used || []).map((src) => `<td class="num">${verdictHTML(r[`score_${src}`], 0)}</td>`).join("");
     return "";
   }
 
@@ -660,17 +661,17 @@
 
   async function init() {
     try {
-      const [ma, mg, w, sm] = await Promise.all([
-        loadData("alphaspread/manifest", true).then((m) => m).catch(() => ({})),
+      const [mg, mi, w, sm] = await Promise.all([
         loadData("fairvalue/manifest", true).then((m) => m).catch(() => ({})),
+        loadData("investingpro/manifest", true).then((m) => m).catch(() => ({})),
         loadData("sp500_weights").catch(() => null),
         SECTOR_MODE ? loadData(SECTORS_KEY) : null,
       ]);
-      manifests = { alphaspread: ma || {}, fairvalue: mg || {} };
+      manifests = { fairvalue: mg || {}, investingpro: mi || {} };
       weights = w;
       sectorMap = sm;
       source = sourceFromURL();
-      if (source !== "combined" && !datesFor(source).length) source = datesFor("alphaspread").length ? "alphaspread" : "fairvalue";
+      if (source !== "combined" && !datesFor(source).length) source = datesFor("fairvalue").length ? "fairvalue" : "investingpro";
       manifestDates = datesFor(source);
     } catch (e) {
       showError(`Could not load the list of available dates. ${e.message}`);

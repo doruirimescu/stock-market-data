@@ -18,7 +18,7 @@ and loan tools.
 | `tests/`     | Unit tests for the backend. |
 | `docs/`      | The published site — dashboards, calculators and articles. Served by GitHub Pages. |
 | `docs/basket/` | Basket Rotation: results of the ratio-basket mean-reversion strategy (pages + run data). |
-| `generated/` | Raw output of the daily and monthly analysis runs: `alphaspread/` (archive to 2026-11-24: dated charts plus valuation JSON), `fairvalue/` (dated valuation JSON per index), `macro/`, and the shared `sp500_weights.json`. |
+| `generated/` | Raw output of the daily and monthly analysis runs: `alphaspread/` (history to 2026-11-24, no longer on the site), `fairvalue/` (dated valuation JSON per index), `macro/`, and the shared `sp500_weights.json`. |
 | `papers/`    | Trading notes and papers, in Markdown and PDF. |
 
 ## Running locally
@@ -52,6 +52,11 @@ Interactive API docs are at <http://localhost:8000/docs>.
 # docs/fairvalue/stocks/<TICKER>.html summary pages (needs SEC_USER_AGENT;
 # uses the environment and tasks in fairvalue/mise.toml)
 mise run fairvalue sp500            # or nasdaq100
+
+# InvestingPro: import the newest screener exports saved in generated/investing-pro/
+# (gitignored) -> docs/data/investingpro/ snapshot, shown as its own source and in
+# Combined. Needs columns Ticker, Fair Value, Overall Health Score, Price, Current.
+mise run investingpro
 
 # Publish a run as today's dated snapshot for the site
 mise run publish fairvalue sp500    # index: nasdaq100|sp500|stoxx600
@@ -90,18 +95,19 @@ disables Jekyll so the HTML is published verbatim.
 The valuation pages (`nasdaq_today.html`, `sp500_today.html`,
 `sp500_valuation.html`) render client-side from dated snapshots in
 `docs/data/{source}/{nasdaq,sp500}/YYYY-MM-DD.js`, listed in
-`docs/data/{source}/manifest.js`, where source is `alphaspread` or `fairvalue`
+`docs/data/{source}/manifest.js`, where source is `fairvalue` or `investingpro`
 (each is the day's JSON wrapped in one line of JavaScript so it can be loaded
 with a `<script>` tag).
 They open the newest date and offer a date picker (`?date=YYYY-MM-DD` links to a
-specific day), plus a source switch (`?source=alphaspread|fairvalue|combined`).
+specific day), plus a source switch (`?source=fairvalue|investingpro|combined`).
 Combined averages each stock's valuation gap and solvency over the sources that
 value it, pairing each source's newest snapshot on or before the chosen date.
 Both sources use the same record shape: a signed valuation gap, positive when
-undervalued, and a 0–100 solvency score. Fair Value is the default source.
-AlphaSpread is an archive: it refused the scraper from 2026-11-25, so its last
-snapshot is 2026-11-24 and the scraper was removed. Its gap was measured against
-the larger of value and price ((value − price) / max(value, price)).
+undervalued, and a 0–100 solvency score. Fair Value is the default source;
+InvestingPro (imported from screener exports, `mise run investingpro`) is the
+second, and Combined averages the two. (AlphaSpread was a source until it started
+refusing the scraper on 2026-11-25; it has been removed from the site, and its raw
+history stays in `generated/alphaspread/`.)
 
 The STOXX Europe 600 has the same pages (`stoxx600_today.html`,
 `stoxx600_sectors.html`), with both sources: Fair Value comes from Yahoo Finance

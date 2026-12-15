@@ -1,7 +1,10 @@
 # Runtime dependencies for the data-generation scripts (scripts/).
 #
-# Everything the scripts use is Python 3 standard library
-# (urllib, gzip, json, re, argparse, datetime, html), so nothing is listed here.
-# The calculators' backend lists its own in server/requirements.txt.
+# Everything else the scripts use is Python 3 standard library
+# (urllib, gzip, json, re, argparse, datetime, html). The calculators' backend
+# lists its own in server/requirements.txt.
 #
 # Installed by mise into .venv/ (`mise run install`; tasks that need it run it).
+
+# Reading InvestingPro Excel exports (investingpro_import.py).
+openpyxl>=3.1
