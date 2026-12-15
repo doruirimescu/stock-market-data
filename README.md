@@ -204,8 +204,8 @@ against plain DCA, on final wealth and on drawdown.
 | `dca/rules/<rule>.html` | One rule in depth: what it does and why, what it held, growth and drawdown vs plain DCA, edge by start month, crashes and decades |
 
 The pages are static (data embedded) and produced in
-`python-trading/Trading/perfectshape` (`mise run dca-report`, then
-`research/dca/kelly4_cv.py`, `dip_ablation.py` and `combined_page.py` for the combined pages);
+`python-trading/Trading/dca` (`mise run report`, then
+`research/kelly4_cv.py`, `dip_ablation.py` and `combined_page.py` for the combined pages);
 the run folder is copied here with the top bar pointed at the site.
 
 ## Updating
