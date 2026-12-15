@@ -59,12 +59,12 @@
       <a class="card" href="nasdaq_today.html">
         <em class="tag" data-latest="nasdaq" hidden></em>
         <strong>NASDAQ-100 Valuation</strong>
-        <span>Daily snapshot of NASDAQ-100 valuations, solvency and extremes, with history. AlphaSpread, Fair Value, or both combined.</span>
+        <span>Daily snapshot of NASDAQ-100 valuations, solvency and extremes, with history. Fair Value, with the AlphaSpread archive.</span>
       </a>
       <a class="card" href="sp500_today.html">
         <em class="tag" data-latest="sp500" hidden></em>
         <strong>S&amp;P 500 Valuation</strong>
-        <span>Daily snapshot of S&amp;P 500 valuations, solvency and extremes, with history. AlphaSpread, Fair Value, or both combined.</span>
+        <span>Daily snapshot of S&amp;P 500 valuations, solvency and extremes, with history. Fair Value, with the AlphaSpread archive.</span>
       </a>
       <a class="card" href="sp500_valuation.html">
         <em class="tag" data-latest="sp500" hidden></em>
@@ -192,13 +192,13 @@
     // Tag the valuation cards with the date of their newest snapshot. Loaded as a
     // script (not fetch) so it also works when the page is opened from disk.
     (function () {
-      // data-latest="<index>" uses the AlphaSpread manifest; "<source>:<index>" picks a source.
+      // data-latest="<index>" uses the Fair Value manifest; "<source>:<index>" picks a source.
       let pending = 2;
       const onManifest = () => {
         if (--pending) return;
         const data = window.nexusData || {};
         document.querySelectorAll("[data-latest]").forEach((tag) => {
-          const [src, idx] = tag.dataset.latest.includes(":") ? tag.dataset.latest.split(":") : ["alphaspread", tag.dataset.latest];
+          const [src, idx] = tag.dataset.latest.includes(":") ? tag.dataset.latest.split(":") : ["fairvalue", tag.dataset.latest];
           const d = ((data[src + "/manifest"] || {})[idx] || [])[0];
           if (!d) return;
           tag.textContent = new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });

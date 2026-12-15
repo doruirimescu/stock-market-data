@@ -1,5 +1,5 @@
 """
-Shared helpers used by the Substack and AlphaSpread scripts.
+Shared helpers used by the data scripts.
 
 Currently: polite HTTP GET helpers (gzip-aware, with 429/backoff retry) and a
 lightweight status probe. Kept dependency-free (stdlib only).

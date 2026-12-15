@@ -6,8 +6,7 @@ name: Daily Fair Value
 # generated/fairvalue/, publishes snapshots to docs/data/fairvalue/ and the
 # per-stock summary pages to docs/fairvalue/.
 #
-# Separate from daily-analysis.yml (AlphaSpread) so either can be re-run on its
-# own. They write disjoint files, so each rebases onto the other before pushing.
+# Commits rebase before pushing, since sectors.yml pushes to the same branch.
 #
 # Tools and dependencies come from mise (mise.toml, fairvalue/mise.toml): the
 # steps run the same `mise run` tasks as a local checkout.

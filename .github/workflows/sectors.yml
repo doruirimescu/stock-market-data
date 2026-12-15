@@ -1,0 +1,62 @@
+name: Sector maps
+
+# Refreshes the sector maps behind the sector pages: S&P 500 GICS sectors and
+# STOXX Europe 600 sectors (iShares holdings). Non-fatal per map: on failure the
+# last published map stays in place.
+#
+# These steps used to run inside the AlphaSpread workflow (daily-analysis.yml),
+# removed after AlphaSpread started refusing the scraper on 2026-11-25. The
+# published AlphaSpread snapshots up to 2026-11-24 stay on the site as an archive.
+
+on:
+  schedule:
+    - cron: "30 6 * * *"     # 06:30 UTC daily (times are always UTC on GitHub)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+env:
+  MISE_YES: "1"
+  MISE_TRUSTED_CONFIG_PATHS: ${{ github.workspace }}
+
+concurrency:
+  group: sector-maps
+  cancel-in-progress: false
+
+jobs:
+  sectors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up mise (Python, uv)
+        uses: jdx/mise-action@v2
+
+      - name: Install dependencies
+        run: mise run install
+
+      - name: Refresh the S&P 500 sector map
+        run: mise run sectors || echo "::warning::Sector refresh failed; keeping the previous map."
+
+      - name: Refresh the STOXX 600 sector map
+        run: mise run stoxx600-sectors || echo "::warning::STOXX 600 sector refresh failed; keeping the previous map."
+
+      - name: Commit and push generated files
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          DATE=$(date -u +%F)
+          git add generated/sp500_sectors.json docs/data/sp500_sectors.js generated/stoxx600_sectors.json docs/data/stoxx600_sectors.js
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Sector maps: ${DATE} [skip ci]"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase && git push && exit 0
+            sleep $((attempt * 15))
+          done
+          exit 1

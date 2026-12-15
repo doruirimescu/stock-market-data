@@ -11,7 +11,7 @@ free-float market cap (the index weighting), so it serves as the cap weight.
     python scripts/stoxx600.py --json out.json
     python scripts/stoxx600.py --sectors generated/stoxx600_sectors.json   # for the sector page
 
-Used by alphaspread_index.py --stoxx600. Stdlib only.
+Used by the Fair Value STOXX 600 run and the sector map. Stdlib only.
 """
 
 import argparse

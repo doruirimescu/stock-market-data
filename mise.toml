@@ -45,30 +45,6 @@ description = "Run the backend unit tests"
 depends = ["install"]
 run = "python -m unittest discover -s tests -t ."
 
-[tasks.alphaspread]
-description = "AlphaSpread valuation run for an index: JSON + dated HTML + PNG"
-depends = ["install"]
-usage = '''
-arg "<index>" help="Index to value" { choices "nasdaq100" "sp500" "stoxx600" }
-flag "--date <date>" help="Run date, YYYY-MM-DD (default: today)"
-flag "--overwrite" help="Replace today's files if they exist"
-'''
-run = '''
-day=${usage_date:-$(date +%F)}
-case "$usage_index" in
-  nasdaq100) flag=--nasdaq100; dir=nasdaq ;;
-  sp500)     flag=--sp500;     dir=sp500 ;;
-  stoxx600)  flag=--stoxx600;  dir=stoxx600 ;;
-esac
-# ALPHASPREAD_DELAY: seconds between stocks (AlphaSpread blocks for an hour past
-# roughly 400 requests in 45 minutes; the STOXX 600 job slows down to stay under it).
-python scripts/alphaspread_index.py "$flag" --date "$day" ${usage_overwrite:+--overwrite} \
-  ${ALPHASPREAD_DELAY:+--delay "$ALPHASPREAD_DELAY"} \
-  --out  "generated/alphaspread/${usage_index}_valuations.json" \
-  --html "generated/alphaspread/$dir/${dir}_analysis_$day.html" \
-  --png  "generated/alphaspread/$dir/${dir}_analysis_$day.png"
-'''
-
 [tasks.fairvalue]
 description = "Fair Value run for an index (US: SEC filings, needs SEC_USER_AGENT; stoxx600: Yahoo statements): JSON + per-stock pages"
 usage = '''
@@ -81,7 +57,7 @@ run = 'mise run install && mise exec -- python -m fvmodel index --index "$usage_
 [tasks.publish]
 description = "Publish a run as a dated snapshot for the site"
 usage = '''
-arg "<source>" help="Valuation source" { choices "alphaspread" "fairvalue" }
+arg "<source>" help="Valuation source" { choices "fairvalue" }
 arg "<index>" help="Index" { choices "nasdaq100" "sp500" "stoxx600" }
 flag "--date <date>" help="Snapshot date, YYYY-MM-DD (default: today)"
 '''

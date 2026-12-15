@@ -1,14 +1,7 @@
-# Runtime dependencies for the AlphaSpread data-generation scripts (scripts/).
+# Runtime dependencies for the data-generation scripts (scripts/).
 #
-# Everything else the scripts use is Python 3 standard library
-# (urllib, gzip, json, re, argparse, datetime, html).
+# Everything the scripts use is Python 3 standard library
+# (urllib, gzip, json, re, argparse, datetime, html), so nothing is listed here.
+# The calculators' backend lists its own in server/requirements.txt.
 #
 # Installed by mise into .venv/ (`mise run install`; tasks that need it run it).
-
-# Interactive HTML charts (visualize.py).
-plotly>=6.0
-
-# Static PNG export of the same charts (visualize.plot_png).
-# NOTE: kaleido 0.2.x hangs with plotly 6.x on Windows — 1.0+ is required.
-# kaleido 1.x renders via a headless Chrome/Chromium it locates on the system.
-kaleido>=1.0.0

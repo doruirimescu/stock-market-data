@@ -250,11 +250,11 @@
     const polarity = (vals) => vals.map((v) => (v >= 0 ? Nexus.colors.positive : Nexus.colors.negative));
 
     const LABEL = { alphaspread: "AlphaSpread", fairvalue: "Fair Value" };
-    // Model: ?source=, else the one remembered by the valuation pages, else AlphaSpread.
+    // Model: ?source=, else the one remembered by the valuation pages, else Fair Value.
     function pickSource(manifests) {
       let s = new URLSearchParams(location.search).get("source");
       if (!LABEL[s]) { try { s = localStorage.getItem("nexus-valuation-source"); } catch (e) { s = null; } }
-      if (!LABEL[s] || !(manifests[s].stoxx600 || []).length) s = (manifests.alphaspread.stoxx600 || []).length ? "alphaspread" : "fairvalue";
+      if (!LABEL[s] || !(manifests[s].stoxx600 || []).length) s = (manifests.fairvalue.stoxx600 || []).length ? "fairvalue" : "alphaspread";
       return s;
     }
     // Newest snapshot of `m` on or before `date`, at most a week older.

@@ -1,69 +1,22 @@
-# scripts/ — AlphaSpread data generation
+# scripts/ — site and data helpers
 
-Vendored generator that scrapes [AlphaSpread](https://www.alphaspread.com)
-valuation + solvency for every constituent of an index and renders a dated
-chart. Output lands in [`../generated/alphaspread/`](../generated/alphaspread/) using this repo's
-convention: `nasdaq_analysis_YYYY-MM-DD.{html,png}` /
-`sp500_analysis_YYYY-MM-DD.{html,png}`.
-
-## Files
+Small, standard-library-only scripts that publish data for the site in
+[`../docs/`](../docs/). Run them through mise (`mise run` lists the tasks).
 
 | File | Role |
 | ---- | ---- |
-| `common.py` | Polite HTTP GET helpers (gzip-aware, 429 backoff). **Stdlib only.** |
-| `alphaspread.py` | Look up one company/ticker → intrinsic value, valuation verdict, solvency. Resolves ticker+exchange via Yahoo search, then scrapes the AlphaSpread page. |
-| `alphaspread_index.py` | Driver: fetch index constituents (slickcharts) → `alphaspread.lookup()` per ticker → JSON → HTML + PNG. Rate-limit-safe and **resumable**. |
-| `visualize.py` | Render a valuations JSON to a Plotly bar chart — `build_html()` (interactive) and `build_png()` (static). |
+| `publish_site_data.py` | Wrap a valuation JSON as a dated snapshot `docs/data/{source}/{index}/YYYY-MM-DD.js` and rebuild that source's `manifest.js` (`mise run publish fairvalue sp500`). Refuses runs where most records failed. Also publishes the sector maps and S&P 500 weights. |
+| `sp500_sectors.py` | S&P 500 GICS sector map (Wikipedia) → `generated/sp500_sectors.json` (`mise run sectors`). |
+| `stoxx600.py` | STOXX Europe 600 constituents, sectors, countries and weights from the iShares ETF holdings. Used by the Fair Value STOXX 600 run and `mise run stoxx600-sectors`. |
+| `fed_data.py` | Federal Reserve data (FRED) for the Learn › Money and the Fed lecture (`mise run fed`). |
+| `bond_signals.py` | Treasury Timing gauges (FRED + Yahoo) → `docs/data/bonds.js` (`mise run bonds`). |
+| `serve_site.py` | Local server behind `mise run site`. |
+| `common.py` | Polite HTTP GET helpers (gzip-aware, 429 backoff). |
 
-Data flow: `slickcharts → alphaspread.lookup() → {index}_valuations.json → visualize → HTML + PNG`.
+## AlphaSpread (removed)
 
-## Install
-
-```bash
-pip install -r ../requirements.txt   # plotly + kaleido>=1.0
-```
-
-Only `plotly` (HTML) and `kaleido>=1.0` (PNG) are third-party; everything else is
-the Python 3 standard library. `kaleido` renders PNGs through a headless Chrome it
-locates on the system. **kaleido 0.2.x hangs with plotly 6.x — use 1.0+.**
-
-## Usage
-
-Filenames are dated automatically: `{slug}_analysis_{date}.{html,png}`, where
-`slug` is `sp500` or `nasdaq` and `date` defaults to today (override `--date`).
-The JSON name stays undated so re-runs resume instead of restarting.
-
-```bash
-# Full run (fetch + JSON + dated HTML + PNG), writing into generated/
-python scripts/alphaspread_index.py --nasdaq100 \
-    --out  generated/alphaspread/nasdaq100_valuations.json \
-    --html generated/alphaspread/nasdaq/nasdaq_analysis_$(date +%F).html \
-    --png  generated/alphaspread/nasdaq/nasdaq_analysis_$(date +%F).png
-
-python scripts/alphaspread_index.py --sp500 \
-    --out  generated/alphaspread/sp500_valuations.json \
-    --html generated/alphaspread/sp500/sp500_analysis_$(date +%F).html \
-    --png  generated/alphaspread/sp500/sp500_analysis_$(date +%F).png
-
-# Re-render charts only, from an existing JSON (no network):
-python scripts/alphaspread_index.py --sp500 --visualize-only \
-    --out generated/alphaspread/sp500_valuations.json \
-    --html generated/alphaspread/sp500/sp500_analysis_$(date +%F).html \
-    --png  generated/alphaspread/sp500/sp500_analysis_$(date +%F).png
-
-# One company, ad hoc:
-python scripts/alphaspread.py "Apple"
-python scripts/alphaspread.py NVDA --json
-```
-
-Handy flags on `alphaspread_index.py`: `--limit N` (first N constituents),
-`--delay S` (politeness between stocks, default 1.5), `--date YYYY-MM-DD`,
-`--overwrite`, `--retry-errors`, `--no-png`.
-
-## Notes
-
-- **Resumable:** results are saved to the JSON after every stock; re-running
-  skips already-done tickers (use `--retry-errors` to re-attempt failures,
-  `--overwrite` to recompute all).
-- **Scraping:** valuations come from AlphaSpread's server-rendered HTML, so the
-  regexes in `alphaspread.py` are the fragile part if their markup changes.
+Until 2026-11-24 an AlphaSpread scraper here (`alphaspread.py`,
+`alphaspread_index.py`, `visualize.py`) valued every index constituent daily.
+From 2026-11-25 AlphaSpread answered every request with HTTP 403, so the scraper
+and its workflow were removed (see git history). The snapshots already published
+under `docs/data/alphaspread/` stay on the site as an archive.

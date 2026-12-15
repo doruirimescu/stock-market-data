@@ -50,9 +50,10 @@
   const $ = (id) => document.getElementById(id);
 
   const SOURCES = {
-    alphaspread: { label: "AlphaSpread", value: "AlphaSpread intrinsic value", note: 'Valuations from <a href="https://www.alphaspread.com" target="_blank" rel="noopener">AlphaSpread</a>' },
-    fairvalue: { label: "Fair Value", value: "Fair Value", note: 'Valuations from our <a href="fairvalue/index.html">Fair Value model</a> (SEC filings + market prices)' },
-    combined: { label: "Combined", value: "combined AlphaSpread + Fair Value value", note: 'Average of <a href="https://www.alphaspread.com" target="_blank" rel="noopener">AlphaSpread</a> and our <a href="fairvalue/index.html">Fair Value model</a>' },
+    fairvalue: { label: "Fair Value", value: "Fair Value", note: 'Valuations from our <a href="fairvalue/index.html">Fair Value model</a> (SEC filings + market prices), refreshed daily' },
+    // Archive: AlphaSpread blocked the scraper from 2026-11-25; the last snapshot is 2026-11-24.
+    alphaspread: { label: "AlphaSpread", value: "AlphaSpread intrinsic value", note: 'Archived valuations from <a href="https://www.alphaspread.com" target="_blank" rel="noopener">AlphaSpread</a> (no snapshots after 24 Nov 2026)' },
+    combined: { label: "Combined", value: "combined AlphaSpread + Fair Value value", note: 'Average of <a href="https://www.alphaspread.com" target="_blank" rel="noopener">AlphaSpread</a> (archive, to 24 Nov 2026) and our <a href="fairvalue/index.html">Fair Value model</a>' },
   };
   const ALLOWED = (body.dataset.sources || Object.keys(SOURCES).join(",")).split(",").filter((k) => SOURCES[k]);
   for (const k of Object.keys(SOURCES)) if (!ALLOWED.includes(k)) delete SOURCES[k];
@@ -207,7 +208,7 @@
     });
     syncChartSort();
     const note = $("source-note");
-    if (note) note.innerHTML = `${SOURCES[source].note}, refreshed daily. Not investment advice.`;
+    if (note) note.innerHTML = `${SOURCES[source].note}. Not investment advice.`;
   }
 
   function switchSource(src, push) {

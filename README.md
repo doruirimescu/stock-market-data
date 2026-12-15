@@ -2,9 +2,8 @@
 
 Data, reports and writing split out of
 [python-trading](https://github.com/doruirimescu/python-trading). Most of the
-producing code still lives there. Three self-contained parts live here: the
-**AlphaSpread valuation generator** ([`scripts/`](scripts/)), the
-**Fair Value valuation model** ([`fairvalue/`](fairvalue/)), and the
+producing code still lives there. Two self-contained parts live here: the
+**Fair Value valuation model** ([`fairvalue/`](fairvalue/)) and the
 **calculator backend** ([`server/`](server/)), which serves the stock calculators
 and loan tools.
 
@@ -12,14 +11,14 @@ and loan tools.
 
 | Path         | Contents |
 | ------------ | -------- |
-| `scripts/`   | The AlphaSpread data-generation scripts — scrape index valuations and render the dated `nasdaq/` and `sp500/` charts. See [`scripts/README.md`](scripts/README.md). Also `serve_site.py` (the local site server behind `mise run site`) and `publish_site_data.py`. |
+| `scripts/`   | Site and data helpers: `publish_site_data.py` (dated snapshots for the site), `serve_site.py` (the local server behind `mise run site`), the sector maps, Fed and bond data. See [`scripts/README.md`](scripts/README.md). |
 | `fairvalue/` | Fair Value valuation model (`fvmodel`): Fair Value, Quality Score, solvency and the full Fair Value summary metrics from SEC EDGAR filings and Yahoo prices. See [`fairvalue/README.md`](fairvalue/README.md). |
 | `allweather/` | All-Weather gauges: buy/sell gauges for 22 asset classes, a gauge-tilted all-weather allocation, and its tradelab backtest (strategy, configs, exporter). Feeds `docs/allweather.html`. |
 | `server/`    | FastAPI backend for the calculators (PVGO, IV15, dividend sustainability) and loan tools. Fetches live data from Yahoo Finance. |
 | `tests/`     | Unit tests for the backend. |
 | `docs/`      | The published site — dashboards, calculators and articles. Served by GitHub Pages. |
 | `docs/basket/` | Basket Rotation: results of the ratio-basket mean-reversion strategy (pages + run data). |
-| `generated/` | Raw output of the daily and monthly analysis runs: `alphaspread/` (dated `nasdaq/` and `sp500/` charts plus valuation JSON), `fairvalue/` (dated valuation JSON per index), `macro/`, and the shared `sp500_weights.json`. |
+| `generated/` | Raw output of the daily and monthly analysis runs: `alphaspread/` (archive to 2026-11-24: dated charts plus valuation JSON), `fairvalue/` (dated valuation JSON per index), `macro/`, and the shared `sp500_weights.json`. |
 | `papers/`    | Trading notes and papers, in Markdown and PDF. |
 
 ## Running locally
@@ -49,16 +48,13 @@ Interactive API docs are at <http://localhost:8000/docs>.
 ## Generating the data
 
 ```bash
-# AlphaSpread: daily valuation run for an index → JSON + dated HTML + PNG
-mise run alphaspread nasdaq100      # or sp500, stoxx600
-
 # Fair Value: value every constituent → generated/fairvalue/ JSON and
 # docs/fairvalue/stocks/<TICKER>.html summary pages (needs SEC_USER_AGENT;
 # uses the environment and tasks in fairvalue/mise.toml)
 mise run fairvalue sp500            # or nasdaq100
 
 # Publish a run as today's dated snapshot for the site
-mise run publish fairvalue sp500    # source: alphaspread|fairvalue, index: nasdaq100|sp500|stoxx600 (AlphaSpread only)
+mise run publish fairvalue sp500    # index: nasdaq100|sp500|stoxx600
 
 # S&P 500 GICS sectors (Wikipedia) → generated/sp500_sectors.json + docs/data/sp500_sectors.js
 mise run sectors
@@ -102,9 +98,10 @@ specific day), plus a source switch (`?source=alphaspread|fairvalue|combined`).
 Combined averages each stock's valuation gap and solvency over the sources that
 value it, pairing each source's newest snapshot on or before the chosen date.
 Both sources use the same record shape: a signed valuation gap, positive when
-undervalued, and a 0–100 solvency score. AlphaSpread measures the gap against the
-larger of value and price ((value − price) / max(value, price), see
-`alphaspread.gap_pct`).
+undervalued, and a 0–100 solvency score. Fair Value is the default source.
+AlphaSpread is an archive: it refused the scraper from 2026-11-25, so its last
+snapshot is 2026-11-24 and the scraper was removed. Its gap was measured against
+the larger of value and price ((value − price) / max(value, price)).
 
 The STOXX Europe 600 has the same pages (`stoxx600_today.html`,
 `stoxx600_sectors.html`), with both sources: Fair Value comes from Yahoo Finance
@@ -116,8 +113,7 @@ same day, by country and sector, a country × sector heatmap, size quintiles,
 valuation vs solvency, two screens and a stock-by-stock comparison of the two
 models. Its constituents, sectors, countries and
 index weights come from the holdings of the iShares STOXX Europe 600 UCITS ETF
-(`scripts/stoxx600.py`); AlphaSpread's URL for each listing is probed once and
-cached in `generated/alphaspread/stoxx600_symbols.json`. Prices are in each
+(`scripts/stoxx600.py`). Prices are in each
 stock's trading currency.
 
 `sp500_sectors.html` gives the same breakdown per GICS sector: a sector
@@ -208,11 +204,11 @@ the run folder is copied here with the top bar pointed at the site.
 
 ## Updating
 
-The AlphaSpread valuation generator now lives here in [`scripts/`](scripts/) and
-writes straight into `generated/alphaspread/` (see above); the Fair Value
-model writes into `generated/fairvalue/` and `docs/fairvalue/`. Both run daily,
-in parallel: AlphaSpread in `.github/workflows/daily-analysis.yml`, Fair Value
-in `.github/workflows/fairvalue.yml`. The Fair Value workflow needs the
+The Fair Value model writes into `generated/fairvalue/` and `docs/fairvalue/`,
+daily, in `.github/workflows/fairvalue.yml`; the sector maps refresh daily in
+`.github/workflows/sectors.yml`. (The AlphaSpread scraper and its
+`daily-analysis.yml` workflow were removed after AlphaSpread started refusing
+it on 2026-11-25.) The Fair Value workflow needs the
 `SEC_USER_AGENT` repository secret (`"Your Name you@example.com"`) and fails
 until it is set. The
 remaining analysis scripts (macro, SP500 weights, the `docs/` calculators) still

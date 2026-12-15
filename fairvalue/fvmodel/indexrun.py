@@ -1,6 +1,6 @@
 """Value every stock in an index and write AlphaSpread-compatible records.
 
-The records use the same fields as scripts/alphaspread_index.py, so the site's
+The records use the same fields as the (removed) AlphaSpread scraper did, so the site's
 valuation pages can show either source (or both) with one renderer:
 
     valuation_type   "Undervalued" | "Overvalued"
