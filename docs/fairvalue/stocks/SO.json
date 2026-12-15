@@ -1,1 +1,1 @@
-{"ticker": "SO", "name": "SOUTHERN CO", "price": "92.47", "as_of": "2026-03-31", "fair_value": "$94.38", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "80", "pe": "23.65", "roic": "4.12%", "f_score": "4", "z_score": "0.99", "p2fv": 0.9798}
+{"ticker": "SO", "name": "SOUTHERN CO", "price": "92.40", "as_of": "2026-03-31", "fair_value": "$94.38", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "79", "pe": "23.63", "roic": "4.12%", "f_score": "4", "z_score": "0.99", "p2fv": 0.979}

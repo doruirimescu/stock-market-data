@@ -1,1 +1,1 @@
-{"ticker": "HPQ", "name": "HP INC", "price": "28.39", "as_of": "2026-10-31", "fair_value": "$33.22", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "80", "pe": "10.84", "roic": "11.31%", "f_score": "6", "z_score": "\u2013", "p2fv": 0.8545}
+{"ticker": "HPQ", "name": "HP INC", "price": "27.52", "as_of": "2026-10-31", "fair_value": "$33.19", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "81", "pe": "10.50", "roic": "11.31%", "f_score": "6", "z_score": "\u2013", "p2fv": 0.8293}

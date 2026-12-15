@@ -1,1 +1,1 @@
-{"ticker": "GPN", "name": "GLOBAL PAYMENTS INC", "price": "86.78", "as_of": "2026-09-30", "fair_value": "$126.25", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "81", "pe": "At loss", "roic": "0.00%", "f_score": "3", "z_score": "0.64", "p2fv": 0.6874}
+{"ticker": "GPN", "name": "GLOBAL PAYMENTS INC", "price": "86.28", "as_of": "2026-09-30", "fair_value": "$125.96", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "82", "pe": "At loss", "roic": "0.00%", "f_score": "3", "z_score": "0.64", "p2fv": 0.685}

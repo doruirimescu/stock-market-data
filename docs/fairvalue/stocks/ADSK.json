@@ -1,1 +1,1 @@
-{"ticker": "ADSK", "name": "Autodesk, Inc.", "price": "229.44", "as_of": "2026-10-31", "fair_value": "$379.77", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "87", "pe": "26.07", "roic": "14.73%", "f_score": "6", "z_score": "\u2013", "p2fv": 0.6042}
+{"ticker": "ADSK", "name": "Autodesk, Inc.", "price": "225.81", "as_of": "2026-10-31", "fair_value": "$379.77", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "89", "pe": "25.66", "roic": "14.73%", "f_score": "6", "z_score": "\u2013", "p2fv": 0.5946}

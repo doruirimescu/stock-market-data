@@ -1,1 +1,1 @@
-{"ticker": "NVR", "name": "NVR INC", "price": "5318.78", "as_of": "2026-09-30", "fair_value": "$7,583.39", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "85", "pe": "14.70", "roic": "\u2013", "f_score": "4", "z_score": "9.93", "p2fv": 0.7014}
+{"ticker": "NVR", "name": "NVR INC", "price": "5201.74", "as_of": "2026-09-30", "fair_value": "$7,579.97", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "85", "pe": "14.38", "roic": "\u2013", "f_score": "4", "z_score": "9.84", "p2fv": 0.6862}
