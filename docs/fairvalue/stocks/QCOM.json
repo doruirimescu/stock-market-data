@@ -1,1 +1,1 @@
-{"ticker": "QCOM", "name": "QUALCOMM INC/DE", "price": "155.65", "as_of": "2026-09-27", "fair_value": "$175.97", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "82", "pe": "12.26", "roic": "19.84%", "f_score": "5", "z_score": "5.38", "p2fv": 0.8845}
+{"ticker": "QCOM", "name": "QUALCOMM INC/DE", "price": "148.35", "as_of": "2026-09-27", "fair_value": "$176.08", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "81", "pe": "11.68", "roic": "19.84%", "f_score": "5", "z_score": "5.22", "p2fv": 0.8425}

@@ -1,1 +1,1 @@
-{"ticker": "LRCX", "name": "LAM RESEARCH CORP", "price": "182.15", "as_of": "2026-09-27", "fair_value": "$195.09", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "96", "pe": "27.15", "roic": "64.75%", "f_score": "8", "z_score": "15.67", "p2fv": 0.9337}
+{"ticker": "LRCX", "name": "LAM RESEARCH CORP", "price": "174.49", "as_of": "2026-09-27", "fair_value": "$195.55", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "97", "pe": "26.00", "roic": "64.75%", "f_score": "8", "z_score": "15.21", "p2fv": 0.8923}
