@@ -1,1 +1,1 @@
-{"ticker": "PM", "name": "Philip Morris International Inc.", "price": "181.98", "as_of": "2026-09-30", "fair_value": "$174.19", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "78", "pe": "26.57", "roic": "21.04%", "f_score": "7", "z_score": "4.55", "p2fv": 1.0447}
+{"ticker": "PM", "name": "Philip Morris International Inc.", "price": "179.09", "as_of": "2026-09-30", "fair_value": "$174.31", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "79", "pe": "26.14", "roic": "21.04%", "f_score": "7", "z_score": "4.51", "p2fv": 1.0274}

@@ -1,1 +1,1 @@
-{"ticker": "BA", "name": "BOEING CO", "price": "151.17", "as_of": "2026-09-30", "fair_value": "$214.45", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "69", "pe": "15.60", "roic": "9.10%", "f_score": "6", "z_score": "1.44", "p2fv": 0.7049}
+{"ticker": "BA", "name": "BOEING CO", "price": "148.62", "as_of": "2026-09-30", "fair_value": "$214.17", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "68", "pe": "15.34", "roic": "9.10%", "f_score": "6", "z_score": "1.43", "p2fv": 0.694}

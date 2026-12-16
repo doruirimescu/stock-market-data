@@ -1,1 +1,1 @@
-{"ticker": "COR", "name": "Cencora, Inc.", "price": "357.74", "as_of": "2026-09-30", "fair_value": "$312.18", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "84", "pe": "19.93", "roic": "13.43%", "f_score": "7", "z_score": "4.66", "p2fv": 1.146}
+{"ticker": "COR", "name": "Cencora, Inc.", "price": "351.43", "as_of": "2026-09-30", "fair_value": "$312.30", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "85", "pe": "19.58", "roic": "13.43%", "f_score": "7", "z_score": "4.65", "p2fv": 1.1253}

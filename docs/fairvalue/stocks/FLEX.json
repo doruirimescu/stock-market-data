@@ -1,1 +1,1 @@
-{"ticker": "FLEX", "name": "FLEX LTD.", "price": "71.54", "as_of": "2026-09-25", "fair_value": "$59.31", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "81", "pe": "25.83", "roic": "\u2013", "f_score": "6", "z_score": "2.42", "p2fv": 1.2061}
+{"ticker": "FLEX", "name": "FLEX LTD.", "price": "79.47", "as_of": "2026-09-25", "fair_value": "$60.30", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "80", "pe": "28.69", "roic": "\u2013", "f_score": "6", "z_score": "2.50", "p2fv": 1.3179}

@@ -1,1 +1,1 @@
-{"ticker": "MCK", "name": "MCKESSON CORP", "price": "1054.81", "as_of": "2026-09-30", "fair_value": "$902.80", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "83", "pe": "27.22", "roic": "29.54%", "f_score": "7", "z_score": "5.81", "p2fv": 1.1684}
+{"ticker": "MCK", "name": "MCKESSON CORP", "price": "1050.03", "as_of": "2026-09-30", "fair_value": "$903.68", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "83", "pe": "27.10", "roic": "29.54%", "f_score": "7", "z_score": "5.80", "p2fv": 1.1619}

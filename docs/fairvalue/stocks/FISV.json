@@ -1,1 +1,1 @@
-{"ticker": "FISV", "name": "FISERV INC", "price": "48.45", "as_of": "2026-09-30", "fair_value": "$113.97", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "85", "pe": "At loss", "roic": "-3.21%", "f_score": "4", "z_score": "0.66", "p2fv": 0.4251}
+{"ticker": "FISV", "name": "FISERV INC", "price": "46.79", "as_of": "2026-09-30", "fair_value": "$113.88", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "87", "pe": "At loss", "roic": "-3.21%", "f_score": "4", "z_score": "0.64", "p2fv": 0.4109}

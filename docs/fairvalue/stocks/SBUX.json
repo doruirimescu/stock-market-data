@@ -1,1 +1,1 @@
-{"ticker": "SBUX", "name": "STARBUCKS CORP", "price": "104.43", "as_of": "2026-09-27", "fair_value": "$96.46", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "75", "pe": "47.25", "roic": "9.41%", "f_score": "7", "z_score": "3.30", "p2fv": 1.0826}
+{"ticker": "SBUX", "name": "STARBUCKS CORP", "price": "101.86", "as_of": "2026-09-27", "fair_value": "$96.46", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "77", "pe": "46.09", "roic": "9.41%", "f_score": "7", "z_score": "3.25", "p2fv": 1.056}

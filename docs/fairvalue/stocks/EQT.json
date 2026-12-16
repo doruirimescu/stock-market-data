@@ -1,1 +1,1 @@
-{"ticker": "EQT", "name": "EQT Corp", "price": "48.63", "as_of": "2026-09-30", "fair_value": "$56.70", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "86", "pe": "11.52", "roic": "7.60%", "f_score": "8", "z_score": "2.21", "p2fv": 0.8577}
+{"ticker": "EQT", "name": "EQT Corp", "price": "46.07", "as_of": "2026-09-30", "fair_value": "$56.70", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "86", "pe": "10.92", "roic": "7.60%", "f_score": "8", "z_score": "2.13", "p2fv": 0.8125}

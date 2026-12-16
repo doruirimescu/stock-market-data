@@ -1,1 +1,1 @@
-{"ticker": "OXY", "name": "OCCIDENTAL PETROLEUM CORP /DE/", "price": "49.13", "as_of": "2026-09-30", "fair_value": "$61.92", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "78", "pe": "6.62", "roic": "8.20%", "f_score": "7", "z_score": "2.01", "p2fv": 0.7934}
+{"ticker": "OXY", "name": "OCCIDENTAL PETROLEUM CORP /DE/", "price": "48.01", "as_of": "2026-09-30", "fair_value": "$61.92", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "78", "pe": "6.47", "roic": "8.20%", "f_score": "7", "z_score": "1.99", "p2fv": 0.7752}

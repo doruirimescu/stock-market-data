@@ -1,1 +1,1 @@
-{"ticker": "PYPL", "name": "PayPal Holdings, Inc.", "price": "54.39", "as_of": "2026-09-30", "fair_value": "$87.02", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "91", "pe": "10.38", "roic": "\u2013", "f_score": "6", "z_score": "1.89", "p2fv": 0.625}
+{"ticker": "PYPL", "name": "PayPal Holdings, Inc.", "price": "53.78", "as_of": "2026-09-30", "fair_value": "$86.89", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "90", "pe": "10.26", "roic": "\u2013", "f_score": "6", "z_score": "1.88", "p2fv": 0.6189}

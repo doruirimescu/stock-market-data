@@ -1,1 +1,1 @@
-{"ticker": "TT", "name": "Trane Technologies plc", "price": "396.24", "as_of": "2026-09-30", "fair_value": "$476.24", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "94", "pe": "27.98", "roic": "22.09%", "f_score": "5", "z_score": "5.77", "p2fv": 0.832}
+{"ticker": "TT", "name": "Trane Technologies plc", "price": "387.31", "as_of": "2026-09-30", "fair_value": "$476.24", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "93", "pe": "27.35", "roic": "22.09%", "f_score": "5", "z_score": "5.69", "p2fv": 0.8133}

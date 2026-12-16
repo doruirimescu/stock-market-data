@@ -1,1 +1,1 @@
-{"ticker": "DELL", "name": "Dell Technologies Inc.", "price": "298.61", "as_of": "2026-10-30", "fair_value": "$291.82", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "81", "pe": "12.59", "roic": "25.20%", "f_score": "7", "z_score": "2.63", "p2fv": 1.0233}
+{"ticker": "DELL", "name": "Dell Technologies Inc.", "price": "314.76", "as_of": "2026-10-30", "fair_value": "$292.44", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "81", "pe": "13.27", "roic": "25.20%", "f_score": "7", "z_score": "2.67", "p2fv": 1.0763}
