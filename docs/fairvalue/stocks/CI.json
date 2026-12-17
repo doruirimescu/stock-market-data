@@ -1,1 +1,1 @@
-{"ticker": "CI", "name": "Cigna Group", "price": "249.63", "as_of": "2026-09-30", "fair_value": "$358.09", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "88", "pe": "11.01", "roic": "5.25%", "f_score": "7", "z_score": "N/A (financial)", "p2fv": 0.6971}
+{"ticker": "CI", "name": "Cigna Group", "price": "247.40", "as_of": "2026-09-30", "fair_value": "$358.09", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "88", "pe": "10.91", "roic": "5.25%", "f_score": "7", "z_score": "N/A (financial)", "p2fv": 0.6909}

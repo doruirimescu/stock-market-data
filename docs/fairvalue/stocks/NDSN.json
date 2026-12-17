@@ -1,1 +1,1 @@
-{"ticker": "NDSN", "name": "NORDSON CORP", "price": "324.81", "as_of": "2026-07-31", "fair_value": "$293.61", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "88", "pe": "32.88", "roic": "12.03%", "f_score": "9", "z_score": "5.97", "p2fv": 1.1063}
+{"ticker": "NDSN", "name": "NORDSON CORP", "price": "325.60", "as_of": "2026-10-31", "fair_value": "$305.45", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "87", "pe": "31.25", "roic": "12.39%", "f_score": "7", "z_score": "6.03", "p2fv": 1.066}

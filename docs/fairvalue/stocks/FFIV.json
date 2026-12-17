@@ -1,1 +1,1 @@
-{"ticker": "FFIV", "name": "F5, INC.", "price": "440.98", "as_of": "2026-09-30", "fair_value": "$323.62", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "86", "pe": "35.22", "roic": "13.35%", "f_score": "7", "z_score": "6.83", "p2fv": 1.3627}
+{"ticker": "FFIV", "name": "F5, INC.", "price": "436.95", "as_of": "2026-09-30", "fair_value": "$323.62", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "86", "pe": "34.90", "roic": "13.35%", "f_score": "7", "z_score": "6.79", "p2fv": 1.3502}

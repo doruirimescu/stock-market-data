@@ -1,1 +1,1 @@
-{"ticker": "TDY", "name": "TELEDYNE TECHNOLOGIES INC", "price": "642.15", "as_of": "2026-09-27", "fair_value": "$585.41", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "95", "pe": "29.40", "roic": "7.83%", "f_score": "9", "z_score": "5.57", "p2fv": 1.0969}
+{"ticker": "TDY", "name": "TELEDYNE TECHNOLOGIES INC", "price": "644.15", "as_of": "2026-09-27", "fair_value": "$585.41", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "95", "pe": "29.49", "roic": "7.83%", "f_score": "9", "z_score": "5.58", "p2fv": 1.1003}

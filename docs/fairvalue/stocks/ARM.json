@@ -1,1 +1,1 @@
-{"ticker": "ARM", "name": "ARM HOLDINGS PLC /UK", "price": "163.97", "as_of": "2026-03-31", "fair_value": "$201.82", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "89", "pe": "192.91", "roic": "10.76%", "f_score": "7", "z_score": "45.29", "p2fv": 0.8125}
+{"ticker": "ARM", "name": "ARM HOLDINGS PLC /UK", "price": "170.79", "as_of": "2026-03-31", "fair_value": "$201.82", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "89", "pe": "200.93", "roic": "10.76%", "f_score": "7", "z_score": "47.09", "p2fv": 0.8462}

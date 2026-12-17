@@ -1,1 +1,1 @@
-{"ticker": "IBM", "name": "INTERNATIONAL BUSINESS MACHINES CORP", "price": "267.49", "as_of": "2026-09-30", "fair_value": "$251.53", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "76", "pe": "22.77", "roic": "8.49%", "f_score": "7", "z_score": "3.37", "p2fv": 1.0635}
+{"ticker": "IBM", "name": "INTERNATIONAL BUSINESS MACHINES CORP", "price": "267.77", "as_of": "2026-09-30", "fair_value": "$251.53", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "76", "pe": "22.79", "roic": "8.49%", "f_score": "7", "z_score": "3.37", "p2fv": 1.0646}
