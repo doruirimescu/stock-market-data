@@ -1,1 +1,1 @@
-{"ticker": "DE", "name": "DEERE & CO", "price": "604.01", "as_of": "2026-08-02", "fair_value": "$506.50", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "83", "pe": "33.57", "roic": "6.52%", "f_score": "6", "z_score": "2.77", "p2fv": 1.1925}
+{"ticker": "DE", "name": "DEERE & CO", "price": "613.52", "as_of": "2026-11-01", "fair_value": "$502.62", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "77", "pe": "34.18", "roic": "6.58%", "f_score": "6", "z_score": "2.86", "p2fv": 1.2206}

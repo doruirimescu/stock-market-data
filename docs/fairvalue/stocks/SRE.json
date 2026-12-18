@@ -1,1 +1,1 @@
-{"ticker": "SRE", "name": "SEMPRA", "price": "77.38", "as_of": "2026-03-31", "fair_value": "$78.26", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "69", "pe": "26.32", "roic": "2.15%", "f_score": "5", "z_score": "0.99", "p2fv": 0.9887}
+{"ticker": "SRE", "name": "SEMPRA", "price": "78.74", "as_of": "2026-03-31", "fair_value": "$78.27", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "68", "pe": "26.78", "roic": "2.15%", "f_score": "5", "z_score": "1.00", "p2fv": 1.006}

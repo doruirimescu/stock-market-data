@@ -1,1 +1,1 @@
-{"ticker": "VLO", "name": "VALERO ENERGY CORP/TX", "price": "333.48", "as_of": "2026-09-30", "fair_value": "$219.53", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "86", "pe": "7.58", "roic": "32.23%", "f_score": "9", "z_score": "6.10", "p2fv": 1.5191}
+{"ticker": "VLO", "name": "VALERO ENERGY CORP/TX", "price": "347.49", "as_of": "2026-09-30", "fair_value": "$219.58", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "85", "pe": "7.90", "roic": "32.23%", "f_score": "9", "z_score": "6.17", "p2fv": 1.5825}

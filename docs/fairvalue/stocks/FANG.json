@@ -1,1 +1,1 @@
-{"ticker": "FANG", "name": "Diamondback Energy, Inc.", "price": "162.59", "as_of": "2026-09-30", "fair_value": "$232.18", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "89", "pe": "21.88", "roic": "2.54%", "f_score": "6", "z_score": "1.50", "p2fv": 0.7003}
+{"ticker": "FANG", "name": "Diamondback Energy, Inc.", "price": "166.49", "as_of": "2026-09-30", "fair_value": "$232.11", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "88", "pe": "22.41", "roic": "2.54%", "f_score": "6", "z_score": "1.53", "p2fv": 0.7173}

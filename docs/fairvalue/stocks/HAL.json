@@ -1,1 +1,1 @@
-{"ticker": "HAL", "name": "HALLIBURTON CO", "price": "27.68", "as_of": "2026-09-30", "fair_value": "$32.70", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "78", "pe": "At loss", "roic": "11.74%", "f_score": "7", "z_score": "3.28", "p2fv": 0.8465}
+{"ticker": "HAL", "name": "HALLIBURTON CO", "price": "28.66", "as_of": "2026-09-30", "fair_value": "$32.69", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "77", "pe": "At loss", "roic": "11.74%", "f_score": "7", "z_score": "3.31", "p2fv": 0.8767}

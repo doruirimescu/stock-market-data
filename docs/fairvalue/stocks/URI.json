@@ -1,1 +1,1 @@
-{"ticker": "URI", "name": "UNITED RENTALS, INC.", "price": "1035.36", "as_of": "2026-09-30", "fair_value": "$971.31", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "90", "pe": "22.79", "roic": "11.79%", "f_score": "8", "z_score": "3.37", "p2fv": 1.0659}
+{"ticker": "URI", "name": "UNITED RENTALS, INC.", "price": "1071.95", "as_of": "2026-09-30", "fair_value": "$972.26", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "88", "pe": "23.60", "roic": "11.79%", "f_score": "8", "z_score": "3.43", "p2fv": 1.1025}

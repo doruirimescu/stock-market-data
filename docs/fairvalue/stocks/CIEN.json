@@ -1,1 +1,1 @@
-{"ticker": "CIEN", "name": "CIENA CORP", "price": "279.42", "as_of": "2026-10-31", "fair_value": "$144.63", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "79", "pe": "48.09", "roic": "20.98%", "f_score": "6", "z_score": "6.00", "p2fv": 1.9319}
+{"ticker": "CIEN", "name": "CIENA CORP", "price": "297.93", "as_of": "2026-10-31", "fair_value": "$144.90", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "79", "pe": "51.28", "roic": "20.98%", "f_score": "6", "z_score": "6.31", "p2fv": 2.0561}

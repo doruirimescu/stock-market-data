@@ -1,1 +1,1 @@
-{"ticker": "GDDY", "name": "GoDaddy Inc.", "price": "101.61", "as_of": "2026-09-30", "fair_value": "$175.83", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "88", "pe": "13.98", "roic": "14.25%", "f_score": "8", "z_score": "1.39", "p2fv": 0.5779}
+{"ticker": "GDDY", "name": "GoDaddy Inc.", "price": "98.83", "as_of": "2026-09-30", "fair_value": "$175.59", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "87", "pe": "13.59", "roic": "14.25%", "f_score": "8", "z_score": "1.36", "p2fv": 0.5629}

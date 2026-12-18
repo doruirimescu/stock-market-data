@@ -1,1 +1,1 @@
-{"ticker": "ABT", "name": "ABBOTT LABORATORIES", "price": "104.79", "as_of": "2026-09-30", "fair_value": "$137.94", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "85", "pe": "38.96", "roic": "5.55%", "f_score": "5", "z_score": "3.32", "p2fv": 0.7597}
+{"ticker": "ABT", "name": "ABBOTT LABORATORIES", "price": "103.69", "as_of": "2026-09-30", "fair_value": "$137.91", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "84", "pe": "38.55", "roic": "5.55%", "f_score": "5", "z_score": "3.30", "p2fv": 0.7519}

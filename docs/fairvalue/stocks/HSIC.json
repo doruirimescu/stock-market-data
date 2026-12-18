@@ -1,1 +1,1 @@
-{"ticker": "HSIC", "name": "HENRY SCHEIN INC", "price": "84.08", "as_of": "2026-09-26", "fair_value": "$89.92", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "86", "pe": "23.04", "roic": "5.35%", "f_score": "7", "z_score": "2.74", "p2fv": 0.935}
+{"ticker": "HSIC", "name": "HENRY SCHEIN INC", "price": "84.25", "as_of": "2026-09-26", "fair_value": "$89.92", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "85", "pe": "23.08", "roic": "5.35%", "f_score": "7", "z_score": "2.74", "p2fv": 0.9369}

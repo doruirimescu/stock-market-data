@@ -1,1 +1,1 @@
-{"ticker": "VRT", "name": "Vertiv Holdings Co", "price": "181.13", "as_of": "2026-09-30", "fair_value": "$208.67", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "91", "pe": "33.86", "roic": "24.43%", "f_score": "6", "z_score": "4.93", "p2fv": 0.868}
+{"ticker": "VRT", "name": "Vertiv Holdings Co", "price": "190.33", "as_of": "2026-09-30", "fair_value": "$208.48", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "91", "pe": "35.58", "roic": "24.43%", "f_score": "6", "z_score": "5.10", "p2fv": 0.913}
