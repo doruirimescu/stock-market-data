@@ -1,1 +1,1 @@
-{"ticker": "PLTR", "name": "Palantir Technologies Inc.", "price": "194.80", "as_of": "2026-09-30", "fair_value": "$217.66", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "94", "pe": "137.18", "roic": "188.21%", "f_score": "8", "z_score": "138.56", "p2fv": 0.895}
+{"ticker": "PLTR", "name": "Palantir Technologies Inc.", "price": "204.26", "as_of": "2026-09-30", "fair_value": "$217.87", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "93", "pe": "143.85", "roic": "188.21%", "f_score": "8", "z_score": "145.17", "p2fv": 0.9375}

@@ -1,1 +1,1 @@
-{"ticker": "PSX", "name": "Phillips 66", "price": "241.44", "as_of": "2026-09-30", "fair_value": "$185.99", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "80", "pe": "7.74", "roic": "\u2013", "f_score": "9", "z_score": "3.85", "p2fv": 1.2982}
+{"ticker": "PSX", "name": "Phillips 66", "price": "246.47", "as_of": "2026-09-30", "fair_value": "$186.03", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "80", "pe": "7.90", "roic": "\u2013", "f_score": "9", "z_score": "3.87", "p2fv": 1.3249}

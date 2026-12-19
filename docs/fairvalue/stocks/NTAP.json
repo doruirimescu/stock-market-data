@@ -1,1 +1,1 @@
-{"ticker": "NTAP", "name": "NetApp, Inc.", "price": "190.74", "as_of": "2026-10-30", "fair_value": "$139.45", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "86", "pe": "24.36", "roic": "20.78%", "f_score": "7", "z_score": "3.77", "p2fv": 1.3678}
+{"ticker": "NTAP", "name": "NetApp, Inc.", "price": "198.07", "as_of": "2026-10-30", "fair_value": "$139.50", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "85", "pe": "25.30", "roic": "20.78%", "f_score": "7", "z_score": "3.86", "p2fv": 1.4199}

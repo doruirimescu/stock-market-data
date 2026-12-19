@@ -1,1 +1,1 @@
-{"ticker": "HAS", "name": "HASBRO, INC.", "price": "115.15", "as_of": "2026-09-27", "fair_value": "$76.00", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "72", "pe": "17.16", "roic": "27.75%", "f_score": "7", "z_score": "3.90", "p2fv": 1.5151}
+{"ticker": "HAS", "name": "HASBRO, INC.", "price": "112.37", "as_of": "2026-09-27", "fair_value": "$76.19", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "72", "pe": "16.75", "roic": "27.75%", "f_score": "7", "z_score": "3.86", "p2fv": 1.4749}

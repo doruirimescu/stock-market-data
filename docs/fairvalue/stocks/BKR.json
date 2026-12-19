@@ -1,1 +1,1 @@
-{"ticker": "BKR", "name": "Baker Hughes Co", "price": "45.74", "as_of": "2026-09-30", "fair_value": "$46.14", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "76", "pe": "At loss", "roic": "8.03%", "f_score": "4", "z_score": "1.45", "p2fv": 0.9913}
+{"ticker": "BKR", "name": "Baker Hughes Co", "price": "47.20", "as_of": "2026-09-30", "fair_value": "$46.17", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "74", "pe": "At loss", "roic": "8.03%", "f_score": "4", "z_score": "1.47", "p2fv": 1.0223}

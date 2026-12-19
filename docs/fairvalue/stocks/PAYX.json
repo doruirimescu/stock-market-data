@@ -1,1 +1,1 @@
-{"ticker": "PAYX", "name": "PAYCHEX INC", "price": "107.84", "as_of": "2026-08-31", "fair_value": "$159.74", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "95", "pe": "21.40", "roic": "13.34%", "f_score": "8", "z_score": "3.20", "p2fv": 0.6751}
+{"ticker": "PAYX", "name": "PAYCHEX INC", "price": "109.81", "as_of": "2026-08-31", "fair_value": "$159.68", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "95", "pe": "21.79", "roic": "13.34%", "f_score": "8", "z_score": "3.23", "p2fv": 0.6877}

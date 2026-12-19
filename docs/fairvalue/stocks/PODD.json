@@ -1,1 +1,1 @@
-{"ticker": "PODD", "name": "INSULET CORP", "price": "143.25", "as_of": "2026-09-30", "fair_value": "$402.79", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "90", "pe": "23.41", "roic": "21.56%", "f_score": "8", "z_score": "5.45", "p2fv": 0.3556}
+{"ticker": "PODD", "name": "INSULET CORP", "price": "137.76", "as_of": "2026-09-30", "fair_value": "$402.26", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "89", "pe": "22.51", "roic": "21.56%", "f_score": "8", "z_score": "5.33", "p2fv": 0.3425}

@@ -1,1 +1,1 @@
-{"ticker": "AXON", "name": "AXON ENTERPRISE, INC.", "price": "414.61", "as_of": "2026-09-30", "fair_value": "$680.31", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "85", "pe": "133.32", "roic": "1.31%", "f_score": "3", "z_score": "5.09", "p2fv": 0.6094}
+{"ticker": "AXON", "name": "AXON ENTERPRISE, INC.", "price": "440.81", "as_of": "2026-09-30", "fair_value": "$680.28", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "85", "pe": "141.74", "roic": "1.31%", "f_score": "3", "z_score": "5.35", "p2fv": 0.648}

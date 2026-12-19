@@ -1,1 +1,1 @@
-{"ticker": "APTV", "name": "Aptiv PLC", "price": "36.20", "as_of": "2026-09-30", "fair_value": "$92.58", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "74", "pe": "9.97", "roic": "8.70%", "f_score": "8", "z_score": "2.54", "p2fv": 0.391}
+{"ticker": "APTV", "name": "Aptiv PLC", "price": "36.25", "as_of": "2026-09-30", "fair_value": "$92.51", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "74", "pe": "9.99", "roic": "8.70%", "f_score": "8", "z_score": "2.54", "p2fv": 0.3919}

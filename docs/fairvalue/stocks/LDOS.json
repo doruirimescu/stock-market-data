@@ -1,1 +1,1 @@
-{"ticker": "LDOS", "name": "Leidos Holdings, Inc.", "price": "134.74", "as_of": "2026-10-02", "fair_value": "$174.06", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "88", "pe": "12.04", "roic": "14.26%", "f_score": "5", "z_score": "3.17", "p2fv": 0.7741}
+{"ticker": "LDOS", "name": "Leidos Holdings, Inc.", "price": "139.03", "as_of": "2026-10-02", "fair_value": "$174.05", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "88", "pe": "12.42", "roic": "14.26%", "f_score": "5", "z_score": "3.20", "p2fv": 0.7988}

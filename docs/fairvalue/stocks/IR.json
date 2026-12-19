@@ -1,1 +1,1 @@
-{"ticker": "IR", "name": "Ingersoll Rand Inc.", "price": "82.73", "as_of": "2026-09-30", "fair_value": "$97.54", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "89", "pe": "23.44", "roic": "10.48%", "f_score": "7", "z_score": "3.57", "p2fv": 0.8481}
+{"ticker": "IR", "name": "Ingersoll Rand Inc.", "price": "83.48", "as_of": "2026-09-30", "fair_value": "$97.52", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "89", "pe": "23.65", "roic": "10.48%", "f_score": "7", "z_score": "3.59", "p2fv": 0.856}

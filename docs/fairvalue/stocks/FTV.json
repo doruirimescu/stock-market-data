@@ -1,1 +1,1 @@
-{"ticker": "FTV", "name": "Fortive Corp", "price": "63.63", "as_of": "2026-10-02", "fair_value": "$70.83", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "79", "pe": "30.59", "roic": "7.18%", "f_score": "7", "z_score": "3.34", "p2fv": 0.8983}
+{"ticker": "FTV", "name": "Fortive Corp", "price": "64.46", "as_of": "2026-10-02", "fair_value": "$70.82", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "80", "pe": "30.99", "roic": "7.18%", "f_score": "7", "z_score": "3.37", "p2fv": 0.9101}

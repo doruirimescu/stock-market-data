@@ -1,1 +1,1 @@
-{"ticker": "KLAC", "name": "KLA CORP", "price": "151.30", "as_of": "2026-09-30", "fair_value": "$124.62", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "90", "pe": "37.92", "roic": "36.58%", "f_score": "8", "z_score": "12.72", "p2fv": 1.2141}
+{"ticker": "KLAC", "name": "KLA CORP", "price": "152.82", "as_of": "2026-09-30", "fair_value": "$124.75", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "89", "pe": "38.30", "roic": "36.58%", "f_score": "8", "z_score": "12.82", "p2fv": 1.225}

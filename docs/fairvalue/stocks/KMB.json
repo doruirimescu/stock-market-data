@@ -1,1 +1,1 @@
-{"ticker": "KMB", "name": "KIMBERLY CLARK CORP", "price": "102.29", "as_of": "2026-09-30", "fair_value": "$124.49", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "77", "pe": "10.32", "roic": "14.77%", "f_score": "7", "z_score": "3.60", "p2fv": 0.8217}
+{"ticker": "KMB", "name": "KIMBERLY CLARK CORP", "price": "102.83", "as_of": "2026-09-30", "fair_value": "$124.45", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "76", "pe": "10.38", "roic": "14.77%", "f_score": "7", "z_score": "3.61", "p2fv": 0.8263}

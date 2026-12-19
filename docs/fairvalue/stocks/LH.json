@@ -1,1 +1,1 @@
-{"ticker": "LH", "name": "LABCORP HOLDINGS INC.", "price": "381.89", "as_of": "2026-09-30", "fair_value": "$289.71", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "72", "pe": "31.30", "roic": "\u2013", "f_score": "8", "z_score": "3.61", "p2fv": 1.3182}
+{"ticker": "LH", "name": "LABCORP HOLDINGS INC.", "price": "380.37", "as_of": "2026-09-30", "fair_value": "$289.75", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "72", "pe": "31.18", "roic": "\u2013", "f_score": "8", "z_score": "3.61", "p2fv": 1.3128}

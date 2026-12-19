@@ -1,1 +1,1 @@
-{"ticker": "ANET", "name": "Arista Networks, Inc.", "price": "219.67", "as_of": "2026-09-30", "fair_value": "$194.31", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "100", "pe": "58.89", "roic": "51.27%", "f_score": "7", "z_score": "21.58", "p2fv": 1.1305}
+{"ticker": "ANET", "name": "Arista Networks, Inc.", "price": "226.20", "as_of": "2026-09-30", "fair_value": "$194.41", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "99", "pe": "60.64", "roic": "51.27%", "f_score": "7", "z_score": "22.14", "p2fv": 1.1635}

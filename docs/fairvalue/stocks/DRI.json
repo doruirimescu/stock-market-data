@@ -1,1 +1,1 @@
-{"ticker": "DRI", "name": "DARDEN RESTAURANTS INC", "price": "231.51", "as_of": "2026-08-30", "fair_value": "$216.03", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "87", "pe": "22.63", "roic": "10.89%", "f_score": "7", "z_score": "2.58", "p2fv": 1.0716}
+{"ticker": "DRI", "name": "DARDEN RESTAURANTS INC", "price": "245.37", "as_of": "2026-08-30", "fair_value": "$216.08", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "85", "pe": "23.99", "roic": "10.89%", "f_score": "7", "z_score": "2.66", "p2fv": 1.1356}
