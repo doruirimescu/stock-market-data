@@ -1,1 +1,1 @@
-{"ticker": "PANW", "name": "Palo Alto Networks Inc", "price": "487.45", "as_of": "2026-10-31", "fair_value": "$233.69", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "81", "pe": "974.90", "roic": "1.36%", "f_score": "4", "z_score": "12.01", "p2fv": 2.0859}
+{"ticker": "PANW", "name": "Palo Alto Networks Inc", "price": "483.75", "as_of": "2026-10-31", "fair_value": "$233.80", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "81", "pe": "967.50", "roic": "1.36%", "f_score": "4", "z_score": "11.92", "p2fv": 2.069}

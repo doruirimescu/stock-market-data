@@ -1,1 +1,1 @@
-{"ticker": "P", "name": "Everpure, Inc.", "price": "133.66", "as_of": "2026-11-01", "fair_value": "$95.88", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "82", "pe": "155.42", "roic": "6.73%", "f_score": "6", "z_score": "7.74", "p2fv": 1.3941}
+{"ticker": "P", "name": "Everpure, Inc.", "price": "136.04", "as_of": "2026-11-01", "fair_value": "$95.93", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "81", "pe": "158.19", "roic": "6.73%", "f_score": "6", "z_score": "7.86", "p2fv": 1.4182}

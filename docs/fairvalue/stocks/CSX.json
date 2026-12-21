@@ -1,1 +1,1 @@
-{"ticker": "CSX", "name": "CSX CORP", "price": "48.13", "as_of": "2026-09-30", "fair_value": "$38.62", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "80", "pe": "25.07", "roic": "9.67%", "f_score": "7", "z_score": "2.81", "p2fv": 1.2462}
+{"ticker": "CSX", "name": "CSX CORP", "price": "48.06", "as_of": "2026-09-30", "fair_value": "$38.64", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "80", "pe": "25.03", "roic": "9.67%", "f_score": "7", "z_score": "2.80", "p2fv": 1.2438}

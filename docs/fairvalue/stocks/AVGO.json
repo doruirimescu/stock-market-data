@@ -1,1 +1,1 @@
-{"ticker": "AVGO", "name": "Broadcom Inc.", "price": "391.05", "as_of": "2026-11-01", "fair_value": "$481.87", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "98", "pe": "42.00", "roic": "29.33%", "f_score": "8", "z_score": "14.30", "p2fv": 0.8115}
+{"ticker": "AVGO", "name": "Broadcom Inc.", "price": "392.89", "as_of": "2026-11-01", "fair_value": "$482.07", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "97", "pe": "42.20", "roic": "29.33%", "f_score": "8", "z_score": "14.35", "p2fv": 0.815}

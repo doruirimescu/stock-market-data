@@ -1,1 +1,1 @@
-{"ticker": "AAPL", "name": "Apple Inc.", "price": "337.76", "as_of": "2026-09-26", "fair_value": "$301.92", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "96", "pe": "37.61", "roic": "43.18%", "f_score": "9", "z_score": "12.61", "p2fv": 1.1187}
+{"ticker": "AAPL", "name": "Apple Inc.", "price": "341.47", "as_of": "2026-09-26", "fair_value": "$302.04", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "96", "pe": "38.03", "roic": "43.18%", "f_score": "9", "z_score": "12.72", "p2fv": 1.1306}

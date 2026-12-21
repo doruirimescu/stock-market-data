@@ -1,1 +1,1 @@
-{"ticker": "AMAT", "name": "APPLIED MATERIALS INC /DE", "price": "328.26", "as_of": "2026-10-25", "fair_value": "$292.89", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "93", "pe": "26.01", "roic": "37.46%", "f_score": "6", "z_score": "12.03", "p2fv": 1.1208}
+{"ticker": "AMAT", "name": "APPLIED MATERIALS INC /DE", "price": "313.98", "as_of": "2026-10-25", "fair_value": "$293.23", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "92", "pe": "24.88", "roic": "37.46%", "f_score": "6", "z_score": "11.68", "p2fv": 1.0708}

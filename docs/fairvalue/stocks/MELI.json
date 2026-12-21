@@ -1,1 +1,1 @@
-{"ticker": "MELI", "name": "MERCADOLIBRE INC", "price": "1456.64", "as_of": "2026-09-30", "fair_value": "$3,984.81", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "80", "pe": "39.07", "roic": "5.78%", "f_score": "4", "z_score": "2.04", "p2fv": 0.3655}
+{"ticker": "MELI", "name": "MERCADOLIBRE INC", "price": "1471.16", "as_of": "2026-09-30", "fair_value": "$3,974.94", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "80", "pe": "39.46", "roic": "5.78%", "f_score": "4", "z_score": "2.05", "p2fv": 0.3701}

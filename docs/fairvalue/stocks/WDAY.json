@@ -1,1 +1,1 @@
-{"ticker": "WDAY", "name": "Workday, Inc.", "price": "164.01", "as_of": "2026-10-31", "fair_value": "$330.91", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "91", "pe": "33.20", "roic": "7.72%", "f_score": "6", "z_score": "2.81", "p2fv": 0.4956}
+{"ticker": "WDAY", "name": "Workday, Inc.", "price": "166.84", "as_of": "2026-10-31", "fair_value": "$330.25", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "90", "pe": "33.77", "roic": "7.72%", "f_score": "6", "z_score": "2.84", "p2fv": 0.5052}

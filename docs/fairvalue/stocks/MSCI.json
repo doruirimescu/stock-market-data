@@ -1,1 +1,1 @@
-{"ticker": "MSCI", "name": "MSCI Inc.", "price": "635.79", "as_of": "2026-09-30", "fair_value": "$729.44", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "93", "pe": "33.62", "roic": "29.71%", "f_score": "7", "z_score": "6.36", "p2fv": 0.8716}
+{"ticker": "MSCI", "name": "MSCI Inc.", "price": "634.64", "as_of": "2026-09-30", "fair_value": "$728.96", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "92", "pe": "33.56", "roic": "29.71%", "f_score": "7", "z_score": "6.36", "p2fv": 0.8706}
