@@ -1,1 +1,1 @@
-{"ticker": "MA", "name": "Mastercard Inc", "price": "660.54", "as_of": "2026-09-30", "fair_value": "$713.62", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "99", "pe": "34.57", "roic": "42.74%", "f_score": "5", "z_score": "13.61", "p2fv": 0.9256}
+{"ticker": "MA", "name": "Mastercard Inc", "price": "666.50", "as_of": "2026-09-30", "fair_value": "$713.62", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "98", "pe": "34.88", "roic": "42.74%", "f_score": "5", "z_score": "13.70", "p2fv": 0.934}

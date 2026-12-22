@@ -1,1 +1,1 @@
-{"ticker": "Q", "name": "Qnity Electronics, Inc.", "price": "114.40", "as_of": "2026-09-30", "fair_value": "$124.10", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "84", "pe": "43.17", "roic": "6.46%", "f_score": "6", "z_score": "2.90", "p2fv": 0.9219}
+{"ticker": "Q", "name": "Qnity Electronics, Inc.", "price": "109.52", "as_of": "2026-09-30", "fair_value": "$124.10", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "83", "pe": "41.33", "roic": "6.46%", "f_score": "6", "z_score": "2.81", "p2fv": 0.8825}

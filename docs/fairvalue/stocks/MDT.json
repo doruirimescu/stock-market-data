@@ -1,1 +1,1 @@
-{"ticker": "MDT", "name": "Medtronic plc", "price": "92.91", "as_of": "2026-10-30", "fair_value": "$103.66", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "85", "pe": "17.87", "roic": "8.54%", "f_score": "7", "z_score": "3.13", "p2fv": 0.8963}
+{"ticker": "MDT", "name": "Medtronic plc", "price": "93.68", "as_of": "2026-10-30", "fair_value": "$103.65", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "85", "pe": "18.02", "roic": "8.54%", "f_score": "7", "z_score": "3.14", "p2fv": 0.9038}

@@ -1,1 +1,1 @@
-{"ticker": "CVX", "name": "CHEVRON CORP", "price": "202.86", "as_of": "2026-09-30", "fair_value": "$182.29", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "84", "pe": "14.89", "roic": "9.88%", "f_score": "7", "z_score": "3.85", "p2fv": 1.1128}
+{"ticker": "CVX", "name": "CHEVRON CORP", "price": "207.12", "as_of": "2026-09-30", "fair_value": "$182.37", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "82", "pe": "15.21", "roic": "9.88%", "f_score": "7", "z_score": "3.89", "p2fv": 1.1357}

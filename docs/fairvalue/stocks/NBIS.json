@@ -1,1 +1,1 @@
-{"ticker": "NBIS", "name": "Nebius Group N.V.", "price": "100.60", "as_of": "2025-12-31", "fair_value": "$185.77", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "61", "pe": "304.85", "roic": "-9.56%", "f_score": "7", "z_score": "2.69", "p2fv": 0.5415}
+{"ticker": "NBIS", "name": "Nebius Group N.V.", "price": "93.62", "as_of": "2025-12-31", "fair_value": "$185.70", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "61", "pe": "283.70", "roic": "-9.56%", "f_score": "7", "z_score": "2.56", "p2fv": 0.5042}

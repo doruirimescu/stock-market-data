@@ -1,1 +1,1 @@
-{"ticker": "IT", "name": "GARTNER INC", "price": "170.73", "as_of": "2026-09-30", "fair_value": "$507.10", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "86", "pe": "12.23", "roic": "16.44%", "f_score": "8", "z_score": "3.83", "p2fv": 0.3367}
+{"ticker": "IT", "name": "GARTNER INC", "price": "170.71", "as_of": "2026-09-30", "fair_value": "$506.75", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "86", "pe": "12.23", "roic": "16.44%", "f_score": "8", "z_score": "3.83", "p2fv": 0.3369}

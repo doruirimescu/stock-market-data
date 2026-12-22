@@ -1,1 +1,1 @@
-{"ticker": "JNJ", "name": "JOHNSON & JOHNSON", "price": "254.54", "as_of": "2026-09-27", "fair_value": "$195.43", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "82", "pe": "38.68", "roic": "9.80%", "f_score": "5", "z_score": "5.19", "p2fv": 1.3025}
+{"ticker": "JNJ", "name": "JOHNSON & JOHNSON", "price": "257.91", "as_of": "2026-09-27", "fair_value": "$195.61", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "82", "pe": "39.20", "roic": "9.80%", "f_score": "5", "z_score": "5.23", "p2fv": 1.3185}
