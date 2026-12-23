@@ -1,1 +1,1 @@
-{"ticker": "EBAY", "name": "EBAY INC", "price": "100.40", "as_of": "2026-09-30", "fair_value": "$99.31", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "82", "pe": "21.83", "roic": "11.93%", "f_score": "5", "z_score": "6.20", "p2fv": 1.0109}
+{"ticker": "EBAY", "name": "EBAY INC", "price": "99.05", "as_of": "2026-09-30", "fair_value": "$99.18", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "83", "pe": "21.53", "roic": "11.93%", "f_score": "5", "z_score": "6.17", "p2fv": 0.9987}

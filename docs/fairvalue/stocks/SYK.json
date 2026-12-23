@@ -1,1 +1,1 @@
-{"ticker": "SYK", "name": "STRYKER CORP", "price": "295.12", "as_of": "2026-09-30", "fair_value": "$420.63", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "91", "pe": "31.43", "roic": "9.10%", "f_score": "9", "z_score": "4.61", "p2fv": 0.7016}
+{"ticker": "SYK", "name": "STRYKER CORP", "price": "291.46", "as_of": "2026-09-30", "fair_value": "$420.63", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "91", "pe": "31.04", "roic": "9.10%", "f_score": "9", "z_score": "4.58", "p2fv": 0.6929}

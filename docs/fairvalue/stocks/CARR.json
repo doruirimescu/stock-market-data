@@ -1,1 +1,1 @@
-{"ticker": "CARR", "name": "CARRIER GLOBAL Corp", "price": "49.47", "as_of": "2026-09-30", "fair_value": "$72.63", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "71", "pe": "At loss", "roic": "-3.89%", "f_score": "5", "z_score": "2.00", "p2fv": 0.6812}
+{"ticker": "CARR", "name": "CARRIER GLOBAL Corp", "price": "49.47", "as_of": "2026-09-30", "fair_value": "$72.63", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "71", "pe": "At loss", "roic": "-3.89%", "f_score": "5", "z_score": "2.00", "p2fv": 0.6811}

@@ -1,1 +1,1 @@
-{"ticker": "LVS", "name": "LAS VEGAS SANDS CORP", "price": "35.45", "as_of": "2026-09-30", "fair_value": "$64.45", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "75", "pe": "14.53", "roic": "11.49%", "f_score": "6", "z_score": "2.20", "p2fv": 0.55}
+{"ticker": "LVS", "name": "LAS VEGAS SANDS CORP", "price": "35.58", "as_of": "2026-09-30", "fair_value": "$64.45", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "75", "pe": "14.58", "roic": "11.49%", "f_score": "6", "z_score": "2.20", "p2fv": 0.552}

@@ -1,1 +1,1 @@
-{"ticker": "BG", "name": "Bunge Global SA", "price": "87.81", "as_of": "2026-09-30", "fair_value": "$130.08", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "73", "pe": "15.24", "roic": "4.63%", "f_score": "4", "z_score": "2.98", "p2fv": 0.6751}
+{"ticker": "BG", "name": "Bunge Global SA", "price": "87.50", "as_of": "2026-09-30", "fair_value": "$130.08", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "73", "pe": "15.19", "roic": "4.63%", "f_score": "4", "z_score": "2.98", "p2fv": 0.6727}

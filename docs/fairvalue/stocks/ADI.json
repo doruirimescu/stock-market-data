@@ -1,1 +1,1 @@
-{"ticker": "ADI", "name": "ANALOG DEVICES INC", "price": "355.95", "as_of": "2026-10-31", "fair_value": "$396.22", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "92", "pe": "34.86", "roic": "12.14%", "f_score": "7", "z_score": "\u2013", "p2fv": 0.8984}
+{"ticker": "ADI", "name": "ANALOG DEVICES INC", "price": "368.22", "as_of": "2026-10-31", "fair_value": "$396.22", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "92", "pe": "36.06", "roic": "12.14%", "f_score": "7", "z_score": "\u2013", "p2fv": 0.9293}

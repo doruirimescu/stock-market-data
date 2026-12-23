@@ -1,1 +1,1 @@
-{"ticker": "MET", "name": "METLIFE INC", "price": "90.52", "as_of": "2026-09-30", "fair_value": "$103.01", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "85", "pe": "11.83", "roic": "0.71%", "f_score": "7", "z_score": "N/A (financial)", "p2fv": 0.8787}
+{"ticker": "MET", "name": "METLIFE INC", "price": "90.48", "as_of": "2026-09-30", "fair_value": "$103.05", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "85", "pe": "11.83", "roic": "0.71%", "f_score": "7", "z_score": "N/A (financial)", "p2fv": 0.878}

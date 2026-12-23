@@ -1,1 +1,1 @@
-{"ticker": "IDXX", "name": "IDEXX LABORATORIES INC /DE", "price": "724.99", "as_of": "2026-09-30", "fair_value": "$658.71", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "95", "pe": "48.85", "roic": "44.57%", "f_score": "9", "z_score": "24.09", "p2fv": 1.1006}
+{"ticker": "IDXX", "name": "IDEXX LABORATORIES INC /DE", "price": "719.28", "as_of": "2026-09-30", "fair_value": "$658.71", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "94", "pe": "48.47", "roic": "44.57%", "f_score": "9", "z_score": "23.95", "p2fv": 1.092}

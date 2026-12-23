@@ -1,1 +1,1 @@
-{"ticker": "FICO", "name": "FAIR ISAAC CORP", "price": "621.83", "as_of": "2026-09-30", "fair_value": "$2,440.61", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "86", "pe": "17.12", "roic": "54.00%", "f_score": "8", "z_score": "8.30", "p2fv": 0.2548}
+{"ticker": "FICO", "name": "FAIR ISAAC CORP", "price": "614.04", "as_of": "2026-09-30", "fair_value": "$2,440.61", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "86", "pe": "16.91", "roic": "54.00%", "f_score": "8", "z_score": "8.28", "p2fv": 0.2516}

@@ -1,1 +1,1 @@
-{"ticker": "GM", "name": "General Motors Co", "price": "91.90", "as_of": "2026-09-30", "fair_value": "$68.28", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "77", "pe": "20.11", "roic": "1.84%", "f_score": "6", "z_score": "1.21", "p2fv": 1.3459}
+{"ticker": "GM", "name": "General Motors Co", "price": "91.43", "as_of": "2026-09-30", "fair_value": "$68.25", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "77", "pe": "20.01", "roic": "1.84%", "f_score": "6", "z_score": "1.21", "p2fv": 1.3397}

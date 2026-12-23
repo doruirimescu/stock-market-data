@@ -1,1 +1,1 @@
-{"ticker": "UAL", "name": "United Airlines Holdings, Inc.", "price": "104.25", "as_of": "2026-09-30", "fair_value": "$106.35", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "80", "pe": "9.55", "roic": "5.13%", "f_score": "5", "z_score": "\u2013", "p2fv": 0.9802}
+{"ticker": "UAL", "name": "United Airlines Holdings, Inc.", "price": "106.51", "as_of": "2026-09-30", "fair_value": "$106.27", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "79", "pe": "9.75", "roic": "5.13%", "f_score": "5", "z_score": "\u2013", "p2fv": 1.0022}
