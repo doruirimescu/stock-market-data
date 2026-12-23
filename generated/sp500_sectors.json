@@ -159,10 +159,6 @@
   "sector": "Consumer Discretionary",
   "industry": "Automotive Parts & Equipment"
  },
- "ARE": {
-  "sector": "Real Estate",
-  "industry": "Office REITs"
- },
  "ARES": {
   "sector": "Financials",
   "industry": "Asset Management & Custody Banks"
@@ -1127,6 +1123,10 @@
   "sector": "Industrials",
   "industry": "Aerospace & Defense"
  },
+ "LNG": {
+  "sector": "Energy",
+  "industry": "Oil & Gas Storage & Transportation"
+ },
  "LNT": {
   "sector": "Utilities",
   "industry": "Electric Utilities"
@@ -1230,10 +1230,6 @@
  "MO": {
   "sector": "Consumer Staples",
   "industry": "Tobacco"
- },
- "MOS": {
-  "sector": "Materials",
-  "industry": "Fertilizers & Agricultural Chemicals"
  },
  "MPC": {
   "sector": "Energy",
@@ -1566,6 +1562,10 @@
  "RMD": {
   "sector": "Health Care",
   "industry": "Health Care Equipment"
+ },
+ "ROIV": {
+  "sector": "Health Care",
+  "industry": "Biotechnology"
  },
  "ROK": {
   "sector": "Industrials",
