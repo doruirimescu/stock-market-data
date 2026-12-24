@@ -1,1 +1,1 @@
-{"ticker": "PH", "name": "Parker-Hannifin Corp", "price": "946.02", "as_of": "2026-09-30", "fair_value": "$834.46", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "83", "pe": "32.50", "roic": "12.57%", "f_score": "5", "z_score": "4.53", "p2fv": 1.1337}
+{"ticker": "PH", "name": "Parker-Hannifin Corp", "price": "954.22", "as_of": "2026-09-30", "fair_value": "$835.56", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "83", "pe": "32.78", "roic": "12.57%", "f_score": "5", "z_score": "4.55", "p2fv": 1.142}

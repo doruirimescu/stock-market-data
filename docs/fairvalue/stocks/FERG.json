@@ -1,1 +1,1 @@
-{"ticker": "FERG", "name": "Ferguson Enterprises Inc. /DE/", "price": "238.86", "as_of": "2026-09-30", "fair_value": "$257.46", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "73", "pe": "At loss", "roic": "\u2013", "f_score": "2", "z_score": "2.73", "p2fv": 0.9278}
+{"ticker": "FERG", "name": "Ferguson Enterprises Inc. /DE/", "price": "241.35", "as_of": "2026-09-30", "fair_value": "$257.46", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "72", "pe": "At loss", "roic": "\u2013", "f_score": "2", "z_score": "2.75", "p2fv": 0.9374}

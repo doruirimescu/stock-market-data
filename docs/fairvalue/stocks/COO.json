@@ -1,1 +1,1 @@
-{"ticker": "COO", "name": "COOPER COMPANIES, INC.", "price": "57.99", "as_of": "2026-10-31", "fair_value": "$88.79", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "83", "pe": "18.83", "roic": "4.86%", "f_score": "8", "z_score": "2.97", "p2fv": 0.6531}
+{"ticker": "COO", "name": "COOPER COMPANIES, INC.", "price": "59.14", "as_of": "2026-10-31", "fair_value": "$88.73", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "84", "pe": "19.20", "roic": "4.86%", "f_score": "8", "z_score": "3.00", "p2fv": 0.6665}
