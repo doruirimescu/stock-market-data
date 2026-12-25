@@ -1,1 +1,1 @@
-{"ticker": "TSLA", "name": "Tesla, Inc.", "price": "394.02", "as_of": "2026-09-30", "fair_value": "$369.61", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "85", "pe": "432.99", "roic": "2.73%", "f_score": "4", "z_score": "15.17", "p2fv": 1.066}
+{"ticker": "TSLA", "name": "Tesla, Inc.", "price": "393.52", "as_of": "2026-09-30", "fair_value": "$369.68", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "85", "pe": "432.44", "roic": "2.73%", "f_score": "4", "z_score": "15.15", "p2fv": 1.0645}

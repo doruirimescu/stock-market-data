@@ -1,1 +1,1 @@
-{"ticker": "LEN", "name": "LENNAR CORP /NEW/", "price": "63.32", "as_of": "2026-08-31", "fair_value": "$121.30", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "76", "pe": "At loss", "roic": "3.82%", "f_score": "3", "z_score": "\u2013", "p2fv": 0.522}
+{"ticker": "LEN", "name": "LENNAR CORP /NEW/", "price": "63.16", "as_of": "2026-08-31", "fair_value": "$121.27", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "76", "pe": "At loss", "roic": "3.82%", "f_score": "3", "z_score": "\u2013", "p2fv": 0.5208}

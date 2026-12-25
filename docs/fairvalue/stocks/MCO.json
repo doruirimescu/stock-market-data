@@ -1,1 +1,1 @@
-{"ticker": "MCO", "name": "MOODYS CORP /DE/", "price": "481.99", "as_of": "2026-09-30", "fair_value": "$575.14", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "89", "pe": "29.41", "roic": "22.81%", "f_score": "8", "z_score": "7.71", "p2fv": 0.838}
+{"ticker": "MCO", "name": "MOODYS CORP /DE/", "price": "485.50", "as_of": "2026-09-30", "fair_value": "$574.94", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "89", "pe": "29.62", "roic": "22.81%", "f_score": "8", "z_score": "7.74", "p2fv": 0.8444}

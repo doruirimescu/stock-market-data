@@ -1,1 +1,1 @@
-{"ticker": "MTB", "name": "M&T BANK CORP", "price": "190.53", "as_of": "2026-09-30", "fair_value": "$234.78", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "73", "pe": "9.95", "roic": "2.58%", "f_score": "6", "z_score": "N/A (financial)", "p2fv": 0.8115}
+{"ticker": "MTB", "name": "M&T BANK CORP", "price": "192.07", "as_of": "2026-09-30", "fair_value": "$234.74", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "73", "pe": "10.04", "roic": "2.58%", "f_score": "6", "z_score": "N/A (financial)", "p2fv": 0.8182}

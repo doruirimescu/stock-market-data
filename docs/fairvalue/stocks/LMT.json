@@ -1,1 +1,1 @@
-{"ticker": "LMT", "name": "LOCKHEED MARTIN CORP", "price": "620.56", "as_of": "2026-09-27", "fair_value": "$560.32", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "83", "pe": "22.04", "roic": "14.81%", "f_score": "9", "z_score": "3.74", "p2fv": 1.1075}
+{"ticker": "LMT", "name": "LOCKHEED MARTIN CORP", "price": "624.79", "as_of": "2026-09-27", "fair_value": "$560.33", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "82", "pe": "22.19", "roic": "14.81%", "f_score": "9", "z_score": "3.75", "p2fv": 1.115}

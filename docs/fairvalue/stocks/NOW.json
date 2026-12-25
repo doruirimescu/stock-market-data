@@ -1,1 +1,1 @@
-{"ticker": "NOW", "name": "ServiceNow, Inc.", "price": "78.08", "as_of": "2026-09-30", "fair_value": "$245.33", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "83", "pe": "56.17", "roic": "4.29%", "f_score": "4", "z_score": "3.45", "p2fv": 0.3183}
+{"ticker": "NOW", "name": "ServiceNow, Inc.", "price": "80.26", "as_of": "2026-09-30", "fair_value": "$245.31", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "84", "pe": "57.74", "roic": "4.29%", "f_score": "4", "z_score": "3.52", "p2fv": 0.3272}

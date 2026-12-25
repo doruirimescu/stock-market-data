@@ -1,1 +1,1 @@
-{"ticker": "EFX", "name": "EQUIFAX INC", "price": "170.62", "as_of": "2026-09-30", "fair_value": "$309.44", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "81", "pe": "27.61", "roic": "7.98%", "f_score": "7", "z_score": "3.35", "p2fv": 0.5514}
+{"ticker": "EFX", "name": "EQUIFAX INC", "price": "173.16", "as_of": "2026-09-30", "fair_value": "$309.28", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "81", "pe": "28.02", "roic": "7.98%", "f_score": "7", "z_score": "3.37", "p2fv": 0.5599}

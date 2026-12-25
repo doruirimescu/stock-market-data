@@ -1,1 +1,1 @@
-{"ticker": "DGX", "name": "QUEST DIAGNOSTICS INC", "price": "270.49", "as_of": "2026-09-30", "fair_value": "$205.98", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "75", "pe": "26.94", "roic": "9.08%", "f_score": "7", "z_score": "3.90", "p2fv": 1.3132}
+{"ticker": "DGX", "name": "QUEST DIAGNOSTICS INC", "price": "271.21", "as_of": "2026-09-30", "fair_value": "$206.00", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "75", "pe": "27.01", "roic": "9.08%", "f_score": "7", "z_score": "3.91", "p2fv": 1.3166}

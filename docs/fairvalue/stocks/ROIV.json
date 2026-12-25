@@ -1,1 +1,1 @@
-{"ticker": "ROIV", "name": "Roivant Sciences Ltd.", "price": "43.24", "as_of": "2026-09-30", "fair_value": "$28.49", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "54", "pe": "At loss", "roic": "-88.39%", "f_score": "4", "z_score": "49.92", "p2fv": 1.518}
+{"ticker": "ROIV", "name": "Roivant Sciences Ltd.", "price": "43.62", "as_of": "2026-09-30", "fair_value": "$28.55", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "52", "pe": "At loss", "roic": "-88.39%", "f_score": "4", "z_score": "50.36", "p2fv": 1.528}

@@ -1,1 +1,1 @@
-{"ticker": "BKNG", "name": "Booking Holdings Inc.", "price": "151.22", "as_of": "2026-09-30", "fair_value": "$236.90", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "92", "pe": "16.41", "roic": "48.63%", "f_score": "6", "z_score": "6.29", "p2fv": 0.6383}
+{"ticker": "BKNG", "name": "Booking Holdings Inc.", "price": "153.00", "as_of": "2026-09-30", "fair_value": "$236.90", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "91", "pe": "16.61", "roic": "48.63%", "f_score": "6", "z_score": "6.32", "p2fv": 0.6458}

@@ -1,1 +1,1 @@
-{"ticker": "KHC", "name": "Kraft Heinz Co", "price": "23.90", "as_of": "2026-09-26", "fair_value": "$26.62", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "66", "pe": "At loss", "roic": "-4.29%", "f_score": "4", "z_score": "0.50", "p2fv": 0.8979}
+{"ticker": "KHC", "name": "Kraft Heinz Co", "price": "24.57", "as_of": "2026-09-26", "fair_value": "$26.61", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "66", "pe": "At loss", "roic": "-4.29%", "f_score": "4", "z_score": "0.52", "p2fv": 0.9234}

@@ -1,1 +1,1 @@
-{"ticker": "NKE", "name": "NIKE, Inc.", "price": "33.01", "as_of": "2026-08-31", "fair_value": "$66.58", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "72", "pe": "15.79", "roic": "15.67%", "f_score": "5", "z_score": "\u2013", "p2fv": 0.4958}
+{"ticker": "NKE", "name": "NIKE, Inc.", "price": "33.29", "as_of": "2026-08-31", "fair_value": "$66.56", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "72", "pe": "15.93", "roic": "15.67%", "f_score": "5", "z_score": "\u2013", "p2fv": 0.5002}
