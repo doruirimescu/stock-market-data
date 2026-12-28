@@ -1,1 +1,1 @@
-{"ticker": "MSFT", "name": "MICROSOFT CORP", "price": "466.63", "as_of": "2026-09-30", "fair_value": "$598.19", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "100", "pe": "24.37", "roic": "20.93%", "f_score": "6", "z_score": "8.63", "p2fv": 0.7801}
+{"ticker": "MSFT", "name": "MICROSOFT CORP", "price": "465.61", "as_of": "2026-09-30", "fair_value": "$597.98", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "100", "pe": "24.31", "roic": "20.93%", "f_score": "6", "z_score": "8.62", "p2fv": 0.7786}

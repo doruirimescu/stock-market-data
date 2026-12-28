@@ -1,1 +1,1 @@
-{"ticker": "MO", "name": "ALTRIA GROUP, INC.", "price": "77.42", "as_of": "2026-09-30", "fair_value": "$59.22", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "69", "pe": "15.96", "roic": "24.89%", "f_score": "7", "z_score": "5.19", "p2fv": 1.3074}
+{"ticker": "MO", "name": "ALTRIA GROUP, INC.", "price": "77.58", "as_of": "2026-09-30", "fair_value": "$59.23", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "68", "pe": "16.00", "roic": "24.89%", "f_score": "7", "z_score": "5.19", "p2fv": 1.3099}

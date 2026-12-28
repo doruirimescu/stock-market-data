@@ -1,1 +1,1 @@
-{"ticker": "CPRT", "name": "COPART INC", "price": "34.14", "as_of": "2026-10-31", "fair_value": "$53.15", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "92", "pe": "22.91", "roic": "20.45%", "f_score": "6", "z_score": "14.71", "p2fv": 0.6423}
+{"ticker": "CPRT", "name": "COPART INC", "price": "33.99", "as_of": "2026-10-31", "fair_value": "$53.07", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "92", "pe": "22.82", "roic": "20.45%", "f_score": "6", "z_score": "14.65", "p2fv": 0.6406}

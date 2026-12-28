@@ -1,1 +1,1 @@
-{"ticker": "KDP", "name": "Keurig Dr Pepper Inc.", "price": "33.41", "as_of": "2026-09-30", "fair_value": "$52.89", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "78", "pe": "30.10", "roic": "4.30%", "f_score": "3", "z_score": "0.87", "p2fv": 0.6317}
+{"ticker": "KDP", "name": "Keurig Dr Pepper Inc.", "price": "33.49", "as_of": "2026-09-30", "fair_value": "$52.83", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "79", "pe": "30.17", "roic": "4.30%", "f_score": "3", "z_score": "0.87", "p2fv": 0.6339}
