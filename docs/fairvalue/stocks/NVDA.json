@@ -1,1 +1,1 @@
-{"ticker": "NVDA", "name": "NVIDIA CORP", "price": "140.38", "as_of": "2026-10-25", "fair_value": "$419.10", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "91", "pe": "15.08", "roic": "109.69%", "f_score": "4", "z_score": "24.04", "p2fv": 0.335}
+{"ticker": "NVDA", "name": "NVIDIA CORP", "price": "141.93", "as_of": "2026-10-25", "fair_value": "$418.03", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "91", "pe": "15.25", "roic": "109.69%", "f_score": "4", "z_score": "24.25", "p2fv": 0.3395}

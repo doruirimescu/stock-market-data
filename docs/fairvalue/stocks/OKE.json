@@ -1,1 +1,1 @@
-{"ticker": "OKE", "name": "ONEOK INC /NEW/", "price": "95.16", "as_of": "2026-09-30", "fair_value": "$137.70", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "88", "pe": "14.78", "roic": "7.65%", "f_score": "6", "z_score": "1.78", "p2fv": 0.6911}
+{"ticker": "OKE", "name": "ONEOK INC /NEW/", "price": "95.00", "as_of": "2026-09-30", "fair_value": "$137.57", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "87", "pe": "14.75", "roic": "7.65%", "f_score": "6", "z_score": "1.78", "p2fv": 0.6905}

@@ -1,1 +1,1 @@
-{"ticker": "BALL", "name": "BALL Corp", "price": "65.29", "as_of": "2026-09-30", "fair_value": "$78.28", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "84", "pe": "32.81", "roic": "4.94%", "f_score": "6", "z_score": "2.48", "p2fv": 0.834}
+{"ticker": "BALL", "name": "BALL Corp", "price": "65.17", "as_of": "2026-09-30", "fair_value": "$78.25", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "85", "pe": "32.75", "roic": "4.94%", "f_score": "6", "z_score": "2.48", "p2fv": 0.8328}

@@ -1,1 +1,1 @@
-{"ticker": "JPM", "name": "JPMORGAN CHASE & CO", "price": "311.19", "as_of": "2026-09-30", "fair_value": "$322.84", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "90", "pe": "13.05", "roic": "2.91%", "f_score": "4", "z_score": "N/A (financial)", "p2fv": 0.9639}
+{"ticker": "JPM", "name": "JPMORGAN CHASE & CO", "price": "311.12", "as_of": "2026-09-30", "fair_value": "$322.86", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "90", "pe": "13.05", "roic": "2.91%", "f_score": "4", "z_score": "N/A (financial)", "p2fv": 0.9637}

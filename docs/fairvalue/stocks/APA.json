@@ -1,1 +1,1 @@
-{"ticker": "APA", "name": "APA Corp", "price": "42.21", "as_of": "2026-09-30", "fair_value": "$38.59", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "75", "pe": "6.86", "roic": "\u2013", "f_score": "7", "z_score": "1.67", "p2fv": 1.0937}
+{"ticker": "APA", "name": "APA Corp", "price": "42.96", "as_of": "2026-09-30", "fair_value": "$38.59", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "75", "pe": "6.99", "roic": "\u2013", "f_score": "7", "z_score": "1.69", "p2fv": 1.1131}

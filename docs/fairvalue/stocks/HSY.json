@@ -1,1 +1,1 @@
-{"ticker": "HSY", "name": "HERSHEY CO", "price": "180.55", "as_of": "2026-09-27", "fair_value": "$199.50", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "86", "pe": "At loss", "roic": "18.98%", "f_score": "8", "z_score": "4.85", "p2fv": 0.905}
+{"ticker": "HSY", "name": "HERSHEY CO", "price": "178.99", "as_of": "2026-09-27", "fair_value": "$199.46", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "88", "pe": "At loss", "roic": "18.98%", "f_score": "8", "z_score": "4.83", "p2fv": 0.8973}
