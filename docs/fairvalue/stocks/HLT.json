@@ -1,1 +1,1 @@
-{"ticker": "HLT", "name": "Hilton Worldwide Holdings Inc.", "price": "355.80", "as_of": "2026-09-30", "fair_value": "$323.77", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "86", "pe": "48.02", "roic": "15.52%", "f_score": "6", "z_score": "3.21", "p2fv": 1.0989}
+{"ticker": "HLT", "name": "Hilton Worldwide Holdings Inc.", "price": "358.44", "as_of": "2026-09-30", "fair_value": "$323.95", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "86", "pe": "48.37", "roic": "15.52%", "f_score": "6", "z_score": "3.23", "p2fv": 1.1065}

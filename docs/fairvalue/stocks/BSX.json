@@ -1,1 +1,1 @@
-{"ticker": "BSX", "name": "BOSTON SCIENTIFIC CORP", "price": "46.31", "as_of": "2026-09-30", "fair_value": "$111.04", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "84", "pe": "19.54", "roic": "9.63%", "f_score": "8", "z_score": "3.13", "p2fv": 0.4171}
+{"ticker": "BSX", "name": "BOSTON SCIENTIFIC CORP", "price": "45.90", "as_of": "2026-09-30", "fair_value": "$111.04", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "84", "pe": "19.37", "roic": "9.63%", "f_score": "8", "z_score": "3.11", "p2fv": 0.4134}

@@ -1,1 +1,1 @@
-{"ticker": "RDDT", "name": "Reddit, Inc.", "price": "108.93", "as_of": "2026-09-30", "fair_value": "$231.80", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "83", "pe": "22.23", "roic": "177.38%", "f_score": "8", "z_score": "\u2013", "p2fv": 0.4699}
+{"ticker": "RDDT", "name": "Reddit, Inc.", "price": "106.90", "as_of": "2026-09-30", "fair_value": "$231.73", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "83", "pe": "21.82", "roic": "177.38%", "f_score": "8", "z_score": "\u2013", "p2fv": 0.4613}

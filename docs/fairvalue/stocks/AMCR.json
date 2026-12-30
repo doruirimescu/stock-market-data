@@ -1,1 +1,1 @@
-{"ticker": "AMCR", "name": "Amcor plc", "price": "41.26", "as_of": "2026-09-30", "fair_value": "$56.21", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "86", "pe": "17.71", "roic": "4.84%", "f_score": "7", "z_score": "1.37", "p2fv": 0.734}
+{"ticker": "AMCR", "name": "Amcor plc", "price": "41.14", "as_of": "2026-09-30", "fair_value": "$56.18", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "84", "pe": "17.66", "roic": "4.84%", "f_score": "7", "z_score": "1.37", "p2fv": 0.7322}
