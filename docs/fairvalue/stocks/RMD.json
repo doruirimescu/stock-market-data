@@ -1,1 +1,1 @@
-{"ticker": "RMD", "name": "RESMED INC", "price": "240.02", "as_of": "2026-09-30", "fair_value": "$280.44", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "100", "pe": "21.86", "roic": "23.68%", "f_score": "8", "z_score": "12.07", "p2fv": 0.8559}
+{"ticker": "RMD", "name": "RESMED INC", "price": "235.74", "as_of": "2026-09-30", "fair_value": "$278.15", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "100", "pe": "21.47", "roic": "23.68%", "f_score": "8", "z_score": "11.91", "p2fv": 0.8475}

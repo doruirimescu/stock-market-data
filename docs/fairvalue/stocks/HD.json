@@ -1,1 +1,1 @@
-{"ticker": "HD", "name": "HOME DEPOT, INC.", "price": "329.57", "as_of": "2026-11-01", "fair_value": "$388.89", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "84", "pe": "22.89", "roic": "17.19%", "f_score": "5", "z_score": "5.63", "p2fv": 0.8474}
+{"ticker": "HD", "name": "HOME DEPOT, INC.", "price": "317.78", "as_of": "2026-11-01", "fair_value": "$388.87", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "85", "pe": "22.07", "roic": "17.19%", "f_score": "5", "z_score": "5.56", "p2fv": 0.8172}

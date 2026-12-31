@@ -1,1 +1,1 @@
-{"ticker": "WDC", "name": "WESTERN DIGITAL CORP", "price": "351.51", "as_of": "2026-10-02", "fair_value": "$180.23", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "74", "pe": "13.60", "roic": "50.36%", "f_score": "7", "z_score": "20.70", "p2fv": 1.9503}
+{"ticker": "WDC", "name": "WESTERN DIGITAL CORP", "price": "350.67", "as_of": "2026-10-02", "fair_value": "$182.64", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "75", "pe": "13.57", "roic": "50.36%", "f_score": "7", "z_score": "20.67", "p2fv": 1.92}

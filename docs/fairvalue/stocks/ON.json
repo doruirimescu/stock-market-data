@@ -1,1 +1,1 @@
-{"ticker": "ON", "name": "ON SEMICONDUCTOR CORP", "price": "67.36", "as_of": "2026-10-02", "fair_value": "$64.44", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "77", "pe": "39.39", "roic": "\u2013", "f_score": "6", "z_score": "4.49", "p2fv": 1.0453}
+{"ticker": "ON", "name": "ON SEMICONDUCTOR CORP", "price": "65.32", "as_of": "2026-10-02", "fair_value": "$65.15", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "77", "pe": "38.20", "roic": "\u2013", "f_score": "6", "z_score": "4.41", "p2fv": 1.0026}

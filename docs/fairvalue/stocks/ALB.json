@@ -1,1 +1,1 @@
-{"ticker": "ALB", "name": "ALBEMARLE CORP", "price": "81.23", "as_of": "2026-09-30", "fair_value": "$99.72", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "76", "pe": "19.57", "roic": "1.99%", "f_score": "8", "z_score": "2.27", "p2fv": 0.8146}
+{"ticker": "ALB", "name": "ALBEMARLE CORP", "price": "80.61", "as_of": "2026-09-30", "fair_value": "$98.51", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "76", "pe": "19.42", "roic": "1.99%", "f_score": "8", "z_score": "2.26", "p2fv": 0.8183}

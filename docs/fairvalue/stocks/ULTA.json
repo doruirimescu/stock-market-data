@@ -1,1 +1,1 @@
-{"ticker": "ULTA", "name": "Ulta Beauty, Inc.", "price": "596.03", "as_of": "2026-10-31", "fair_value": "$586.95", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "93", "pe": "21.12", "roic": "21.74%", "f_score": "7", "z_score": "5.89", "p2fv": 1.0155}
+{"ticker": "ULTA", "name": "Ulta Beauty, Inc.", "price": "582.98", "as_of": "2026-10-31", "fair_value": "$587.09", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "95", "pe": "20.66", "roic": "21.74%", "f_score": "7", "z_score": "5.82", "p2fv": 0.993}

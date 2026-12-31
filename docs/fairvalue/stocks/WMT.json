@@ -1,1 +1,1 @@
-{"ticker": "WMT", "name": "Walmart Inc.", "price": "124.44", "as_of": "2026-10-31", "fair_value": "$109.33", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "85", "pe": "47.50", "roic": "12.94%", "f_score": "6", "z_score": "5.98", "p2fv": 1.1382}
+{"ticker": "WMT", "name": "Walmart Inc.", "price": "123.13", "as_of": "2026-10-31", "fair_value": "$109.35", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "86", "pe": "47.00", "roic": "12.94%", "f_score": "6", "z_score": "5.95", "p2fv": 1.1261}

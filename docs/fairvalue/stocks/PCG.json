@@ -1,1 +1,1 @@
-{"ticker": "PCG", "name": "PG&E Corp", "price": "14.92", "as_of": "2026-06-30", "fair_value": "$16.96", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "68", "pe": "10.73", "roic": "3.76%", "f_score": "5", "z_score": "0.56", "p2fv": 0.8794}
+{"ticker": "PCG", "name": "PG&E Corp", "price": "14.50", "as_of": "2026-06-30", "fair_value": "$16.78", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "68", "pe": "10.43", "roic": "3.76%", "f_score": "5", "z_score": "0.55", "p2fv": 0.8642}

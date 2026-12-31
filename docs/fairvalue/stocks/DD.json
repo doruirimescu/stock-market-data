@@ -1,1 +1,1 @@
-{"ticker": "DD", "name": "DuPont de Nemours, Inc.", "price": "152.99", "as_of": "2026-09-30", "fair_value": "$162.98", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "85", "pe": "68.91", "roic": "2.04%", "f_score": "8", "z_score": "0.69", "p2fv": 0.9387}
+{"ticker": "DD", "name": "DuPont de Nemours, Inc.", "price": "150.57", "as_of": "2026-09-30", "fair_value": "$147.31", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "84", "pe": "67.82", "roic": "2.04%", "f_score": "8", "z_score": "0.66", "p2fv": 1.0221}

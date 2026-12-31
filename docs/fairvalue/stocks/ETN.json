@@ -1,1 +1,1 @@
-{"ticker": "ETN", "name": "Eaton Corp plc", "price": "332.89", "as_of": "2026-09-30", "fair_value": "$452.81", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "88", "pe": "33.26", "roic": "10.02%", "f_score": "4", "z_score": "3.36", "p2fv": 0.7352}
+{"ticker": "ETN", "name": "Eaton Corp plc", "price": "326.32", "as_of": "2026-09-30", "fair_value": "$449.21", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "88", "pe": "32.60", "roic": "10.02%", "f_score": "4", "z_score": "3.32", "p2fv": 0.7264}

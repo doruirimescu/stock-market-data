@@ -1,1 +1,1 @@
-{"ticker": "SNDK", "name": "Sandisk Corp", "price": "86.87", "as_of": "2026-10-02", "fair_value": "$117.70", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "94", "pe": "5.53", "roic": "117.47%", "f_score": "6", "z_score": "13.12", "p2fv": 0.738}
+{"ticker": "SNDK", "name": "Sandisk Corp", "price": "85.86", "as_of": "2026-10-02", "fair_value": "$117.43", "verdict": "under", "verdict_text": "Modestly Undervalued", "quality_score": "94", "pe": "5.47", "roic": "117.47%", "f_score": "6", "z_score": "13.03", "p2fv": 0.7312}
