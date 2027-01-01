@@ -1,1 +1,1 @@
-{"ticker": "MU", "name": "MICRON TECHNOLOGY INC", "price": "688.99", "as_of": "2026-12-03", "fair_value": "$1,064.69", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "100", "pe": "6.21", "roic": "97.26%", "f_score": "8", "z_score": "9.08", "p2fv": 0.6471}
+{"ticker": "MU", "name": "MICRON TECHNOLOGY INC", "price": "680.03", "as_of": "2026-12-03", "fair_value": "$1,064.69", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "100", "pe": "6.13", "roic": "97.26%", "f_score": "8", "z_score": "9.01", "p2fv": 0.6387}

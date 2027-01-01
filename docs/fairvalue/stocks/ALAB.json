@@ -1,1 +1,1 @@
-{"ticker": "ALAB", "name": "Astera Labs, Inc.", "price": "193.27", "as_of": "2026-09-30", "fair_value": "$327.79", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "89", "pe": "76.39", "roic": "94.06%", "f_score": "5", "z_score": "69.84", "p2fv": 0.5896}
+{"ticker": "ALAB", "name": "Astera Labs, Inc.", "price": "193.04", "as_of": "2026-09-30", "fair_value": "$327.79", "verdict": "under", "verdict_text": "Significantly Undervalued", "quality_score": "89", "pe": "76.30", "roic": "94.06%", "f_score": "5", "z_score": "69.76", "p2fv": 0.5889}

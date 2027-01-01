@@ -1,1 +1,1 @@
-{"ticker": "CME", "name": "CME GROUP INC.", "price": "325.32", "as_of": "2026-09-30", "fair_value": "$290.16", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "88", "pe": "26.67", "roic": "1.87%", "f_score": "7", "z_score": "N/A (financial)", "p2fv": 1.1212}
+{"ticker": "CME", "name": "CME GROUP INC.", "price": "323.80", "as_of": "2026-09-30", "fair_value": "$290.16", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "88", "pe": "26.54", "roic": "1.87%", "f_score": "7", "z_score": "N/A (financial)", "p2fv": 1.116}

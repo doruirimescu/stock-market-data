@@ -1,1 +1,1 @@
-{"ticker": "SN", "name": "SharkNinja, Inc.", "price": "240.75", "as_of": "2026-09-30", "fair_value": "$142.26", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "76", "pe": "40.39", "roic": "27.65%", "f_score": "8", "z_score": "9.15", "p2fv": 1.6923}
+{"ticker": "SN", "name": "SharkNinja, Inc.", "price": "239.71", "as_of": "2026-09-30", "fair_value": "$142.26", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "76", "pe": "40.22", "roic": "27.65%", "f_score": "8", "z_score": "9.12", "p2fv": 1.685}

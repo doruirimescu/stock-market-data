@@ -1,1 +1,1 @@
-{"ticker": "DIS", "name": "Walt Disney Co", "price": "133.99", "as_of": "2026-10-03", "fair_value": "$121.69", "verdict": "over", "verdict_text": "Modestly Overvalued", "quality_score": "87", "pe": "23.80", "roic": "8.16%", "f_score": "6", "z_score": "2.67", "p2fv": 1.1011}
+{"ticker": "DIS", "name": "Walt Disney Co", "price": "133.12", "as_of": "2026-10-03", "fair_value": "$121.69", "verdict": "", "verdict_text": "Fairly Valued", "quality_score": "87", "pe": "23.64", "roic": "8.16%", "f_score": "6", "z_score": "2.66", "p2fv": 1.0939}

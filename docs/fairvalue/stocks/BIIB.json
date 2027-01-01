@@ -1,1 +1,1 @@
-{"ticker": "BIIB", "name": "BIOGEN INC.", "price": "303.44", "as_of": "2026-09-30", "fair_value": "$199.16", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "60", "pe": "131.36", "roic": "2.12%", "f_score": "3", "z_score": "3.50", "p2fv": 1.5236}
+{"ticker": "BIIB", "name": "BIOGEN INC.", "price": "302.69", "as_of": "2026-09-30", "fair_value": "$199.16", "verdict": "over", "verdict_text": "Significantly Overvalued", "quality_score": "60", "pe": "131.03", "roic": "2.12%", "f_score": "3", "z_score": "3.50", "p2fv": 1.5198}
